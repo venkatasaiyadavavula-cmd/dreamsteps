@@ -1,0 +1,115 @@
+{
+  "id": "engineer-school-en",
+  "title": "Future Engineer Explorer",
+  "tagline": "A 365-day journey into designing, building and solving problems like an engineer.",
+  "totalDays": 365,
+  "stages": [
+    { "id": 1, "name": "Discover", "days": "1–30", "summary": "What engineers do and how they think", "color": "#6366f1" },
+    { "id": 2, "name": "Build Habits", "days": "31–90", "summary": "Curiosity, drawing and tinkering", "color": "#8b5cf6" },
+    { "id": 3, "name": "Learn Foundations", "days": "91–180", "summary": "Forces, circuits and code basics", "color": "#0ea5e9" },
+    { "id": 4, "name": "Explore Society", "days": "181–270", "summary": "Engineering for people and planet", "color": "#10b981" },
+    { "id": 5, "name": "Apply & Reflect", "days": "271–365", "summary": "Projects, revision and your future map", "color": "#f59e0b" }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "stage": 1,
+      "title": "What Does an Engineer Do?",
+      "minutes": 12,
+      "welcome": "Today begins your building journey: understanding the people who turn ideas into real things.",
+      "habit": { "text": "Find three engineered objects in your room. Write what problem each solves.", "minutes": 3 },
+      "thought": "Engineers are artists whose medium is the real world.",
+      "movement": "Stretch your hands and fingers — builders need them warm.",
+      "lesson": {
+        "intro": "Engineering in plain words:",
+        "points": [
+          "Engineers identify a problem, design a solution, build it and improve it.",
+          "They work in teams with limits: budget, time, safety and materials.",
+          "From bridges to phone apps — every comfortable thing around you was engineered."
+        ]
+      },
+      "activity": "Interview a family member: 'What's the best thing engineers built that you can't live without?'",
+      "quiz": [
+        {
+          "q": "What do engineers do first?",
+          "options": ["Identify the problem clearly", "Buy expensive tools", "Skip testing"],
+          "answer": 0,
+          "why": "A clear problem definition is half of every solution."
+        },
+        {
+          "q": "Which is NOT a real engineering constraint?",
+          "options": ["Lucky colours", "Budget", "Safety"],
+          "answer": 0,
+          "why": "Engineers design within real limits — luck is not one of them."
+        }
+      ],
+      "closing": "Hard hat on! Tomorrow: the types of engineers."
+    },
+    {
+      "day": 2,
+      "stage": 1,
+      "title": "Types of Engineers",
+      "minutes": 13,
+      "welcome": "Engineering is a universe of specialisations. Today: a map of it.",
+      "habit": { "text": "Look at a tall building today and guess which engineer keeps it standing.", "minutes": 2 },
+      "thought": "Every civilisation runs on engineers it never sees.",
+      "lesson": {
+        "intro": "Major branches you should know:",
+        "points": [
+          "Civil: buildings, bridges, roads; Mechanical: machines, engines, robots.",
+          "Electrical & Electronics: power, circuits, devices; Computer: software and systems.",
+          "Also: chemical, aerospace, biomedical, agricultural — problems are unlimited."
+        ]
+      },
+      "activity": "Draw a tree diagram of6 engineering branches with one example device each.",
+      "quiz": [
+        {
+          "q": "Who designs bridges and roads?",
+          "options": ["Civil engineers", "Astronauts", "Doctors"],
+          "answer": 0,
+          "why": "Civil engineering covers structures and infrastructure."
+        },
+        {
+          "q": "Who builds mobile apps and software?",
+          "options": ["Computer engineers", "Mechanical engineers", "Only artists"],
+          "answer": 0,
+          "why": "Computer/software engineering designs digital systems."
+        }
+      ],
+      "closing": "Branches mapped! Tomorrow: how engineers think — the design cycle."
+    },
+    {
+      "day": 3,
+      "stage": 1,
+      "title": "The Design Cycle",
+      "minutes": 13,
+      "welcome": "Today: the engine of all engineering — a loop that turns ideas into working things.",
+      "habit": { "text": "Take a broken or unused household object and guess how it could be improved.", "minutes": 3 },
+      "thought": "Engineers don't fail; they prototype.",
+      "lesson": {
+        "intro": "The cycle: Imagine → Plan → Build → Test → Improve.",
+        "points": [
+          "Imagine: brainstorm without judging — quantity first, quality later.",
+          "Plan & Build: sketch, then make a rough version fast — perfection comes later.",
+          "Test & Improve: find what breaks, fix it, repeat. Every engineer loops."
+        ]
+      },
+      "activity": "Run the cycle on paper: improve your school bag. Sketch → plan → one test idea → one improvement.",
+      "quiz": [
+        {
+          "q": "What comes right after building a prototype?",
+          "options": ["Testing it to find weaknesses", "Showing off forever", "Starting over randomly"],
+          "answer": 0,
+          "why": "Testing reveals what planning imagined — that's where improvement lives."
+        },
+        {
+          "q": "During brainstorming you should",
+          "options": ["Judge ideas later, quantity first", "Only allow perfect ideas", "Never sketch"],
+          "answer": 0,
+          "why": "Fast, unjudged ideas unlock creative solutions."
+        }
+      ],
+      "closing": "Cycle running! Tomorrow: engineers who changed India."
+    }
+  ]
+}

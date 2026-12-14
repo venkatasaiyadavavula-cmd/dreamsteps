@@ -1530,6 +1530,1098 @@
         }
       ],
       "closing": "50 days strong, Explorer! 🎉 Next: Days51–90 sharpen communication and teamwork."
+    },
+    {
+      "day": 51,
+      "stage": 2,
+      "title": "Giving Clear Instructions",
+      "minutes": 12,
+      "welcome": "Week 8: communication and teamwork. First skill: telling someone exactly what to do.",
+      "habit": { "text": "Give one clear instruction to a sibling or parent — step by step, no assumptions.", "minutes": 2 },
+      "thought": "Clear words prevent big messes.",
+      "lesson": {
+        "intro": "The instruction formula: what → how → when → check.",
+        "points": [
+          "'Bring my blue notebook from the desk, please — the one on top.' Specific beats vague.",
+          "One instruction at a time; a list of five gets half done.",
+          "Close with a check-back: 'Got it?' — confirmation saves confusion."
+        ]
+      },
+      "activity": "Write directions from your home to your school in five numbered steps a stranger could follow.",
+      "quiz": [
+        {
+          "q": "The best instruction is",
+          "options": ["Specific and one at a time", "A vague wish", "Five tasks at once"],
+          "answer": 0,
+          "why": "Specificity and single focus prevent mistakes."
+        }
+      ],
+      "closing": "Director mode on! Tomorrow: roles in a team."
+    },
+    {
+      "day": 52,
+      "stage": 2,
+      "title": "Roles in a Team",
+      "minutes": 12,
+      "welcome": "Every strong team is a puzzle of different roles. Today you find yours.",
+      "habit": { "text": "In your next group work, name the role you're playing: planner, doer, checker, encourager.", "minutes": 2 },
+      "thought": "No role is small; every role holds the team up.",
+      "lesson": {
+        "intro": "Common team roles:",
+        "points": [
+          "Planner sets the plan, doer executes, checker reviews, encourager keeps spirits up.",
+          "Teams fail when everyone wants one role — rotate and respect all.",
+          "Police, fire and hospital teams save lives the same way: role clarity."
+        ]
+      },
+      "activity": "List your family as a team: who plays which role at home? Thank one person for theirs.",
+      "quiz": [
+        {
+          "q": "Why do teams need different roles?",
+          "options": ["Each role covers what others miss", "To create arguments", "To look official"],
+          "answer": 0,
+          "why": "Complementary roles make the whole stronger than the parts."
+        }
+      ],
+      "closing": "Role-aware! Tomorrow: resolving conflict calmly."
+    },
+    {
+      "day": 53,
+      "stage": 2,
+      "title": "Resolving Conflict Calmly",
+      "minutes": 13,
+      "welcome": "Disagreements are normal; how you handle them is character. Today: the calm method.",
+      "habit": { "text": "In your next disagreement, take one breath before your first sentence.", "minutes": 1 },
+      "thought": "Calm words cool fires; hot words spread them.",
+      "lesson": {
+        "intro": "The three-step calm method:",
+        "points": [
+          "State your view without blame: 'I feel… when…' instead of 'You always…'.",
+          "Listen to their side fully — you cannot solve what you haven't heard.",
+          "Find the win-win: what would satisfy both? Propose it first."
+        ]
+      },
+      "activity": "Think of a past small conflict. Rewrite how it could have gone using the three steps.",
+      "quiz": [
+        {
+          "q": "A blame-free opener sounds like",
+          "options": ["'I feel upset when plans change suddenly'", "'You always ruin everything'", "'Nobody cares'"],
+          "answer": 0,
+          "why": "Feelings without blame invite dialogue, not defence."
+        }
+      ],
+      "closing": "Peace-maker trained! Tomorrow: speaking to a group."
+    },
+    {
+      "day": 54,
+      "stage": 2,
+      "title": "Speaking to a Group",
+      "minutes": 13,
+      "welcome": "One voice, many listeners — public speaking without the fear.",
+      "habit": { "text": "Stand and speak to your family for one minute on any topic — eye contact with two people.", "minutes": 3 },
+      "thought": "Nerves mean you care; preparation turns care into confidence.",
+      "lesson": {
+        "intro": "The2-minute talk structure:",
+        "points": [
+          "Open with a question or surprising fact — hooks listeners instantly.",
+          "Body: three points maximum — people remember threes.",
+          "Close with one clear takeaway line, then stop. Silence after a strong close is powerful."
+        ]
+      },
+      "activity": "Deliver a2-minute talk: 'Why my hometown/village is special.' Record it and note one improvement.",
+      "quiz": [
+        {
+          "q": "How many main points should a short talk have?",
+          "options": ["Three maximum", "Ten or more", "Zero"],
+          "answer": 0,
+          "why": "Three points are what audiences actually retain."
+        }
+      ],
+      "closing": "Stage voice ready! Tomorrow: storytelling with structure."
+    },
+    {
+      "day": 55,
+      "stage": 2,
+      "title": "Storytelling with Structure",
+      "minutes": 12,
+      "welcome": "Stories carry messages where lectures can't. Today: the classic skeleton.",
+      "habit": { "text": "Tell a family member a2-minute story from your day with a clear beginning, middle and end.", "minutes": 3 },
+      "thought": "A message in a story travels twice as far.",
+      "lesson": {
+        "intro": "Beginning → middle → end, with one twist.",
+        "points": [
+          "Beginning: set the scene in one sentence (who, where, when).",
+          "Middle: the problem or surprise — this is where attention lives.",
+          "End: what happened and what it taught. A story without a lesson is just events."
+        ]
+      },
+      "activity": "Write a short safety story (6–8 lines) that teaches one rule — road safety, say.",
+      "quiz": [
+        {
+          "q": "Where does a story's attention live?",
+          "options": ["In the middle's problem or surprise", "In the greeting", "In the length"],
+          "answer": 0,
+          "why": "Conflict and surprise are what listeners lean in for."
+        }
+      ],
+      "closing": "Story weaver! Tomorrow: supporting a struggling teammate."
+    },
+    {
+      "day": 56,
+      "stage": 2,
+      "title": "Supporting a Teammate",
+      "minutes": 12,
+      "welcome": "Real teams carry members who stumble. Today: how to lift, not laugh.",
+      "habit": { "text": "Encourage someone today who is struggling — one genuine sentence.", "minutes": 1 },
+      "thought": "A team's strength shows when someone falls, not when all run fast.",
+      "lesson": {
+        "intro": "Support that actually helps:",
+        "points": [
+          "Offer specific help: 'Want me to explain question3?' beats 'Need help?'",
+          "Protect dignity: never correct someone in front of a laughing crowd.",
+          "Celebrate others' wins loudly — envy poisons teams; generosity feeds them."
+        ]
+      },
+      "activity": "Recall someone who helped you when you struggled. Write what they did and pay it forward this week.",
+      "quiz": [
+        {
+          "q": "The best way to help a struggling teammate is",
+          "options": ["Specific, private, practical help", "Laughing it off", "Doing it for them silently"],
+          "answer": 0,
+          "why": "Specificity plus privacy protects both skill and dignity."
+        }
+      ],
+      "closing": "True teammate! Tomorrow: Week 8 review."
+    },
+    {
+      "day": 57,
+      "stage": 2,
+      "title": "Week 8 Review",
+      "minutes": 13,
+      "welcome": "Communication week done: instructions, roles, conflict, speaking, stories, support.",
+      "habit": { "text": "Pick your weakest communication skill from this week and schedule one practice for next week.", "minutes": 4 },
+      "thought": "Review turns practice into skill.",
+      "lesson": {
+        "intro": "Week 8 in one line:",
+        "points": [
+          "Speak specifically, listen fully, and keep emotions cool in conflict.",
+          "Know team roles; rotate and respect them all.",
+          "Structure talks and stories in threes; support teammates privately and specifically."
+        ]
+      },
+      "activity": "Give a3-minute family presentation on your favourite Week-8 skill — apply every technique.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 8?",
+          "options": ["Conflict resolution and teamwork", "Traffic laws", "Food recipes"],
+          "answer": 0,
+          "why": "Week 8 was the communication and teamwork block."
+        },
+        {
+          "q": "A blame-free conflict opener starts with",
+          "options": ["'I feel…'", "'You always…'", "'Nobody…'"],
+          "answer": 0,
+          "why": "Own your feeling; don't accuse."
+        }
+      ],
+      "closing": "Week 9: investigation basics — thinking like an officer."
+    },
+    {
+      "day": 58,
+      "stage": 2,
+      "title": "What Is Evidence?",
+      "minutes": 13,
+      "welcome": "Week 9: investigation basics. First rule: evidence is fragile — protect it.",
+      "habit": { "text": "Notice one 'clue' today — a lost item, a dropped note — and note where it lies without touching.", "minutes": 2 },
+      "thought": "The scene tells the story; don't edit it.",
+      "lesson": {
+        "intro": "For a young witness, evidence rules are simple and safe:",
+        "points": [
+          "Do not touch or move anything at a scene — your job is to observe and tell an adult.",
+          "Record in order: what you saw first, then next, with times if possible.",
+          "Facts only: 'the bag was open' — not 'someone stole it'. Guesses pollute evidence."
+        ]
+      },
+      "activity": "Observe your room from the doorway for one minute, then write exactly what you saw — no guesses.",
+      "quiz": [
+        {
+          "q": "If you find a scene with something broken, you should",
+          "options": ["Observe and call an adult — don't touch", "Move things to help", "Clean it quietly"],
+          "answer": 0,
+          "why": "Preserving the scene protects the truth."
+        }
+      ],
+      "closing": "Evidence guardian! Tomorrow: building a timeline."
+    },
+    {
+      "day": 59,
+      "stage": 2,
+      "title": "Building a Timeline",
+      "minutes": 12,
+      "welcome": "Events in order reveal causes. Today: timeline thinking.",
+      "habit": { "text": "Write yesterday as a timeline:6 events in chronological order, with times.", "minutes": 4 },
+      "thought": "Order is the spine of every true account.",
+      "lesson": {
+        "intro": "How to construct a clean timeline:",
+        "points": [
+          "Anchor points first: start, key events, end.",
+          "Fill gaps with 'then' — if unsure of a time, mark 'approximate' honestly.",
+          "Timelines expose contradictions — that's their power in investigations."
+        ]
+      },
+      "activity": "Make a timeline of your morning routine. Find one place you can save5 minutes.",
+      "quiz": [
+        {
+          "q": "If you're unsure of an exact time you should",
+          "options": ["Mark it 'approximate' honestly", "Invent a precise time", "Skip the event"],
+          "answer": 0,
+          "why": "Honest approximations keep the timeline trustworthy."
+        }
+      ],
+      "closing": "Chronologist! Tomorrow: describing people accurately."
+    },
+    {
+      "day": 60,
+      "stage": 2,
+      "title": "Describing People Accurately",
+      "minutes": 13,
+      "welcome": "Witnesses must describe people without insulting them. Today: fair, factual description.",
+      "habit": { "text": "Describe a classmate to yourself in factual terms: height, build, clothing, one feature.", "minutes": 2 },
+      "thought": "Describe what is seen, not what is assumed.",
+      "lesson": {
+        "intro": "Fair description rules:",
+        "points": [
+          "Use measurable words: 'about5 feet tall' instead of 'very tall'.",
+          "Describe clothing and features, never worth — people are not their looks.",
+          "Avoid stereotypes; stick to observable facts anyone could verify."
+        ]
+      },
+      "activity": "Describe a cartoon character so well that a friend can draw it from your words.",
+      "quiz": [
+        {
+          "q": "A fair description uses",
+          "options": ["Observable, measurable facts", "Assumptions about character", "Stereotypes"],
+          "answer": 0,
+          "why": "Facts are verifiable; assumptions poison identification."
+        }
+      ],
+      "closing": "Fair describer! Tomorrow: vehicles, plates and landmarks."
+    },
+    {
+      "day": 61,
+      "stage": 2,
+      "title": "Plates, Places and Landmarks",
+      "minutes": 12,
+      "welcome": "Number plates and landmarks are the alphabet of location reporting.",
+      "habit": { "text": "Note the number plate of one vehicle you see today — read it twice to confirm.", "minutes": 2 },
+      "thought": "Details that seem small are the ones that solve cases.",
+      "lesson": {
+        "intro": "What to notice about vehicles and places:",
+        "points": [
+          "Plate format: state code, number — read left to right slowly when reporting.",
+          "Vehicle: colour, type (auto, bike, truck), one distinguishing mark.",
+          "Place: nearest landmark — 'opposite the bus stop' beats 'somewhere on the road'."
+        ]
+      },
+      "activity": "Write directions to your favourite shop using three landmarks — test them with a family member.",
+      "quiz": [
+        {
+          "q": "The best way to describe a location is",
+          "options": ["With a nearby landmark", "With a feeling", "With a guess"],
+          "answer": 0,
+          "why": "Landmarks are shared reference points everyone knows."
+        }
+      ],
+      "closing": "Location expert! Tomorrow: spotting what doesn't belong."
+    },
+    {
+      "day": 62,
+      "stage": 2,
+      "title": "Spotting What Doesn't Belong",
+      "minutes": 12,
+      "welcome": "Anomaly detection: the brain's built-in alarm. Today you tune it.",
+      "habit": { "text": "In your study room, note one object that is out of place — then fix it.", "minutes": 2 },
+      "thought": "Ordinary is the backdrop; anomalies are the signal.",
+      "lesson": {
+        "intro": "Train your anomaly radar:",
+        "points": [
+          "Know the normal first: a place's usual pattern makes odd things obvious.",
+          "Ask: 'Does this fit the pattern?' — an open gate at midnight, an unattended bag.",
+          "Report anomalies to adults calmly; never confront alone."
+        ]
+      },
+      "activity": "Walk your street mentally and list three 'normal' things. Now list what would be abnormal.",
+      "quiz": [
+        {
+          "q": "To spot anomalies you first need to",
+          "options": ["Know what normal looks like", "Assume everything is suspicious", "Confront strangers"],
+          "answer": 0,
+          "why": "Pattern knowledge is the baseline for detecting deviations."
+        }
+      ],
+      "closing": "Radar tuned! Tomorrow: facts versus opinions."
+    },
+    {
+      "day": 63,
+      "stage": 2,
+      "title": "Facts vs Opinions",
+      "minutes": 13,
+      "welcome": "Reports are built on facts; opinions belong to analysis. Today you separate them.",
+      "habit": { "text": "Catch one opinion you state as fact today and rephrase it as an opinion.", "minutes": 2 },
+      "thought": "A clean fact is worth ten loud opinions.",
+      "lesson": {
+        "intro": "The reporter's separation:",
+        "points": [
+          "Fact: 'The boy wore a red shirt.' Opinion: 'He looked suspicious.'",
+          "Label opinions as opinions: 'I think…' — honesty builds credibility.",
+          "In exams and life: quote facts from memory carefully; never invent them."
+        ]
+      },
+      "activity": "Take a newspaper headline (or one you hear) and write one fact version and one opinion version.",
+      "quiz": [
+        {
+          "q": "Which is a fact?",
+          "options": ["'It started raining at4 pm'", "'The rain is annoying'", "'Rain is the worst'"],
+          "answer": 0,
+          "why": "Facts are observable and verifiable by others."
+        }
+      ],
+      "closing": "Fact-loyal! Tomorrow: honest reporting."
+    },
+    {
+      "day": 64,
+      "stage": 2,
+      "title": "Honest Reporting",
+      "minutes": 12,
+      "welcome": "The hardest part of reporting: telling it exactly, even when it's uncomfortable.",
+      "habit": { "text": "Report one small thing truthfully today even if it's slightly inconvenient.", "minutes": 1 },
+      "thought": "Truth doesn't need rehearsal; lies need constant maintenance.",
+      "lesson": {
+        "intro": "Why honest reporting matters:",
+        "points": [
+          "One false detail can mislead an entire investigation — and an entire life.",
+          "If you don't know, say 'I don't know' — it is a complete, respectable answer.",
+          "Correct your own mistakes publicly: 'Earlier I said4; it was5' — trust grows."
+        ]
+      },
+      "activity": "Write a tiny report of an event you witnessed today: facts only, in order, under10 lines.",
+      "quiz": [
+        {
+          "q": "If you don't know a detail you should say",
+          "options": ["'I don't know'", "Invent something plausible", "Stay silent forever"],
+          "answer": 0,
+          "why": "Acknowledging gaps keeps the whole report credible."
+        }
+      ],
+      "closing": "Truth-teller! Tomorrow: Week 9 review."
+    },
+    {
+      "day": 65,
+      "stage": 2,
+      "title": "Week 9 Review",
+      "minutes": 13,
+      "welcome": "Investigation week done: evidence, timelines, descriptions, anomalies, facts, honesty.",
+      "habit": { "text": "Run your own mini-investigation: find a missing household item by asking questions and retracing steps.", "minutes": 5 },
+      "thought": "The investigator's mind is curious, patient and honest.",
+      "lesson": {
+        "intro": "Week 9 in one line:",
+        "points": [
+          "Protect evidence, order events, describe fairly, know the normal.",
+          "Separate fact from opinion; report honestly, including 'I don't know'."
+        ]
+      },
+      "activity": "Create a one-page 'Young Investigator Checklist' from this week's lessons.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 9?",
+          "options": ["Evidence and honest reporting", "Cooking skills", "Cricket rules"],
+          "answer": 0,
+          "why": "Week 9 was the investigation basics block."
+        }
+      ],
+      "closing": "Week 10: character deep-dive — integrity, empathy, service."
+    },
+    {
+      "day": 66,
+      "stage": 2,
+      "title": "Integrity Under Pressure",
+      "minutes": 13,
+      "welcome": "Week 10: values in action. First: integrity when it costs something.",
+      "habit": { "text": "If you make a small mistake today, admit it before anyone notices.", "minutes": 1 },
+      "thought": "Integrity is what you do when the camera is off.",
+      "lesson": {
+        "intro": "Integrity tests you'll actually face:",
+        "points": [
+          "Exams: copying is a shortcut to a grade you didn't earn — and skills you won't have.",
+          "Money found: return it or tell an adult — ownership doesn't change with opportunity.",
+          "Peer secrets that involve harm: loyalty to safety beats loyalty to silence."
+        ]
+      },
+      "activity": "Write your personal integrity code:3 lines you promise to keep under pressure.",
+      "quiz": [
+        {
+          "q": "You find money with no owner nearby. Integrity says",
+          "options": ["Hand it to a teacher or adult", "Keep it quietly", "Split it with friends"],
+          "answer": 0,
+          "why": "Integrity respects ownership even when unobserved."
+        }
+      ],
+      "closing": "Code written! Tomorrow: empathy — walking in others' shoes."
+    },
+    {
+      "day": 67,
+      "stage": 2,
+      "title": "Empathy in Action",
+      "minutes": 12,
+      "welcome": "Empathy is imagination with a heart: feeling what another feels before you act.",
+      "habit": { "text": "Before judging someone's behaviour today, invent three possible reasons for it.", "minutes": 2 },
+      "thought": "Everyone you meet is fighting a battle you know nothing about.",
+      "lesson": {
+        "intro": "Practicing empathy daily:",
+        "points": [
+          "Ask 'How would I feel?' before reacting to someone's mistake.",
+          "Notice the quiet ones — inclusion is a daily choice, not a one-time act.",
+          "Service workers, juniors, new students: extra kindness to those with less power."
+        ]
+      },
+      "activity": "Write a short paragraph from someone else's perspective — a new student's first day, say.",
+      "quiz": [
+        {
+          "q": "Empathy means",
+          "options": ["Feeling with someone before reacting", "Agreeing with everyone always", "Ignoring differences"],
+          "answer": 0,
+          "why": "Perspective-taking precedes good judgement."
+        }
+      ],
+      "closing": "Heart-online! Tomorrow: everyday service."
+    },
+    {
+      "day": 68,
+      "stage": 2,
+      "title": "Everyday Service",
+      "minutes": 12,
+      "welcome": "Service isn't a uniform; it's a habit of noticing what needs doing.",
+      "habit": { "text": "Do one unseen service today — refill the water bottle, clear someone's plate.", "minutes": 2 },
+      "thought": "Big service careers are built from small service habits.",
+      "lesson": {
+        "intro": "Where service starts:",
+        "points": [
+          "Home: share loads without being asked — the first team you serve.",
+          "School: help set up, clean shared spaces, include the left-out.",
+          "Community: small visible acts make others want to serve too — culture spreads."
+        ]
+      },
+      "activity": "Perform three invisible service acts this week. Notice how each one feels.",
+      "quiz": [
+        {
+          "q": "The first place we practice service is",
+          "options": ["Home", "Only at big events", "Nowhere — it's born"],
+          "answer": 0,
+          "why": "Family teamwork is the training ground for public service."
+        }
+      ],
+      "closing": "Quiet server! Tomorrow: handling praise and criticism."
+    },
+    {
+      "day": 69,
+      "stage": 2,
+      "title": "Praise & Criticism",
+      "minutes": 13,
+      "welcome": "Both will come in your career. Today: catching praise without arrogance and criticism without collapse.",
+      "habit": { "text": "When praised today, deflect one word to someone who helped you.", "minutes": 1 },
+      "thought": "Praise is feedback, not a crown; criticism is data, not a verdict.",
+      "lesson": {
+        "intro": "The balanced response:",
+        "points": [
+          "On praise: say thank you, credit your team, return to work — ego grows fast on flattery.",
+          "On criticism: extract the useful part, discard the tone, ask one clarifying question.",
+          "Neither moment defines you; your next action does."
+        ]
+      },
+      "activity": "Recall one praise and one criticism you received. Write the useful lesson from each.",
+      "quiz": [
+        {
+          "q": "The healthiest response to useful criticism is",
+          "options": ["Extract the lesson and improve", "Defend loudly", "Never speak again"],
+          "answer": 0,
+          "why": "Criticism with merit is free coaching."
+        }
+      ],
+      "closing": "Balanced mind! Tomorrow: fair play in games."
+    },
+    {
+      "day": 70,
+      "stage": 2,
+      "title": "Fair Play in Games",
+      "minutes": 12,
+      "welcome": "How you lose reveals your character; how you win reveals your class.",
+      "habit": { "text": "Play a game today and compliment an opponent's good move genuinely.", "minutes": 5 },
+      "thought": "A game is a gym for the soul.",
+      "lesson": {
+        "intro": "The fair player's code:",
+        "points": [
+          "Follow rules even when unrefereed — self-officiating is the purest integrity.",
+          "Lose without excuses: 'Good game — you played well' builds lifelong respect.",
+          "Win without mockery: celebrate, don't humiliate. Today's opponent is tomorrow's teammate."
+        ]
+      },
+      "activity": "Write3 lines of your sportsmanship code and use it in your next game.",
+      "quiz": [
+        {
+          "q": "After losing a fair game, you should",
+          "options": ["Congratulate the winner and learn", "Blame the referee forever", "Quit the sport"],
+          "answer": 0,
+          "why": "Grace in loss builds character that winning can't."
+        }
+      ],
+      "closing": "Fair player! Tomorrow: understanding why bribery is wrong."
+    },
+    {
+      "day": 71,
+      "stage": 2,
+      "title": "Why Bribery Is Wrong",
+      "minutes": 13,
+      "welcome": "Week10's last value: fairness for everyone — and why shortcuts that buy unfairness poison society.",
+      "habit": { "text": "Notice one 'rule-bending for convenience' today and think who it harms.", "minutes": 2 },
+      "thought": "A system that sells favours abandons the poor first.",
+      "lesson": {
+        "intro": "Age-appropriate integrity against corruption:",
+        "points": [
+          "Bribery means paying for unfair advantage — it steals chances from those who play fair.",
+          "Even small 'adjustments' ('baksheesh' for skipping a line) erode fairness slowly.",
+          "Children's role: refuse, report to trusted adults, and never normalize it as 'how things are'."
+        ]
+      },
+      "activity": "Discuss with a family member: 'Who loses when someone pays a bribe?' Write the answer.",
+      "quiz": [
+        {
+          "q": "Who loses first when bribery happens?",
+          "options": ["People who can't pay and play fair", "The person paying", "Nobody"],
+          "answer": 0,
+          "why": "Corruption redistributes opportunity away from the powerless."
+        }
+      ],
+      "closing": "Fairness defender! Tomorrow: Week 10 review."
+    },
+    {
+      "day": 72,
+      "stage": 2,
+      "title": "Week 10 Review",
+      "minutes": 13,
+      "welcome": "Values week done: integrity, empathy, service, balance, fair play, anti-corruption.",
+      "habit": { "text": "Re-read your integrity code from Day66. Still true? Update one line if needed.", "minutes": 4 },
+      "thought": "Values are choices repeated until they become identity.",
+      "lesson": {
+        "intro": "Week 10 in one line:",
+        "points": [
+          "Do right when unobserved; feel before judging; serve invisibly.",
+          "Handle praise and criticism as data; play fair; defend fairness for all."
+        ]
+      },
+      "activity": "Thank one person who modeled these values for you — be specific about what they did.",
+      "quiz": [
+        {
+          "q": "Values become identity through",
+          "options": ["Repetition of choices", "One dramatic act", "Posters on walls"],
+          "answer": 0,
+          "why": "Character is habits of choice stacked over time."
+        }
+      ],
+      "closing": "Week 11: study and exam skills — the scholar officer."
+    },
+    {
+      "day": 73,
+      "stage": 2,
+      "title": "Note-Taking That Works",
+      "minutes": 12,
+      "welcome": "Week 11: study skills. First: notes that actually help at revision time.",
+      "habit": { "text": "Convert today's class notes into: key idea,3 details, one question — on one page.", "minutes": 4 },
+      "thought": "Notes are for your future self, not your past self.",
+      "lesson": {
+        "intro": "Simple note system:",
+        "points": [
+          "One page per topic: heading, key idea in your own words, supporting points.",
+          "Your own words matter — copying the book creates the illusion of learning.",
+          "End each page with a question you might be asked — future revision gold."
+        ]
+      },
+      "activity": "Rewrite one textbook paragraph as a half-page note in your own words.",
+      "quiz": [
+        {
+          "q": "Why write notes in your own words?",
+          "options": ["It forces real understanding", "It looks nicer", "It's faster always"],
+          "answer": 0,
+          "why": "Paraphrasing is where processing — and learning — happens."
+        }
+      ],
+      "closing": "Note ninja! Tomorrow: revision strategies."
+    },
+    {
+      "day": 74,
+      "stage": 2,
+      "title": "Revision Strategies",
+      "minutes": 13,
+      "welcome": "Reading again is not revising. Today: strategies that move knowledge to long-term memory.",
+      "habit": { "text": "Revise one old topic using recall: close the book, write what you remember, then check.", "minutes": 5 },
+      "thought": "Recall is the lift; re-reading is the treadmill.",
+      "lesson": {
+        "intro": "Three powerful revision tools:",
+        "points": [
+          "Active recall: test yourself from memory — the brain keeps what it must retrieve.",
+          "Spaced repetition: revisit after1,3,7 days — forgetting curves flatten.",
+          "Teach-back: explain to someone else; gaps become visible instantly."
+        ]
+      },
+      "activity": "Pick one subject and build a7-day revision strip on paper: topic → recall → check.",
+      "quiz": [
+        {
+          "q": "The strongest revision technique is",
+          "options": ["Testing yourself from memory", "Highlighting everything", "Reading the same page5 times"],
+          "answer": 0,
+          "why": "Retrieval practice beats recognition every time."
+        }
+      ],
+      "closing": "Revision scientist! Tomorrow: exam day game plan."
+    },
+    {
+      "day": 75,
+      "stage": 2,
+      "title": "Exam Day Game Plan",
+      "minutes": 13,
+      "welcome": "Exams measure preparation, not worth. Today: the calm game plan.",
+      "habit": { "text": "Pack your exam kit tonight: pen, pencil, eraser, water, ID — laid out ready.", "minutes": 4 },
+      "thought": "Preparation turns exam day into just another day.",
+      "lesson": {
+        "intro": "The exam routine:",
+        "points": [
+          "Before: sleep well, light breakfast, reach early — panic starts with lateness.",
+          "During: read the full paper first, budget time per section, do easy questions first.",
+          "After one tough question: skip and return — your brain solves in the background."
+        ]
+      },
+      "activity": "Write your personal exam-day checklist from wake-up to paper submission.",
+      "quiz": [
+        {
+          "q": "If one question is very hard you should",
+          "options": ["Skip it and return later", "Stare at it for an hour", "Guess randomly immediately"],
+          "answer": 0,
+          "why": "Returning with fresh eyes and secured easy marks is strategy."
+        }
+      ],
+      "closing": "Game-planned! Tomorrow: overcoming exam fear."
+    },
+    {
+      "day": 76,
+      "stage": 2,
+      "title": "Overcoming Exam Fear",
+      "minutes": 12,
+      "welcome": "Butterflies are normal. Today: turning fear into fuel.",
+      "habit": { "text": "Try box breathing now: in4, hold4, out4, hold4 — five rounds.", "minutes": 3 },
+      "thought": "Fear says 'what if I fail?'; preparation answers 'what if I win?'",
+      "lesson": {
+        "intro": "Fear-management toolkit:",
+        "points": [
+          "Physical: breathing, water, a walk — anxiety lives in the body first.",
+          "Mental: replace 'I'll fail' with 'I've prepared; I'll do my best today'.",
+          "Perspective: one exam is a chapter, not the whole story of your life."
+        ]
+      },
+      "activity": "Write a calming mantra for exam moments and rehearse it three times aloud.",
+      "quiz": [
+        {
+          "q": "Box breathing helps because it",
+          "options": ["Calms the body's alarm system", "Adds knowledge", "Stops all feelings"],
+          "answer": 0,
+          "why": "Slow exhalation switches off the fight-or-flight response."
+        }
+      ],
+      "closing": "Fear-tamed! Tomorrow: asking for help without shame."
+    },
+    {
+      "day": 77,
+      "stage": 2,
+      "title": "Asking for Help",
+      "minutes": 12,
+      "welcome": "Strength is knowing when to ask. Today: how to get help efficiently and without shame.",
+      "habit": { "text": "Ask one genuine doubt today — to a teacher, parent or older student.", "minutes": 3 },
+      "thought": "Unasked doubts quietly compound into failure.",
+      "lesson": {
+        "intro": "The art of the good question:",
+        "points": [
+          "Prepare first: try, note where you stuck — 'I tried X, got stuck at Y' earns respect.",
+          "Ask the right person: subject teacher for concepts, seniors for tips.",
+          "Follow up: after help, summarize back — confirms understanding."
+        ]
+      },
+      "activity": "Make a 'doubt list' page: questions to ask this week. Empty it by Friday.",
+      "quiz": [
+        {
+          "q": "The best way to ask for help is to",
+          "options": ["Show what you already tried", "Say 'I don't know anything'", "Wait for the teacher to guess"],
+          "answer": 0,
+          "why": "Effort plus a precise gap makes help easy to give."
+        }
+      ],
+      "closing": "Help-seeker skill! Tomorrow: the error diary."
+    },
+    {
+      "day": 78,
+      "stage": 2,
+      "title": "The Error Diary",
+      "minutes": 13,
+      "welcome": "Mistakes are data with excellent memory. Today: your system to harvest them.",
+      "habit": { "text": "Start an 'Error Diary': today, log one mistake and its lesson — that's it.", "minutes": 3 },
+      "thought": "The student who repeats mistakes didn't record them.",
+      "lesson": {
+        "intro": "How to run an error diary:",
+        "points": [
+          "Entry format: date, what went wrong, why, correct approach next time.",
+          "Review weekly: patterns appear — silly slips? rushed reading? weak topic?",
+          "Before every exam: read the diary, not the whole book — your personal greatest hits of errors."
+        ]
+      },
+      "activity": "Log your last three mistakes (school or games) with lessons in the diary tonight.",
+      "quiz": [
+        {
+          "q": "The main purpose of an error diary is to",
+          "options": ["Spot patterns and stop repeating mistakes", "Punish yourself", "Fill notebooks"],
+          "answer": 0,
+          "why": "Pattern recognition converts failures into strategy."
+        }
+      ],
+      "closing": "Data-driven learner! Tomorrow: Week 11 review."
+    },
+    {
+      "day": 79,
+      "stage": 2,
+      "title": "Week 11 Review",
+      "minutes": 13,
+      "welcome": "Study-skills week done: notes, revision, exams, fear, help, errors.",
+      "habit": { "text": "Choose ONE study tool from this week to use for the next7 days — write it where you'll see it.", "minutes": 4 },
+      "thought": "Tools don't replace effort; they multiply it.",
+      "lesson": {
+        "intro": "Week 11 in one line:",
+        "points": [
+          "Own-words notes + active recall + spaced revision = durable learning.",
+          "Exam routine + breathing + perspective beat panic.",
+          "Ask early, log errors, review patterns."
+        ]
+      },
+      "activity": "Teach your error-diary system to a classmate — teaching cements it.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 11?",
+          "options": ["Revision strategies and error diary", "Traffic signals", "Cooking"],
+          "answer": 0,
+          "why": "Week 11 was the study and exam skills block."
+        }
+      ],
+      "closing": "Week 12: leadership and community — the officer's final Stage-2 skill."
+    },
+    {
+      "day": 80,
+      "stage": 2,
+      "title": "Leaders Serve First",
+      "minutes": 12,
+      "welcome": "Week 12: leadership. Not the badge — the behaviour.",
+      "habit": { "text": "Do the least glamorous task in your group today without being asked.", "minutes": 3 },
+      "thought": "Leaders carry trays before they carry titles.",
+      "lesson": {
+        "intro": "Service leadership:",
+        "points": [
+          "Leaders go first and last: first to effort, last to blame.",
+          "They make others better: credit out loud, cover weaknesses quietly.",
+          "In policing, senior officers eat after their team — service is the rank's real meaning."
+        ]
+      },
+      "activity": "Identify one leader you admire. List three serving behaviours they show.",
+      "quiz": [
+        {
+          "q": "Service leadership means",
+          "options": ["Doing the work and lifting others first", "Giving orders only", "Taking all credit"],
+          "answer": 0,
+          "why": "Leadership is measured in what you carry for others."
+        }
+      ],
+      "closing": "Servant leader! Tomorrow: leading by example."
+    },
+    {
+      "day": 81,
+      "stage": 2,
+      "title": "Leading by Example",
+      "minutes": 12,
+      "welcome": "Your habits are your loudest speech. Today: making yourself worth following.",
+      "habit": { "text": "Be the first to start and the last to stop in today's group task.", "minutes": 2 },
+      "thought": "Do what you ask of others — twice as visibly.",
+      "lesson": {
+        "intro": "Examples that lead:",
+        "points": [
+          "Punctuality, preparation, effort — visible consistency earns silent followership.",
+          "Owning your mistakes publicly gives others permission to be honest.",
+          "You cannot preach discipline at7:30 while arriving at8."
+        ]
+      },
+      "activity": "Pick one rule you'd set for a team. Follow it visibly for three days first.",
+      "quiz": [
+        {
+          "q": "The most persuasive way to set standards is",
+          "options": ["Following them visibly yourself", "Loud speeches only", "Punishing others"],
+          "answer": 0,
+          "why": "Observed behaviour outperforms announced intentions."
+        }
+      ],
+      "closing": "Example-setter! Tomorrow: organizing a community act."
+    },
+    {
+      "day": 82,
+      "stage": 2,
+      "title": "Organizing a Community Act",
+      "minutes": 13,
+      "welcome": "Small teams can do visible good. Today: how to organize one small community act.",
+      "habit": { "text": "Ask two friends or cousins: 'Want to do one good deed together this week?'", "minutes": 3 },
+      "thought": "One cleaned street inspires the next.",
+      "lesson": {
+        "intro": "The mini-project formula:",
+        "points": [
+          "Pick one clear act: clean-up, tree watering, awareness poster, helping a senior.",
+          "Plan: who, what, when (30–60 minutes max) — small and done beats big and planned.",
+          "After: photograph, thank participants, write3 lines of what you learned."
+        ]
+      },
+      "activity": "Draft a one-page plan for a small community act you could do in the next two weeks.",
+      "quiz": [
+        {
+          "q": "The best community act to start with is",
+          "options": ["Small, clear and completable", "Enormous and vague", "Something you'd never do"],
+          "answer": 0,
+          "why": "Completed small acts build momentum for bigger ones."
+        }
+      ],
+      "closing": "Community organizer! Tomorrow: digital leadership."
+    },
+    {
+      "day": 83,
+      "stage": 2,
+      "title": "Digital Leadership",
+      "minutes": 12,
+      "welcome": "Leadership online: your comments, shares and silence all speak.",
+      "habit": { "text": "Post or forward nothing negative today; share one useful or kind thing instead.", "minutes": 2 },
+      "thought": "The screen doesn't change your character — it reveals it.",
+      "lesson": {
+        "intro": "Being a leader in the feed:",
+        "points": [
+          "Think before commenting: would you say it face-to-face with the same tone?",
+          "Refuse to spread unverified forwards — facts first, always.",
+          "Uplift: correct kindly, credit creators, defend those being mocked."
+        ]
+      },
+      "activity": "Audit your last10 online actions: how many were useful, neutral or harmful? Plan one upgrade.",
+      "quiz": [
+        {
+          "q": "Before sharing a forward you should",
+          "options": ["Verify it's true first", "Share instantly", "Add your own guess"],
+          "answer": 0,
+          "why": "Unverified shares multiply misinformation."
+        }
+      ],
+      "closing": "Feed responsible! Tomorrow: mentoring younger kids."
+    },
+    {
+      "day": 84,
+      "stage": 2,
+      "title": "Mentoring Younger Kids",
+      "minutes": 13,
+      "welcome": "The best way to solidify learning: teach it to someone smaller than you.",
+      "habit": { "text": "Help a younger child with one task today — homework, a game, a chore.", "minutes": 5 },
+      "thought": "To teach well, you must first truly understand.",
+      "lesson": {
+        "intro": "Mentoring basics:",
+        "points": [
+          "Patience first: explain at their pace, not yours.",
+          "Encourage loudly: praise effort — young minds imprint on feedback.",
+          "You're building your future teaching skills and their confidence simultaneously."
+        ]
+      },
+      "activity": "Teach a younger child one safety rule from this course (112, road safety, or handwashing).",
+      "quiz": [
+        {
+          "q": "When mentoring a younger child, your first priority is",
+          "options": ["Patience at their pace", "Showing how smart you are", "Finishing fast"],
+          "answer": 0,
+          "why": "Learning happens in safety, not in rush."
+        }
+      ],
+      "closing": "Mentor mode! Tomorrow: setting goals for Stage 3."
+    },
+    {
+      "day": 85,
+      "stage": 2,
+      "title": "Goal-Setting for Stage 3",
+      "minutes": 13,
+      "welcome": "Stage 2 ends in5 days. Today you set the goals that Stage3 (days91–180) will serve.",
+      "habit": { "text": "Write three Stage-3 goals: one knowledge, one skill, one habit — specific and measurable.", "minutes": 5 },
+      "thought": "A goal without a measure is just a wish with spelling.",
+      "lesson": {
+        "intro": "SMART-ish goals for young officers:",
+        "points": [
+          "Specific: 'Finish general awareness basics' not 'study more'.",
+          "Measurable: put a number — pages, days, minutes.",
+          "Time-bound: attach it to a date inside Stage3."
+        ]
+      },
+      "activity": "Turn one vague goal into a measurable one with a deadline. Show a family member.",
+      "quiz": [
+        {
+          "q": "A measurable goal looks like",
+          "options": ["'Read20 pages daily for30 days'", "'Read more'", "'Be smart'"],
+          "answer": 0,
+          "why": "Numbers make progress visible and honest."
+        }
+      ],
+      "closing": "Goals locked! Tomorrow: Week 12 review."
+    },
+    {
+      "day": 86,
+      "stage": 2,
+      "title": "Week 12 Review",
+      "minutes": 13,
+      "welcome": "Leadership week done: service, example, community acts, digital conduct, mentoring, goals.",
+      "habit": { "text": "Summarize Week 12 in three sentences from memory — then check against your notes.", "minutes": 4 },
+      "thought": "Leaders are made in weekly reviews like this one.",
+      "lesson": {
+        "intro": "Week 12 in one line:",
+        "points": [
+          "Serve first, lead by visible example, act small and finish.",
+          "Be a force for good online; mentor those behind you.",
+          "Set measurable goals before each new stage."
+        ]
+      },
+      "activity": "Share your Stage-3 goals with an accountability partner — set a weekly check-in.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 12?",
+          "options": ["Service leadership and mentoring", "Number plates", "First aid"],
+          "answer": 0,
+          "why": "Week 12 closed Stage2 with leadership and community skills."
+        }
+      ],
+      "closing": "Stage 2 finale begins tomorrow — the great audit and celebration!"
+    },
+    {
+      "day": 87,
+      "stage": 2,
+      "title": "The Great Habit Audit",
+      "minutes": 14,
+      "welcome": "Day87: audit every habit you've built since Day31. Keepers, adjusters, droppers.",
+      "habit": { "text": "List your current daily habits in two columns: serving your goal / working against it.", "minutes": 6 },
+      "thought": "Habits you don't audit, you inherit by accident.",
+      "lesson": {
+        "intro": "The final audit framework:",
+        "points": [
+          "Keep: automatic good habits — never negotiate with these.",
+          "Adjust: good habits that keep slipping — shrink them or move their anchor.",
+          "Replace: bad habits — swap, don't just delete: scroll →2-minute stretch."
+        ]
+      },
+      "activity": "Design your 'perfect ordinary day' timetable using only your keeper habits.",
+      "quiz": [
+        {
+          "q": "Replacing a bad habit works better than",
+          "options": ["Deleting it with nothing in its place", "Keeping it", "Hiding it"],
+          "answer": 0,
+          "why": "Vacuums get refilled; deliberate replacements hold ground."
+        }
+      ],
+      "closing": "Audited! Tomorrow: your fitness checkpoint."
+    },
+    {
+      "day": 88,
+      "stage": 2,
+      "title": "Fitness Checkpoint",
+      "minutes": 14,
+      "welcome": "Measure your progress: today you record your baseline numbers for real.",
+      "habit": { "text": "Warm up thoroughly before testing — injury-free testing is smart testing.", "minutes": 5 },
+      "thought": "What gets measured gets improved.",
+      "movement": "Record three numbers:2-minute jog distance, max gentle push-ups,30-second stretch reach.",
+      "lesson": {
+        "intro": "How to test fairly:",
+        "points": [
+          "Same conditions each time: time of day, warm-up, clothing.",
+          "Record honestly — numbers are for progress, not pride.",
+          "Compare to Day38's start: even +1 rep is real growth."
+        ]
+      },
+      "activity": "Write your three checkpoint numbers and the date. They'll be retested at Stage4's end.",
+      "quiz": [
+        {
+          "q": "Fitness numbers should be recorded",
+          "options": ["Honestly, for progress tracking", "Only when they look good", "Never"],
+          "answer": 0,
+          "why": "Honest data is the only data that helps."
+        }
+      ],
+      "closing": "Baseline set! Tomorrow: your2-minute communication showcase."
+    },
+    {
+      "day": 89,
+      "stage": 2,
+      "title": "Communication Showcase",
+      "minutes": 13,
+      "welcome": "Stage 2's finale performance: a polished2-minute talk applying every Week-8 skill.",
+      "habit": { "text": "Rehearse twice standing up with eye contact — once for a family audience.", "minutes": 6 },
+      "thought": "Rehearsal is where confidence is manufactured.",
+      "lesson": {
+        "intro": "Showcase checklist:",
+        "points": [
+          "Hook opening, three points, strong close — the structure you learned on Day54.",
+          "Clear voice from the belly, steady pace, gentle eye contact.",
+          "Pick your own topic: your goal, your town, or your Stage-2 journey."
+        ]
+      },
+      "activity": "Deliver your showcase talk to family. Ask for one praise and one improvement.",
+      "quiz": [
+        {
+          "q": "Your showcase talk should have",
+          "options": ["Hook + three points + close", "Twenty points", "No structure"],
+          "answer": 0,
+          "why": "Structure is what makes talks memorable."
+        }
+      ],
+      "closing": "Performer ready! Tomorrow: Stage 2 grand completion."
+    },
+    {
+      "day": 90,
+      "stage": 2,
+      "title": "Stage 2 Grand Completion",
+      "minutes": 15,
+      "welcome": "NINETY DAYS. You have built habits, skills, values and voice. Today we seal Stage 2.",
+      "habit": { "text": "Tidy your entire study space and display your Day31 habit list with today's ticks.", "minutes": 5 },
+      "thought": "Ninety days ago you made a list. Today the list made you.",
+      "movement": "Full fitness routine one more time — compare how it feels to Day38.",
+      "lesson": {
+        "intro": "Everything Stage 2 built:",
+        "points": [
+          "Habits: routine, focus sprints, digital rules, tidiness, punctuality, fitness, sleep.",
+          "Skills: communication, investigation basics, study system, leadership.",
+          "Values: integrity, empathy, service, fair play, anti-corruption."
+        ]
+      },
+      "activity": "Write your Stage-2 completion letter:3 things you gained,2 habits you'll defend,1 goal for Stage3.",
+      "quiz": [
+        {
+          "q": "Stage 3 (days91–180) will focus on",
+          "options": ["Awareness, reasoning and teamwork foundations", "Nothing new", "Only sports"],
+          "answer": 0,
+          "why": "Stage 3 turns habits into knowledge foundations."
+        },
+        {
+          "q": "Your greatest tool from Stage 2 is",
+          "options": ["The habits you now run on autopilot", "A lucky charm", "Nothing"],
+          "answer": 0,
+          "why": "Automatic good habits are the compounding asset."
+        }
+      ],
+      "closing": "STAGE 2 COMPLETE, OFFICER! 🏆 Day91 opens Stage 3: foundations of awareness and reasoning."
     }
   ]
 }

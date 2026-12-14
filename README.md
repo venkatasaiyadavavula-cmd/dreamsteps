@@ -32,15 +32,16 @@ npm run preview    # serve the production build
 | Onboarding (language → age group → goal → daily time) | ✅ |
 | English + Telugu + Hindi UI, language selector in top bar | ✅ |
 | 16 goals in the catalog (every ambition has a path) | ✅ |
-| Police course — School (**Stage 1 complete: Day 1–30 EN + TE, Stage 2: Day 31–50 EN**) | ✅ |
+| Police course — School (**Stages 1–2 complete: Day 1–90 EN, Day 1–30 TE**) | ✅ |
 | Police course — Youth (Day 1–3, EN + TE) | ✅ |
 | Police course — Adults (Day 1–3, EN + TE) | ✅ |
 | Doctor course — School (Day 1–3, EN + TE) | ✅ |
 | Teacher course — School (Day 1–3, EN + TE) | ✅ |
+| Engineer course — School (Day 1–3, EN + TE) | ✅ |
 | Daily lesson flow: habit → thought → lesson → activity → quiz | ✅ |
 | **Games: Knowledge Ladder** (climb 5 levels with your own quiz questions) | ✅ |
 | **Games: Memory Match** (flip & match words with meanings) | ✅ |
-| Sunday Skills (Communication — 5 Sundays, EN + TE) | ✅ |
+| Sunday Skills (Communication + First-Aid — 5 Sundays each, EN + TE) | ✅ |
 | Progress map, badges, encouraging (no-guilt) messaging | ✅ |
 | Translation fallback: missing days auto-fill from English (banner shown) | ✅ |
 | Local progress saving (browser storage, no accounts) | ✅ |
@@ -116,9 +117,9 @@ Open `content/courses/<goal>/<age>/<lang>.json` and append to `days`:
 
 1. **Phase 1:** working web app + pilot content ✅
 2. **Phase 2 (current):** expand courses toward 365 days, add more goals ✅ in progress
-   - done: Police School Stage 1 fully translated (Day 30), Stage 2 through Day 50,
-     Doctor + Teacher courses, Knowledge Ladder + Memory Match games, translation fallback
-   - next: Police School Day 51–90, Engineer course, Youth/Adults expansion, more skills
+   - done: Police School Stages 1–2 (Day 90 EN, Day 30 TE), Doctor + Teacher + Engineer
+     courses, Knowledge Ladder + Memory Match games, First-Aid skill, translation fallback
+   - next: Police Stage 3 (Day 91–180), TE translation catch-up, Youth/Adults expansion
 3. **Phase 3:** more languages (Tamil content, Bengali…), more games
 4. **Phase 4:** pilot testing with students, parents and teachers
 5. **Phase 5:** mobile app + growth

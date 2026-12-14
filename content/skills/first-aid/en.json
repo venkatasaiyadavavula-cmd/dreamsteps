@@ -1,0 +1,37 @@
+{
+  "id": "first-aid",
+  "order": 2,
+  "emoji": "🩹",
+  "names": {
+    "en": "First-Aid Basics",
+    "te": "ఫస్ట్-ఎయిడ్ పునాదులు",
+    "hi": "प्राथमिक उपचार"
+  },
+  "sundays": [
+    {
+      "title": "Calling for help the right way",
+      "activity": "With a family member, practise the emergency script twice: your name, what happened, where you are — on112 (pretend dial).",
+      "tip": "Location first. Help that doesn't know where you are can't arrive."
+    },
+    {
+      "title": "Cuts and scrapes",
+      "activity": "Demonstrate on yourself (with supplies): wash a small cut with clean water, pat dry, cover with a dressing. Explain each step aloud.",
+      "tip": "Clean water first, always. No dust, no spit — that's a myth."
+    },
+    {
+      "title": "Falls and sprains",
+      "activity": "Learn the kid-friendly memory: Rest, Ice (cloth-wrapped), Compression (gentle), Elevate. Demonstrate on a teddy bear or sibling's finger.",
+      "tip": "If pain is severe or it doesn't settle, adult + medical help — always."
+    },
+    {
+      "title": "Burns and nosebleeds",
+      "activity": "Practise two responses: cool running water for10 minutes on a minor burn simulation (say the steps); lean forward and pinch the soft part of the nose for a nosebleed.",
+      "tip": "Never butter a burn; never lean back with a nosebleed."
+    },
+    {
+      "title": "Build your home kit",
+      "activity": "With family, check and stock a first-aid box: dressings, antiseptic, gloves, thermometer. Make an inventory list and tape it inside the lid.",
+      "tip": "A kit you haven't checked is a kit that fails when needed."
+    }
+  ]
+}
