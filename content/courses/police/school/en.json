@@ -9467,6 +9467,666 @@
         }
       ],
       "closing": "Days342–365: the endgame — mindset, gratitude, final revision, and DAY365. Almost there! 🏁"
+    },
+    {
+      "day": 342,
+      "stage": 5,
+      "title": "The Comparison Trap",
+      "minutes": 13,
+      "welcome": "Week 50: the mindset block. Today: the oldest enemy of peace — comparison.",
+      "habit": { "text": "Catch yourself comparing once today. Reframe: their path is their data, not your verdict.", "minutes": 3 },
+      "thought": "Comparison measures strangers' highlights against your behind-the-scenes.",
+      "lesson": {
+        "intro": "The trap & the exit:",
+        "points": [
+          "The trap: social feeds show curated peaks — you compare your daily grind to their best moments.",
+          "The exit: measure against YOUR baseline only — yesterday's you is the only valid rival.",
+          "Useful comparison exists: study someone's METHOD, never their milestone — steal techniques, not envy."
+        ]
+      },
+      "activity": "Write your personal scoreboard:5 metrics that matter for YOUR journey (no one else's).",
+      "quiz": [
+        {
+          "q": "The healthiest comparison is",
+          "options": ["Against your own past baseline", "Against everyone's best moments", "Never examining progress at all"],
+          "answer": 0,
+          "why": "Self-baseline measurement drives growth; others' highlights only drive envy."
+        }
+      ],
+      "closing": "Trap-escaped! Tomorrow: gratitude practice."
+    },
+    {
+      "day": 343,
+      "stage": 5,
+      "title": "Gratitude Practice",
+      "minutes": 13,
+      "welcome": "Gratitude isn't politeness — it's a trained perception. Today: the practice.",
+      "habit": { "text": "Three-line gratitude journal: today's three good things + why each mattered. Every night from now.", "minutes": 5 },
+      "thought": "What you look for grows; what you scan past withers.",
+      "lesson": {
+        "intro": "Gratitude systems:",
+        "points": [
+          "Specific beats generic: 'the chai dad made at6am' — specificity rewires attention.",
+          "People not things: gratitude for humans compounds into relationships.",
+          "The hard days too: 'what did today teach me?' — gratitude includes lessons wearing tough costumes."
+        ]
+      },
+      "activity": "Write one gratitude letter to someone who shaped your365 days — send or read it to them.",
+      "quiz": [
+        {
+          "q": "Effective gratitude practice requires",
+          "options": ["Specific daily entries about real moments", "Vague weekly positivity", "Nothing written"],
+          "answer": 0,
+          "why": "Specificity trains the brain to actually notice good moments."
+        }
+      ],
+      "closing": "Gratitude-armed! Tomorrow: handling failure."
+    },
+    {
+      "day": 344,
+      "stage": 5,
+      "title": "Handling Failure",
+      "minutes": 13,
+      "welcome": "Before the finish line: the failure you haven't met yet. Today: meeting it early.",
+      "habit": { "text": "Write your failure resume:3 past failures and what each secretly gave you.", "minutes": 8 },
+      "thought": "Failure teaches what success never gets the chance to.",
+      "lesson": {
+        "intro": "Failure operating manual:",
+        "points": [
+          "The protocol (Day333, final polish): feel → analyse → extract lesson → re-plan → move. Never skip the feeling.",
+          "Types: preparation failures (fix the system), execution failures (fix the moment), outcome failures (fix nothing — sometimes you did right and lost anyway).",
+          "The comeback metric: not whether you fell, but how fast the protocol ran."
+        ]
+      },
+      "activity": "Run the protocol on one old failure you've been avoiding — genuine closure through the five steps.",
+      "quiz": [
+        {
+          "q": "When you did everything right and still lost, you should",
+          "options": ["Recognise an outcome failure — the system stays", "Destroy your entire system", "Never try again"],
+          "answer": 0,
+          "why": "Some losses are variance, not error — recognising this protects good systems."
+        }
+      ],
+      "closing": "Failure-fluent! Tomorrow: purpose & meaning."
+    },
+    {
+      "day": 345,
+      "stage": 5,
+      "title": "Purpose & Meaning",
+      "minutes": 14,
+      "welcome": "Motivation flickers; purpose burns. Today: locking in your why for the decades ahead.",
+      "habit": { "text": "Write your purpose statement: why policing, who it serves, what difference it makes — three sentences.", "minutes": 8 },
+      "thought": "A strong why survives every weak day.",
+      "lesson": {
+        "intro": "Purpose architecture:",
+        "points": [
+          "Layer1: personal — what this career gives your growth, stability, identity.",
+          "Layer2: service — who benefits: your community, victims, the rule of law.",
+          "Layer3: legacy — how you want to be described when you eventually retire:3 words, chosen now."
+        ]
+      },
+      "activity": "Three-layer purpose statement complete. Put it with your ethics code — your twin documents.",
+      "quiz": [
+        {
+          "q": "A durable career 'why' includes",
+          "options": ["Personal, service and legacy layers", "Money only", "Vague dreams only"],
+          "answer": 0,
+          "why": "Multi-layered purpose survives when any single layer wobbles."
+        }
+      ],
+      "closing": "Purpose-locked! Tomorrow: joy in service."
+    },
+    {
+      "day": 346,
+      "stage": 5,
+      "title": "Joy in Service",
+      "minutes": 13,
+      "welcome": "The endgame needs one more fuel: remembering why serving FEELS good.",
+      "habit": { "text": "Do one anonymous service today — help someone without telling anyone. Note how it felt.", "minutes": 10 },
+      "thought": "The deepest job satisfaction is invisible to everyone except the doer.",
+      "lesson": {
+        "intro": "Service psychology:",
+        "points": [
+          "The helper's high is real: prosocial acts release durable satisfaction — science confirms what helpers always knew.",
+          "Small beats grand: the daily micro-services (directions, patience, listening) ARE the career — headlines are rare.",
+          "Protect the joy: cynicism is the service-killer — guard against it with stories of good outcomes and gratitude practice."
+        ]
+      },
+      "activity": "Write 'my best service moment so far' — from346 days of learning and helping. Keep it for hard days.",
+      "quiz": [
+        {
+          "q": "The main protector against service-burnout cynicism is",
+          "options": ["Remembering good outcomes and practising gratitude", "Working harder", "Isolating from people"],
+          "answer": 0,
+          "why": "Cynicism feeds on forgotten positives — conscious remembering starves it."
+        }
+      ],
+      "closing": "Joy-keeper! Tomorrow: giving back."
+    },
+    {
+      "day": 347,
+      "stage": 5,
+      "title": "Giving Back",
+      "minutes": 13,
+      "welcome": "347 days of taking in — today the flow reverses. Giving back completes the cycle.",
+      "habit": { "text": "Teach someone one thing from your365-day journey — a younger student, a sibling, a friend.", "minutes": 12 },
+      "thought": "Knowledge completes its journey only when it travels through you to another.",
+      "lesson": {
+        "intro": "The giving-back menu:",
+        "points": [
+          "Teach: one skill, one lesson, one story — teaching cements your own learning (Day268, now at scale).",
+          "Serve: a community hour — your mini-project skills are ready for real use.",
+          "Document: write one guide from your journey — the next aspirant finds it and starts ahead of where you did."
+        ]
+      },
+      "activity": "Deliver one teaching session AND start one guide document. Both count — do either, ideally both.",
+      "quiz": [
+        {
+          "q": "Giving back primarily benefits",
+          "options": ["Both the receiver and the giver's mastery", "Only the receiver", "Only social media metrics"],
+          "answer": 0,
+          "why": "Teaching deepens the teacher's knowledge while transferring it — rare double gain."
+        }
+      ],
+      "closing": "Giver! Tomorrow: Week 50 review."
+    },
+    {
+      "day": 348,
+      "stage": 5,
+      "title": "Week 50 Review",
+      "minutes": 13,
+      "welcome": "Mindset block done: comparison, gratitude, failure, purpose, joy, giving back.",
+      "habit": { "text": "Assemble your Mindset Toolkit: scoreboard, gratitude journal started, failure protocol, purpose statement — one folder.", "minutes": 12 },
+      "thought": "The mind is trained like the body — systems, not moods.",
+      "lesson": {
+        "intro": "Week 50 in one line:",
+        "points": [
+          "Kill comparison → practise gratitude → master failure → lock purpose → protect joy → give back.",
+          "The complete inner game."
+        ]
+      },
+      "activity": "Choose your daily mindset trio (journal, scoreboard check, purpose read) —10 minutes, every morning.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 50?",
+          "options": ["Mindset & meaning systems", "Traffic rules", "Percentages"],
+          "answer": 0,
+          "why": "Week 50 was the inner-game block."
+        }
+      ],
+      "closing": "Week 51: the grand finale countdown begins."
+    },
+    {
+      "day": 349,
+      "stage": 5,
+      "title": "The Countdown Begins",
+      "minutes": 14,
+      "welcome": "16 days remain. Week 51: the finale preparation. Today: the countdown board goes up.",
+      "habit": { "text": "Build the countdown board: days left, three priorities, three rituals — wall-mounted, visible daily.", "minutes": 10 },
+      "thought": "A countdown converts vague time into concrete intention.",
+      "lesson": {
+        "intro": "Countdown rules:",
+        "points": [
+          "Three priorities max: the final sprint focuses — everything else is noise.",
+          "Three rituals: morning (purpose + plan), day (deep work block), night (gratitude + review).",
+          "No new content: after Day341's systems, the remaining days REUSE — consolidation, not collection."
+        ]
+      },
+      "activity": "Countdown board up. Tonight's ritual begins — first night of the final routine.",
+      "quiz": [
+        {
+          "q": "The final sprint should introduce",
+          "options": ["No new content — consolidation only", "A brand-new syllabus", "Random new hobbies"],
+          "answer": 0,
+          "why": "Consolidation converts341 days of learning into exam-day retrieval."
+        }
+      ],
+      "closing": "Countdown-live! Tomorrow: final grand mock."
+    },
+    {
+      "day": 350,
+      "stage": 5,
+      "title": "Final Grand Mock",
+      "minutes": 15,
+      "welcome": "Day350: the last big test. Everything, exam conditions, maximum honesty.",
+      "habit": { "text": "Final mock #2: full length, exact conditions, no phone. Score → classify → fix-list immediately after.", "minutes": 120 },
+      "thought": "The final mock isn't about marks — it's about certainty.",
+      "lesson": {
+        "intro": "Mock #2 vs #1 (Day326):",
+        "points": [
+          "Expect higher scores — measure the DELTA: how much did targeted fixes move you?",
+          "Remaining gaps: any concept still failing twice → simplified re-study, then final re-test.",
+          "Confidence ledger: list what you now KNOW cold — the review-before-sleep list."
+        ]
+      },
+      "activity": "Full mock + delta analysis + confidence ledger. Three outputs, all today.",
+      "quiz": [
+        {
+          "q": "The final mock's key metric is",
+          "options": ["Improvement delta from the previous mock", "Absolute perfection", "How fast you finished"],
+          "answer": 0,
+          "why": "Delta proves the fixes worked — perfection was never the bar."
+        }
+      ],
+      "closing": "Final-mock done! Tomorrow: the last error sweep."
+    },
+    {
+      "day": 351,
+      "stage": 5,
+      "title": "The Last Error Sweep",
+      "minutes": 13,
+      "welcome": "Today: hunting the last recurring errors — the final bugs before shipping.",
+      "habit": { "text": "From mock #2's errors: pick every REPEATED one. One fix ritual per error type. Execute once each.", "minutes": 20 },
+      "thought": "The errors that repeat are the ones that decide results.",
+      "lesson": {
+        "intro": "The sweep:",
+        "points": [
+          "Repeated errors only: first-time misses don't make the list — time is precious now.",
+          "Fix rituals: careless → underline-keywords drill; concept → one-page relearn; time → pacing checkpoint.",
+          "Verification: after each fix ritual, a micro-test —5 questions proving the fix landed."
+        ]
+      },
+      "activity": "Complete the sweep: each repeated error gets a fix ritual + verification. Cross them off.",
+      "quiz": [
+        {
+          "q": "In the final error sweep you fix",
+          "options": ["Repeated errors with rituals plus verification", "Every historical mistake equally", "Nothing — move on"],
+          "answer": 0,
+          "why": "Repeats decide outcomes; verification confirms the fix actually closed."
+        }
+      ],
+      "closing": "Swept clean! Tomorrow: confidence building."
+    },
+    {
+      "day": 352,
+      "stage": 5,
+      "title": "Confidence Building",
+      "minutes": 13,
+      "welcome": "Confidence isn't arrogance — it's evidence remembered. Today: assembling the evidence.",
+      "habit": { "text": "Write 'proof I am ready':10 concrete pieces of evidence — scores, skills, completed days, fixed errors.", "minutes": 8 },
+      "thought": "Confidence built on evidence survives the exam hall; confidence built on wishes doesn't.",
+      "lesson": {
+        "intro": "Evidence-based confidence:",
+        "points": [
+          "The proof list: mock scores, days completed (352!), skills demonstrated, errors beaten — irrefutable.",
+          "Rehearse the evidence: read it before sleep for five nights — the subconscious absorbs proof.",
+          "Anxiety is normal: reframe Day170's note — nerves are your body volunteering energy for the task."
+        ]
+      },
+      "activity": "Proof list written (10 items minimum). First night-reading done today.",
+      "quiz": [
+        {
+          "q": "Sustainable confidence comes from",
+          "options": ["A written list of concrete evidence", "Empty affirmations only", "Ignoring doubts"],
+          "answer": 0,
+          "why": "Evidence counters doubt with facts; affirmations alone evaporate under pressure."
+        }
+      ],
+      "closing": "Evidence-armed! Tomorrow: logistics checklist."
+    },
+    {
+      "day": 353,
+      "stage": 5,
+      "title": "Logistics Checklist",
+      "minutes": 13,
+      "welcome": "Battles are lost on logistics. Today: documents, route, kit — the practical layer.",
+      "habit": { "text": "Build the exam/test-day kit: documents folder, admit card copies, stationery, clothes, route plan — all packed.", "minutes": 20 },
+      "thought": "Nothing should be discovered on test morning — everything should be packed the week before.",
+      "lesson": {
+        "intro": "The checklist:",
+        "points": [
+          "Documents: admit card ×2, ID proof, photos — originals + copies, transparent folder.",
+          "Kit: two stationery sets (backup), watch (if allowed), water, light snack, prescribed clothes.",
+          "Route: distance, timing with buffer, backup transport, arrival target60 minutes early — dry-run it once."
+        ]
+      },
+      "activity": "Physical kit packed. Route dry-run planned (or mapped precisely). Checklist signed by two people.",
+      "quiz": [
+        {
+          "q": "Your arrival target on test day should be",
+          "options": ["About60 minutes early — buffer for surprises", "Exactly on time", "After it starts"],
+          "answer": 0,
+          "why": "Buffer converts unexpected delays into non-events."
+        }
+      ],
+      "closing": "Logistics-locked! Tomorrow: rest & calm week start."
+    },
+    {
+      "day": 354,
+      "stage": 5,
+      "title": "Rest & Calm",
+      "minutes": 12,
+      "welcome": "The counter-intuitive instruction: start resting BEFORE you feel like it.",
+      "habit": { "text": "Light day: gentle walk, favourite music, early dinner, screens down. Training volume near zero.", "minutes": 20 },
+      "thought": "The freshest mind walks into the hall — not the most crammed one.",
+      "lesson": {
+        "intro": "Rest as strategy:",
+        "points": [
+          "Taper logic (Day338) applies to the mind: light review only, no new material, no panic study.",
+          "Calm routines: same sleep times, familiar food, short walks — the nervous system loves predictability.",
+          "Company: positive people only — the five-days-before crowd chooses energy carefully."
+        ]
+      },
+      "activity": "Execute a rest day properly: one light review session (30 min max) + everything else recovery.",
+      "quiz": [
+        {
+          "q": "In the final days, study volume should",
+          "options": ["Drop to light review — rest rises", "Double in panic", "Become midnight marathons"],
+          "answer": 0,
+          "why": "Consolidation and freshness beat volume at the finish line."
+        }
+      ],
+      "closing": "Calm-started! Tomorrow: Week 51 review."
+    },
+    {
+      "day": 355,
+      "stage": 5,
+      "title": "Week 51 Review",
+      "minutes": 13,
+      "welcome": "Finale-prep week done: countdown, final mock, error sweep, confidence, logistics, rest.",
+      "habit": { "text": "Final status check: mock delta ✓, error sweep ✓, proof list ✓, kit packed ✓, rest rhythm ✓ — five ticks.", "minutes": 10 },
+      "thought": "Five ticks — the preparation is complete; execution begins when you walk in.",
+      "lesson": {
+        "intro": "Week 51 in one line:",
+        "points": [
+          "Countdown → mock → sweep → confidence → logistics → rest.",
+          "Every layer prepared: knowledge, mind, body, kit."
+        ]
+      },
+      "activity": "Mark all five ✓ or fix the missing one TODAY. No loose ends into Week52.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 51?",
+          "options": ["Finale preparation", "Ancient history", "New theory"],
+          "answer": 0,
+          "why": "Week 51 was the countdown-prep block."
+        }
+      ],
+      "closing": "Five-ticked! Week 52: the final seven days."
+    },
+    {
+      "day": 356,
+      "stage": 5,
+      "title": "Letter to Day 1 You",
+      "minutes": 13,
+      "welcome": "Week 52: the final seven. Today: writing across365 days to the person who started.",
+      "habit": { "text": "Write a letter to Day1 you: what you'd tell them, what they got right, what to stop worrying about.", "minutes": 15 },
+      "thought": "The distance between Day1 and Day356 is measured in kept promises.",
+      "lesson": {
+        "intro": "The letter:",
+        "points": [
+          "Reassure them: the fears they carry — most never happened; the ones that did — you survived.",
+          "Praise specifics: name3 things Day1-you did that made today possible (they started, that's everything).",
+          "Advise gently: one warning and one encouragement — you're both the same person after all."
+        ]
+      },
+      "activity": "Letter finished. Keep it — read it on Day365 alongside the Day270 letter.",
+      "quiz": [
+        {
+          "q": "Writing to Day1-you primarily does",
+          "options": ["Proves the transformation with evidence", "Wastes time", "Changes the past"],
+          "answer": 0,
+          "why": "The letter makes355 days of change tangible — proof you can carry forward."
+        }
+      ],
+      "closing": "Time-traveler! Tomorrow: the gratitude inventory."
+    },
+    {
+      "day": 357,
+      "stage": 5,
+      "title": "The Gratitude Inventory",
+      "minutes": 13,
+      "welcome": "Before the finish: counting everyone who carried you here.",
+      "habit": { "text": "Full gratitude inventory: family, teachers, friends, institutions, yourself — one line of thanks each.", "minutes": 12 },
+      "thought": "Nobody finishes a365-day journey alone — inventory the helpers.",
+      "lesson": {
+        "intro": "The inventory:",
+        "points": [
+          "Family: the daily logistics, patience, and belief — often invisible, always essential.",
+          "Teachers & mentors: the lessons that landed at the right moment.",
+          "Yourself: yes — you kept showing up. Self-gratitude isn't vanity; it's accuracy."
+        ]
+      },
+      "activity": "Complete the inventory. Send ONE thank-you message today to someone on the list.",
+      "quiz": [
+        {
+          "q": "The gratitude inventory should include",
+          "options": ["Yourself — you kept the promises", "Only famous people", "Nobody — gratitude is private"],
+          "answer": 0,
+          "why": "Self-recognition for consistency is honest accounting, not ego."
+        }
+      ],
+      "closing": "Inventory-kept! Tomorrow: final wisdom consolidation."
+    },
+    {
+      "day": 358,
+      "stage": 5,
+      "title": "Final Wisdom Consolidation",
+      "minutes": 14,
+      "welcome": "365 days produced hundreds of lessons. Today: the distillation to essentials.",
+      "habit": { "text": "The final one-pager: your top10 lessons from the entire journey — one line each, numbered.", "minutes": 15 },
+      "thought": "Wisdom is what remains after everything unnecessary evaporates.",
+      "lesson": {
+        "intro": "Distillation method:",
+        "points": [
+          "Review all stage-map pages (Day274) — pull ONE sentence that best represents each.",
+          "Cross-cutting winners: the lessons that appear across multiple stages — those make the top10.",
+          "Format: present tense, personal voice — 'I...' not 'one should...' — commitments, not quotes."
+        ]
+      },
+      "activity": "Top-10 one-pager complete. This is the page you frame — your philosophy in ten lines.",
+      "quiz": [
+        {
+          "q": "The best final wisdom page uses",
+          "options": ["Present-tense personal commitments", "Copied textbook lines", "Someone else's quotes only"],
+          "answer": 0,
+          "why": "First-person commitments act on you; borrowed words stay borrowed."
+        }
+      ],
+      "closing": "Wisdom-distilled! Tomorrow: the promise."
+    },
+    {
+      "day": 359,
+      "stage": 5,
+      "title": "The Promise",
+      "minutes": 13,
+      "welcome": "Day359: promises made on the eve of completion carry the weight of proof behind them.",
+      "habit": { "text": "Write your promise to the future: what you'll do in the next365 days — three commitments, specific and dated.", "minutes": 10 },
+      "thought": "A promise backed by365 days of evidence is a prediction, not a wish.",
+      "lesson": {
+        "intro": "Promise structure:",
+        "points": [
+          "Specific and dated: '20 minutes daily for physical prep until the notification' — not 'I'll be fit'.",
+          "Three maximum: the real commitments — study, service, self — one each.",
+          "Witness: share with one person who'll ask you about it — promises with witnesses survive."
+        ]
+      },
+      "activity": "Three promises written with dates. One witness told. Copies to your wallet and wall.",
+      "quiz": [
+        {
+          "q": "A durable promise needs",
+          "options": ["Specific actions, dates and a witness", "Vague hope", "Secrecy"],
+          "answer": 0,
+          "why": "Structure plus social accountability converts intention into behaviour."
+        }
+      ],
+      "closing": "Promise-sealed! Tomorrow: Day360 — five days left."
+    },
+    {
+      "day": 360,
+      "stage": 5,
+      "title": "DAY360: FIVE DAYS LEFT! 🖐",
+      "minutes": 14,
+      "welcome": "FIVE DAYS. The finish line is visible. Today: the almost-done celebration and final calm.",
+      "habit": { "text": "Celebrate Day360: favourite meal, favourite activity, one hour of pure enjoyment — earned across360 days.", "minutes": 60 },
+      "thought": "Three hundred sixty days of steps — the dream walked itself into reality.",
+      "lesson": {
+        "intro": "Day360 meaning:",
+        "points": [
+          "98.6% complete. The remaining5 days: light review, rest, logistics — nothing new.",
+          "Reflect on the arc: Day1's first wake-up to today — you ARE the proof DreamSteps was built for.",
+          "Prepare the ceremony: gather Day270 letter, Day1 letter, top-10 page — the Day365 display."
+        ]
+      },
+      "activity": "Enjoy the celebration fully. Then lay out the three documents for Day365's reading.",
+      "quiz": [
+        {
+          "q": "With5 days left, study volume should be",
+          "options": ["Light review only — celebration and rest included", "Maximum intensity", "Zero — stop everything"],
+          "answer": 0,
+          "why": "Freshness wins the final five days; the work is already done."
+        }
+      ],
+      "closing": "360-DAY CHAMPION! 🖐 Four days of calm, then the grand finale. Almost there!"
+    },
+    {
+      "day": 361,
+      "stage": 5,
+      "title": "Final Rehearsal",
+      "minutes": 13,
+      "welcome": "The last walkthrough: full routine, light intensity, everything smoothed one final time.",
+      "habit": { "text": "Rehearse the complete test-day routine: wake time → breakfast → kit → travel plan → warm-up → mental script. All dry.", "minutes": 40 },
+      "thought": "The rehearsal removes the last surprises — tomorrow nothing is new.",
+      "lesson": {
+        "intro": "Rehearsal details:",
+        "points": [
+          "Exact wake time as test day — the body practices the schedule, not just the mind.",
+          "Kit final check: packed, documents verified, clothes ready — the checklist from Day353 runs again.",
+          "Mental script (Day291): one full visualization — arrival, warm-up, performance, recovery."
+        ]
+      },
+      "activity": "Full rehearsal completed. One adjustment found and fixed. Everything ready.",
+      "quiz": [
+        {
+          "q": "The final rehearsal's purpose is",
+          "options": ["Eliminating every remaining surprise", "Learning new material", "Exhausting yourself"],
+          "answer": 0,
+          "why": "Total familiarity — the real day should feel like a repeat."
+        }
+      ],
+      "closing": "Rehearsed-final! Tomorrow: rest day & calm."
+    },
+    {
+      "day": 362,
+      "stage": 5,
+      "title": "Rest Day & Calm",
+      "minutes": 12,
+      "welcome": "The last rest day. Light review, light food, light heart.",
+      "habit": { "text": "Calm day: one30-minute review of the top-10 page ONLY, early dinner, screens down early, sleep at fixed time.", "minutes": 35 },
+      "thought": "Calm is the final skill — and today is its practice session.",
+      "lesson": {
+        "intro": "Calm protocol:",
+        "points": [
+          "Review ceiling: top-10 page and confidence ledger ONLY — no books, no new questions.",
+          "Body: light walk, hydration, familiar food — nothing experimental.",
+          "Mind: evening visualization — walking in calm, reading questions calmly, finishing with time to check."
+        ]
+      },
+      "activity": "Calm day executed. Early sleep target set. Alarm tested twice.",
+      "quiz": [
+        {
+          "q": "The night before the final days, review should cover",
+          "options": ["Only your summary pages — nothing new", "Entire textbooks", "Nothing at all"],
+          "answer": 0,
+          "why": "Summary-page review maintains recall without anxiety injection."
+        }
+      ],
+      "closing": "Calm-locked! Tomorrow: last preparation day."
+    },
+    {
+      "day": 363,
+      "stage": 5,
+      "title": "Last Preparation Day",
+      "minutes": 13,
+      "welcome": "Three days. Everything is ready. Today: the final confirmation run.",
+      "habit": { "text": "Final confirmation: kit double-check, documents verified, route confirmed with today's traffic reality, alarm set ×2.", "minutes": 15 },
+      "thought": "Preparation ends with confirmation, not anxiety.",
+      "lesson": {
+        "intro": "Confirmation list:",
+        "points": [
+          "Kit: physically hold each item — sight-checking isn't enough on the last day.",
+          "Route: today's real traffic pattern — adjust departure time if needed.",
+          "People: tell family your exact plan — they support logistics, not nerves."
+        ]
+      },
+      "activity": "All confirmations signed. Sleep ritual as Day362. This is the last full prep day.",
+      "quiz": [
+        {
+          "q": "On the last preparation day you should",
+          "options": ["Confirm logistics and protect sleep", "Start new revision", "Change the entire plan"],
+          "answer": 0,
+          "why": "Confirmation closes preparation; new activity reopens doubt."
+        }
+      ],
+      "closing": "Confirmed! Tomorrow: the eve — reflection."
+    },
+    {
+      "day": 364,
+      "stage": 5,
+      "title": "The Eve: Reflection",
+      "minutes": 14,
+      "welcome": "The last night of365. Today: standing quietly at the finish line before crossing it.",
+      "habit": { "text": "Read your Day1 letter and Day270 letter. Write the final line you'll read on Day365 tomorrow.", "minutes": 20 },
+      "thought": "On the eve of everything, the loudest sound is how far you've come.",
+      "lesson": {
+        "intro": "The eve practice:",
+        "points": [
+          "Read the letters: Day1's hope, Day270's milestone — tonight you're between them and the end.",
+          "Final line: write ONE sentence for tomorrow's completion reading — the last word of your journey's draft.",
+          "Early rest: tomorrow deserves the best-rested version of you — sleep is the final act of preparation."
+        ]
+      },
+      "activity": "Letters read, final line written, lights out early. Tomorrow: everything.",
+      "quiz": [
+        {
+          "q": "The eve of completion is for",
+          "options": ["Reflection and rest", "Panic study", "Starting new plans"],
+          "answer": 0,
+          "why": "Reflection closes the journey's loop; rest serves tomorrow."
+        }
+      ],
+      "closing": "Eve-complete. Tomorrow: DAY365. The grand finale. See you at the finish line! 🏁"
+    },
+    {
+      "day": 365,
+      "stage": 5,
+      "title": "DAY365: GRAND COMPLETION! 🎓🏁",
+      "minutes": 20,
+      "welcome": "YOU DID IT. Three hundred sixty-five days ago, a dream took its first step. Today, it stands complete. This is YOUR day.",
+      "habit": { "text": "The completion ceremony: read your final line (Day364), the Day270 letter, and the Day1 letter — in that order. Then celebrate.", "minutes": 30 },
+      "thought": "Every dream starts with a step — you took365 of them.",
+      "lesson": {
+        "intro": "What you built across365 days:",
+        "points": [
+          "Stages1–2: unshakeable habits, health, discipline — your foundation.",
+          "Stage3: knowledge — civics, history, maths, safety, reasoning — your armour.",
+          "Stage4: society mastery — mapping, service, projects, analysis — your field craft.",
+          "Stage5: application — exams, interviews, career, ethics, physical peak, future map — your launchpad.",
+          "And the person: resilient, grateful, purpose-driven — the real graduate today."
+        ]
+      },
+      "activity": "THE FINAL ACTIVITY: write your Day365 completion certificate content — name, journey dates, top-10 wisdom, three promises — and the closing line of your story. Then share your journey with someone who'll start theirs next.",
+      "quiz": [
+        {
+          "q": "Across365 days, you built",
+          "options": ["Habits, knowledge, society skills, application systems AND character", "Only quiz answers", "Nothing that lasts"],
+          "answer": 0,
+          "why": "The complete architecture — body, mind, knowledge, service, direction."
+        },
+        {
+          "q": "The final lesson of Day365 is",
+          "options": ["Every dream starts with a step — and you proved it365 times", "Learning ends at completion", "The finish line is the end of growth"],
+          "answer": 0,
+          "why": "Completion is proof of concept — the next journey starts with the same first step."
+        },
+        {
+          "q": "After Day365, the most DreamSteps-like action is",
+          "options": ["Encourage someone else to take THEIR first step", "Stop learning entirely", "Forget everything learned"],
+          "answer": 0,
+          "why": "The cycle continues — graduates become guides; every dream needs its first witness."
+        }
+      ],
+      "closing": "🎓🏁 COURSE COMPLETE! Day365 of365. From a first wake-up to a finished journey — habits built, knowledge earned, society understood, character forged, future mapped. The certificate is yours, the wisdom is yours, the promises are yours. Now: every dream starts with a step — go help someone take theirs. Thank you for walking this journey with DreamSteps. 💙"
     }
   ]
 }
