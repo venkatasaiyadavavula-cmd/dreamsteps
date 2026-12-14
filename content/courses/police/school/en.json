@@ -5919,6 +5919,678 @@
         }
       ],
       "closing": "Team assembled! Days211+ run the project, review results, then Stage 4 continues into deeper society study."
+    },
+    {
+      "day": 211,
+      "stage": 4,
+      "title": "Project Week: Execution",
+      "minutes": 14,
+      "welcome": "Week 31: your community project goes live. Today: the first action week.",
+      "habit": { "text": "Execute milestone1 of your project today. Log: what was done, by whom, what surprised you.", "minutes": 30 },
+      "thought": "Plans meet reality in week one — adapt, don't abandon.",
+      "lesson": {
+        "intro": "Execution principles:",
+        "points": [
+          "Start visible: a small public beginning builds momentum — people join movement, not intentions.",
+          "Daily10-minute huddles: what's done, what's next, what's blocked — short beats long.",
+          "Document as you go: photos (with permission), notes, receipts — the report writes itself later."
+        ]
+      },
+      "activity": "Run your first week's milestone. Hold one10-minute team huddle and log it.",
+      "quiz": [
+        {
+          "q": "During project execution, daily short check-ins are valuable because",
+          "options": ["They surface blockers early", "They waste time", "They replace the plan"],
+          "answer": 0,
+          "why": "Small daily syncs prevent week-long drift."
+        }
+      ],
+      "closing": "Project running! Tomorrow: obstacles and adaptation."
+    },
+    {
+      "day": 212,
+      "stage": 4,
+      "title": "Obstacles & Adaptation",
+      "minutes": 13,
+      "welcome": "Something will go wrong this week. Today: the adaptation mindset.",
+      "habit": { "text": "When an obstacle hits today: write 'problem → options → choice → why' before reacting.", "minutes": 6 },
+      "thought": "The obstacle is part of the path, not a block of it.",
+      "lesson": {
+        "intro": "Adaptation method:",
+        "points": [
+          "Common obstacles: low turnout, permission delays, weather, helper absence — list yours in advance.",
+          "Options thinking: never one path — always2–3 alternatives ready (backup day, smaller scope, different helper).",
+          "Keep the goal, flex the method: '10 bags cleared' stays; the date or team can move."
+        ]
+      },
+      "activity": "Write your project's top3 risks with one backup plan each — before they strike.",
+      "quiz": [
+        {
+          "q": "When an obstacle hits a project you should",
+          "options": ["Keep the goal, flex the method", "Abandon everything", "Blame the team"],
+          "answer": 0,
+          "why": "Goals are fixed stars; routes are adjustable roads."
+        }
+      ],
+      "closing": "Adaptive! Tomorrow: mid-project review."
+    },
+    {
+      "day": 213,
+      "stage": 4,
+      "title": "Mid-Project Review",
+      "minutes": 13,
+      "welcome": "Halfway through your project month: the mirror moment.",
+      "habit": { "text": "Mid-review: milestone progress %, team energy, one thing to start, one to stop.", "minutes": 10 },
+      "thought": "A project without review is a project without a steering wheel.",
+      "lesson": {
+        "intro": "Review questions:",
+        "points": [
+          "Progress: milestone1 done? Ahead/behind — and why (honest, not defensive).",
+          "Quality: is the outcome as defined, or did scope creep quietly arrive?",
+          "People: is anyone overloaded or silent — check in privately; energy is a resource too."
+        ]
+      },
+      "activity": "Hold the mid-review with your team. Adjust the plan for weeks3–4 based on what you learn.",
+      "quiz": [
+        {
+          "q": "A mid-project review should primarily",
+          "options": ["Adjust the plan based on facts", "Celebrate only", "Wait for the end"],
+          "answer": 0,
+          "why": "Reviews exist to steer — catching drift at halfway is cheap."
+        }
+      ],
+      "closing": "Reviewer! Tomorrow: documentation habits."
+    },
+    {
+      "day": 214,
+      "stage": 4,
+      "title": "Documentation Habits",
+      "minutes": 12,
+      "welcome": "What isn't written didn't happen — for reports, credits and learning.",
+      "habit": { "text": "Create your project folder: photos, notes, lists, receipts — labelled with dates.", "minutes": 8 },
+      "thought": "Documentation is memory that survives people.",
+      "lesson": {
+        "intro": "Light documentation:",
+        "points": [
+          "One file per week: what happened, photos, numbers (people, items, hours), decisions taken.",
+          "Permission first: photos of people need consent — especially children; ask, or shoot objects/scenes.",
+          "Credits list: everyone who helped — named. Future volunteers join projects that recognise people."
+        ]
+      },
+      "activity": "Backfill this week's documentation file. Set a reminder for next week's.",
+      "quiz": [
+        {
+          "q": "Before photographing people for project documentation you must",
+          "options": ["Ask their permission", "Post immediately", "Crop out faces later"],
+          "answer": 0,
+          "why": "Consent is non-negotiable — especially for minors."
+        }
+      ],
+      "closing": "Documenter! Tomorrow: community feedback loops."
+    },
+    {
+      "day": 215,
+      "stage": 4,
+      "title": "Community Feedback Loops",
+      "minutes": 13,
+      "welcome": "Your project serves the community — so the community grades it. Today: collecting that grade.",
+      "habit": { "text": "Ask three beneficiaries/users of your project: 'What worked? What would you change?' Listen.", "minutes": 8 },
+      "thought": "Feedback is the community signing your work.",
+      "lesson": {
+        "intro": "Feedback method:",
+        "points": [
+          "Ask open: 'What would make this better?' beats 'Did you like it?'",
+          "Collect from users, not just friends — honest input comes from those affected.",
+          "Close the loop: tell people what changed because of their feedback — that doubles participation next time."
+        ]
+      },
+      "activity": "Collect five feedback points. Mark: keep, change, add — one action each.",
+      "quiz": [
+        {
+          "q": "Closing the feedback loop means",
+          "options": ["Telling people what changed because of their input", "Collecting more feedback", "Ignoring negative points"],
+          "answer": 0,
+          "why": "Visible response to input teaches the community their voice matters."
+        }
+      ],
+      "closing": "Feedback-smart! Tomorrow: project completion report."
+    },
+    {
+      "day": 216,
+      "stage": 4,
+      "title": "The Completion Report",
+      "minutes": 13,
+      "welcome": "Every project ends with a story told in facts. Today: writing yours.",
+      "habit": { "text": "Draft your completion report: goal → actions → numbers → feedback → lessons — one page.", "minutes": 12 },
+      "thought": "A completed project with no report teaches only you; with a report, it teaches everyone.",
+      "lesson": {
+        "intro": "Report structure:",
+        "points": [
+          "Headline: the goal and whether it was met (with numbers).",
+          "Body: timeline of actions, helpers credited, photos (consented), feedback quotes.",
+          "Lessons: what you'd do differently — honesty here is the most valuable section."
+        ]
+      },
+      "activity": "Finish the one-page report. Share it with your team and one outsider for their reaction.",
+      "quiz": [
+        {
+          "q": "The most valuable section of a completion report is",
+          "options": ["Honest lessons learned", "The longest photo gallery", "Self-praise"],
+          "answer": 0,
+          "why": "Lessons transfer the real learning to the next project."
+        }
+      ],
+      "closing": "Reporter! Tomorrow: celebrating and sustaining."
+    },
+    {
+      "day": 217,
+      "stage": 4,
+      "title": "Week 31 Review: Project Wrap",
+      "minutes": 13,
+      "welcome": "Project week done: execution, obstacles, reviews, docs, feedback, reports.",
+      "habit": { "text": "Celebrate with your team — thank everyone by name. Then close the folder properly.", "minutes": 15 },
+      "thought": "Celebration is closure; closure frees energy for what's next.",
+      "lesson": {
+        "intro": "Week 31 in one line:",
+        "points": [
+          "Execute visibly, adapt fast, review honestly, document always, report fully.",
+          "A finished project + grateful team = credibility for the next one."
+        ]
+      },
+      "activity": "Write your 'next project' seed note: one thing you'd do bigger now that you've done one.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 31?",
+          "options": ["Project execution and wrap", "Traffic rules", "Constitution"],
+          "answer": 0,
+          "why": "Week 31 ran the capstone project."
+        }
+      ],
+      "closing": "Week 32: digital society — governance and community online."
+    },
+    {
+      "day": 218,
+      "stage": 4,
+      "title": "E-Governance: Services Online",
+      "minutes": 13,
+      "welcome": "Week 32: the digital society. Today: government services that come to your phone.",
+      "habit": { "text": "Find one e-service your family uses or could use: certificate, bill, complaint — note the official portal.", "minutes": 8 },
+      "thought": "The queue you skip online was built before you were born.",
+      "lesson": {
+        "intro": "E-governance essentials:",
+        "points": [
+          "What's online: certificates (birth, income), bills, complaints, RTI, election services — varying by state.",
+          "Official portals only: .gov.in / state domains — lookalike sites steal data (Day155 rule).",
+          "Digital divide awareness: not everyone can use portals — helping elders navigate IS public service."
+        ]
+      },
+      "activity": "Walk a family member through one e-service process — you assist, they click.",
+      "quiz": [
+        {
+          "q": "When using e-governance services you should",
+          "options": ["Use only official .gov.in / state portals", "Click links from WhatsApp", "Share OTP for 'verification'"],
+          "answer": 0,
+          "why": "Impersonation sites harvest data — always type official addresses yourself."
+        }
+      ],
+      "closing": "E-citizen! Tomorrow: the digital divide."
+    },
+    {
+      "day": 219,
+      "stage": 4,
+      "title": "The Digital Divide",
+      "minutes": 12,
+      "welcome": "Technology helps many — and leaves some behind. Today: seeing both sides.",
+      "habit": { "text": "Notice today: who around you struggles with phones/apps? Note one way you could help.", "minutes": 5 },
+      "thought": "A society's tech level is measured by how it treats its slowest adopter.",
+      "lesson": {
+        "intro": "Understanding the divide:",
+        "points": [
+          "Causes: device cost, network, language (many apps are English-first), digital literacy, age.",
+          "Consequences: those left out miss benefits — banking, services, information, voice.",
+          "Your role: patient teaching, simple language, written steps for elders — inclusion in action."
+        ]
+      },
+      "activity": "Make a one-page 'digital help guide' for a grandparent:3 tasks, screenshots or drawn steps.",
+      "quiz": [
+        {
+          "q": "A key cause of the digital divide in India is",
+          "options": ["Language and literacy barriers besides cost", "Only device prices", "Nothing — everyone is online"],
+          "answer": 0,
+          "why": "Apps in English or complex interfaces exclude large populations."
+        }
+      ],
+      "closing": "Inclusion-minded! Tomorrow: community rumor control."
+    },
+    {
+      "day": 220,
+      "stage": 4,
+      "title": "Community Rumor Control",
+      "minutes": 13,
+      "welcome": "Day206 touched local rumors. Today: the full response system — because rumors cause real harm.",
+      "habit": { "text": "Check one rumor circulating near you against an official source. Record verdict and source.", "minutes": 6 },
+      "thought": "A rumor unchecked becomes a belief; a belief unchecked becomes an action.",
+      "lesson": {
+        "intro": "Rumor response:",
+        "points": [
+          "Why they spread: fear, uncertainty, speed of sharing vs speed of verification.",
+          "Response: don't just say 'fake' — provide the correct fact with source, politely, to the same group.",
+          "Escalation: rumors causing panic or targeting groups → inform local authorities; they handle serious cases."
+        ]
+      },
+      "activity": "Draft a rumor-response template you can reuse: claim → check → fact → source → polite correction.",
+      "quiz": [
+        {
+          "q": "The best response to a local rumor is",
+          "options": ["Correct it politely with a verified source", "Share it to warn people", "Ignore it always"],
+          "answer": 0,
+          "why": "Corrections need to travel the same path as the rumor — with facts attached."
+        }
+      ],
+      "closing": "Rumor-fighter! Tomorrow: online community behaviour."
+    },
+    {
+      "day": 221,
+      "stage": 4,
+      "title": "Online Community Behaviour",
+      "minutes": 12,
+      "welcome": "Your town's groups are digital public spaces. Today: the etiquette that keeps them useful.",
+      "habit": { "text": "In one community group today: add value — a useful fact, a genuine thank-you, or a helpful answer.", "minutes": 4 },
+      "thought": "Digital public spaces decay without norms — norms are made by members.",
+      "lesson": {
+        "intro": "Group etiquette:",
+        "points": [
+          "Stay on purpose: buy-sell groups stay commercial; locality groups stay local — context matters.",
+          "No personal attacks: disagreement with respect (Day142 rule applies online too).",
+          "Privacy: don't share others' numbers, photos or disputes publicly — take private matters private."
+        ]
+      },
+      "activity": "Audit your own group behaviour this week: value added? Respect kept? Privacy protected?",
+      "quiz": [
+        {
+          "q": "Sharing someone's phone number in a public group without consent is",
+          "options": ["A privacy violation", "Helpful", "Standard practice"],
+          "answer": 0,
+          "why": "Personal data needs consent — public groups are not dumping grounds."
+        }
+      ],
+      "closing": "Group-civil! Tomorrow: social media and local elections."
+    },
+    {
+      "day": 222,
+      "stage": 4,
+      "title": "Social Media & Local Politics",
+      "minutes": 13,
+      "welcome": "Politics online is loud. Today: staying informed without losing your mind or your neutrality.",
+      "habit": { "text": "Read one local political issue from TWO different-leaning sources. Note what's common in both.", "minutes": 8 },
+      "thought": "Neutrality isn't ignorance — it's the discipline of holding multiple sources.",
+      "lesson": {
+        "intro": "Media literacy for citizens:",
+        "points": [
+          "Multiple sources: the same event from two angles reveals what each side emphasizes or omits.",
+          "Check claims: numbers, dates, quotes — verify before believing (the Day103 habit).",
+          "Future officers: political neutrality is a service requirement — practise holding opinions privately while learning widely."
+        ]
+      },
+      "activity": "Compare two reports of one local story: common facts, differing frames, your verdict.",
+      "quiz": [
+        {
+          "q": "Reading two leaning sources on one issue helps you",
+          "options": ["See both the common facts and the framing", "Pick the louder side", "Believe nothing ever"],
+          "answer": 0,
+          "why": " triangulation across sources is how truth emerges from noise."
+        }
+      ],
+      "closing": "Balanced reader! Tomorrow: e-waste and digital responsibility."
+    },
+    {
+      "day": 223,
+      "stage": 4,
+      "title": "E-Waste & Digital Responsibility",
+      "minutes": 12,
+      "welcome": "Every phone eventually dies. Today: where it goes — and your part.",
+      "habit": { "text": "Find broken electronics at home: chargers, earphones — pile them for proper recycling, not the bin.", "minutes": 6 },
+      "thought": "The cloud has a ground — and it's a landfill if we're careless.",
+      "lesson": {
+        "intro": "Digital responsibility:",
+        "points": [
+          "E-waste contains lead, mercury — throwing it in normal bins poisons soil and water.",
+          "Right path: brand take-back programs, authorised recyclers, e-waste collection drives.",
+          "Extend life: repair before replace, donate working devices — the greenest phone is the one you keep."
+        ]
+      },
+      "activity": "Family e-waste audit: list dead devices, find the nearest authorised collection point.",
+      "quiz": [
+        {
+          "q": "Old electronics should be",
+          "options": ["Given to authorised recyclers or take-back programs", "Thrown in household bins", "Buried in the garden"],
+          "answer": 0,
+          "why": "E-waste toxins require controlled processing — bins send them into soil and water."
+        }
+      ],
+      "closing": "E-waste wise! Tomorrow: Week 32 review."
+    },
+    {
+      "day": 224,
+      "stage": 4,
+      "title": "Week 32 Review",
+      "minutes": 13,
+      "welcome": "Digital society week done: e-governance, divide, rumors, etiquette, politics, e-waste.",
+      "habit": { "text": "Summarise the week in six keywords — then explain one to a family member.", "minutes": 6 },
+      "thought": "Digital citizenship is citizenship — the medium just changed.",
+      "lesson": {
+        "intro": "Week 32 in one line:",
+        "points": [
+          "Services online, divide to bridge, rumors to fight, spaces to civilise.",
+          "Balanced reading and responsible waste — maturity in the digital public square."
+        ]
+      },
+      "activity": "Update your personal digital-citizen charter with one new rule from this week.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 32?",
+          "options": ["Digital society and citizenship", "Exercise science", "Ancient history"],
+          "answer": 0,
+          "why": "Week 32 was the digital-society block."
+        }
+      ],
+      "closing": "Week 33: diversity & inclusion — the fabric of society."
+    },
+    {
+      "day": 225,
+      "stage": 4,
+      "title": "Unity in Diversity",
+      "minutes": 13,
+      "welcome": "Week 33: the fabric of Indian society. Today: diversity as design, not defect.",
+      "habit": { "text": "Note three languages you heard or saw today — scripts, sounds, where they came from.", "minutes": 4 },
+      "thought": "India's unity isn't despite diversity — it's built from it.",
+      "lesson": {
+        "intro": "The design:",
+        "points": [
+          "22 scheduled languages, hundreds of dialects, every major religion — coexistence is the national project.",
+          "Constitution's tools: official language policy, cultural rights, secular equality — structure for harmony.",
+          "Everyday practice: learning one greeting in another language, sharing festivals — small acts, big signal."
+        ]
+      },
+      "activity": "Learn two greetings in a language you don't speak. Use one today sincerely.",
+      "quiz": [
+        {
+          "q": "India's official language policy aims to",
+          "options": ["Balance Hindi with English and protect regional languages", "Replace all regional languages", "Have no language policy"],
+          "answer": 0,
+          "why": "The three-language balance and Eighth Schedule protect linguistic diversity."
+        }
+      ],
+      "closing": "Unity-weaver! Tomorrow: religious harmony."
+    },
+    {
+      "day": 226,
+      "stage": 4,
+      "title": "Religious Harmony in Practice",
+      "minutes": 13,
+      "welcome": "Faiths side by side — today: how harmony actually works at street level.",
+      "habit": { "text": "Attend or learn about one festival of a faith other than your family's — its meaning, not just the spectacle.", "minutes": 10 },
+      "thought": "Harmony isn't sameness — it's mutual respect with shared streets.",
+      "lesson": {
+        "intro": "Street-level harmony:",
+        "points": [
+          "Shared spaces: processions, loudspeakers, timings — coordination and courtesy keep peace (noise rules apply to all).",
+          "Inter-faith respect: participate as a guest with genuine interest; don't mock, don't appropriate disrespectfully.",
+          "Friction handling: rumours target groups (Day220) — verify, report hate speech, escalate to police when needed."
+        ]
+      },
+      "activity": "Write one paragraph: a festival of another faith — its meaning in your own words (verified source).",
+      "quiz": [
+        {
+          "q": "When a religious procession needs the street for hours, harmony requires",
+          "options": ["Coordination, timing rules and mutual courtesy", "One group dominating", "Ignoring neighbours"],
+          "answer": 0,
+          "why": "Shared-space negotiation is the everyday engineering of harmony."
+        }
+      ],
+      "closing": "Harmony-builder! Tomorrow: language & regional integration."
+    },
+    {
+      "day": 227,
+      "stage": 4,
+      "title": "Language & Regional Integration",
+      "minutes": 12,
+      "welcome": "Moving between regions — today: navigating language and local pride with grace.",
+      "habit": { "text": "Learn five words of a language spoken in your state besides your own (or a neighbouring state's).", "minutes": 8 },
+      "thought": "A visitor who tries the local tongue is a guest; one who mocks it is a problem.",
+      "lesson": {
+        "intro": "Regional respect:",
+        "points": [
+          "Migration and mix: people bring food, festivals, work — cities grow on migration, not despite it.",
+          "Respect locals: learn basic words, respect local customs — reciprocity builds belonging.",
+          "Anti-chauvinism: 'our way only' politics harms everyone — diversity of practice is normal in a federal nation."
+        ]
+      },
+      "activity": "Make a five-word mini-glossary of a new language. Practice aloud thrice.",
+      "quiz": [
+        {
+          "q": "Respecting regional languages primarily means",
+          "options": ["Learning basics and never mocking local speech", "Insisting everyone speaks your language", "Ignoring other languages"],
+          "answer": 0,
+          "why": "Effort creates goodwill — mockery destroys it instantly."
+        }
+      ],
+      "closing": "Integration-minded! Tomorrow: inclusion of differently-abled."
+    },
+    {
+      "day": 228,
+      "stage": 4,
+      "title": "Including Differently-Abled",
+      "minutes": 13,
+      "welcome": "Day198 touched help. Today: the deeper idea — design and attitude for inclusion.",
+      "habit": { "text": "Audit one public place you visit: ramps, tactile paths, seating, signage — note gaps.", "minutes": 8 },
+      "thought": "Disability is often a barrier someone built, not a person someone is.",
+      "lesson": {
+        "intro": "Inclusion principles:",
+        "points": [
+          "Universal design: ramps, elevators, audible signals, clear signage — help everyone, not just some.",
+          "Language matters: 'person with a disability' — person first; avoid pity words; respect preferred terms.",
+          "Rights framework: RPwD Act guarantees accessibility and dignity — inclusion is law, not charity."
+        ]
+      },
+      "activity": "Write an accessibility improvement note for one public place:3 specific, doable suggestions.",
+      "quiz": [
+        {
+          "q": "Universal design means",
+          "options": ["Spaces usable by everyone without special adaptation", "Design for athletes only", "Expensive additions"],
+          "answer": 0,
+          "why": "Good design serves the full range of human variation by default."
+        }
+      ],
+      "closing": "Inclusive designer! Tomorrow: gender respect."
+    },
+    {
+      "day": 229,
+      "stage": 4,
+      "title": "Gender Respect",
+      "minutes": 13,
+      "welcome": "A respectful society is a safe society. Today: gender respect as daily practice.",
+      "habit": { "text": "Notice one gender assumption today (ads, jokes, rules, expectations). Note it without judging people.", "minutes": 4 },
+      "thought": "Equality is judged in small moments, not big speeches.",
+      "lesson": {
+        "intro": "Respect in practice:",
+        "points": [
+          "Equal regard: same respect for opinions, ambitions and safety regardless of gender.",
+          "Zero tolerance: harassment, eve-teasing, morphed images — illegal (IT and BNS provisions); report, don't ignore.",
+          "Everyday language: no demeaning jokes, no interruptions dismissing voices — culture is built word by word."
+        ]
+      },
+      "activity": "Rewrite one line: a respectful version of something you'd have said differently before.",
+      "quiz": [
+        {
+          "q": "Witnessing harassment in public, the best response includes",
+          "options": ["Intervening safely or calling police (112) — not filming silently", "Ignoring it", "Joining the crowd"],
+          "answer": 0,
+          "why": "Safe intervention or professional help beats bystander silence."
+        }
+      ],
+      "closing": "Respect-champion! Tomorrow: child rights awareness."
+    },
+    {
+      "day": 230,
+      "stage": 4,
+      "title": "Child Rights Awareness",
+      "minutes": 13,
+      "welcome": "You are a citizen with rights today — not only tomorrow. Today: children's rights.",
+      "habit": { "text": "Learn the child helpline number (1098) and what it handles. Tell two friends.", "minutes": 5 },
+      "thought": "Rights protect most those who can't yet protect themselves.",
+      "lesson": {
+        "intro": "The framework:",
+        "points": [
+          "Four pillars (UNCRC): survival, protection, development, participation — every child, no exceptions.",
+          "India's tools: Right to Education (6–14+), POCSO protection, child labour prohibition,1098 Childline.",
+          "Participation: your voice in school SMC, community matters — participation IS a right, practice it."
+        ]
+      },
+      "activity": "Write: three rights you exercise this week + one duty that comes with them.",
+      "quiz": [
+        {
+          "q": "The child helpline number in India is",
+          "options": ["1098", "101", "1915"],
+          "answer": 0,
+          "why": "Childline1098 handles children in need of care and protection."
+        }
+      ],
+      "closing": "Rights-aware! Tomorrow: consumer children — ads & manipulation."
+    },
+    {
+      "day": 231,
+      "stage": 4,
+      "title": "Ads, Persuasion & Young Consumers",
+      "minutes": 12,
+      "welcome": "Every ad wants your money and attention. Today: seeing the machinery.",
+      "habit": { "text": "Analyse one ad you saw today: the technique (celebrity, fear, humour) and the actual claim.", "minutes": 5 },
+      "thought": "Recognising persuasion is the beginning of freedom from it.",
+      "lesson": {
+        "intro": "Ad literacy:",
+        "points": [
+          "Techniques: celebrity trust, scarcity ('only2 left!'), peer pressure, fear, exaggerated visuals.",
+          "Claims vs proof: 'clinically proven' — by whom? Check source; ads are claims by definition.",
+          "Legal shield: misleading ads are actionable (Consumer Protection); complain on1915 with proof."
+        ]
+      },
+      "activity": "Deconstruct two ads: technique, claim, proof, who profits. Write your verdict.",
+      "quiz": [
+        {
+          "q": "A 'limited time offer' banner primarily uses",
+          "options": ["Scarcity to rush your decision", "Scientific evidence", "Public service information"],
+          "answer": 0,
+          "why": "Urgency shortcuts your thinking — pause instead of rushing."
+        }
+      ],
+      "closing": "Ad-analyst! Week 33 done. Week 34: conflict & mediation."
+    },
+    {
+      "day": 232,
+      "stage": 4,
+      "title": "Conflict Between Neighbours",
+      "minutes": 13,
+      "welcome": "Week 34: conflict. Small disputes today, community friction tomorrow — today's the toolkit.",
+      "habit": { "text": "Recall a local dispute: what started it? What would early, calm conversation have changed?", "minutes": 5 },
+      "thought": "Most conflicts grow in the silence where communication should be.",
+      "lesson": {
+        "intro": "Neighbour conflict basics:",
+        "points": [
+          "Common causes: parking, noise, water, pets, boundaries — usually interests, not enmity.",
+          "First response: direct, calm conversation at the right time — not WhatsApp fury, not midnight shouting.",
+          "Escalation ladder: talk → written request → community/panchayat help → police (if law broken)."
+        ]
+      },
+      "activity": "Map the escalation ladder on a card: four steps, when each applies.",
+      "quiz": [
+        {
+          "q": "The first response to a neighbour dispute should be",
+          "options": ["Calm direct conversation", "A public social media post", "Police call immediately"],
+          "answer": 0,
+          "why": "Early conversation resolves most disputes before they calcify."
+        }
+      ],
+      "closing": "Diplomat! Tomorrow: mediation basics."
+    },
+    {
+      "day": 233,
+      "stage": 4,
+      "title": "Mediation Basics",
+      "minutes": 13,
+      "welcome": "Today: the neutral third party — how disputes get solved without courts.",
+      "habit": { "text": "Watch or read one real mediation example: local panchayat settlement or family mediation.", "minutes": 8 },
+      "thought": "Mediation doesn't pick winners — it rebuilds agreement.",
+      "lesson": {
+        "intro": "How mediation works:",
+        "points": [
+          "Neutral facilitator: hears both sides separately first, then together — no imposed verdict.",
+          "Interest-based: 'what do you actually need?' under positions ('I want that spot!') — needs have creative solutions.",
+          "Common venues: family elders, panchayat, Lok Adalat — cheaper and faster than litigation."
+        ]
+      },
+      "activity": "Role-play a mediation: two neighbours, one mediator —10 minutes. Debrief: what unlocked agreement?",
+      "quiz": [
+        {
+          "q": "A mediator's role is to",
+          "options": ["Facilitate agreement neutrally", "Impose a verdict", "Take one side"],
+          "answer": 0,
+          "why": "The parties own the solution — the mediator owns the process."
+        }
+      ],
+      "closing": "Mediator! Tomorrow: anger and self-regulation."
+    },
+    {
+      "day": 234,
+      "stage": 4,
+      "title": "Anger & Self-Regulation",
+      "minutes": 13,
+      "welcome": "The raw material of every bad decision: unmanaged anger. Today: the brake system.",
+      "habit": { "text": "Next time irritation rises today: pause, breathe (4-4-4), respond after10 seconds. Note the difference.", "minutes": 4 },
+      "thought": "You can't control what happens; you can control what happens next.",
+      "lesson": {
+        "intro": "Regulation toolkit:",
+        "points": [
+          "Spot early: jaw, fists, heat — your body signals before words do. Catch it there.",
+          "The gap: stimulus → pause → response. The pause is where your freedom lives.",
+          "Aftermath repair: if you slip, own it quickly — 'I was angry, that was wrong' — anger loses its power."
+        ]
+      },
+      "activity": "Write your personal anger plan: triggers, early signs, three actions, repair line.",
+      "quiz": [
+        {
+          "q": "Self-regulation in anger means",
+          "options": ["Creating a pause between trigger and response", "Never feeling anger", "Expressing it immediately"],
+          "answer": 0,
+          "why": "Anger is natural; the pause converts it from reaction to choice."
+        }
+      ],
+      "closing": "Self-regulated! Tomorrow: Week 34 review."
+    },
+    {
+      "day": 235,
+      "stage": 4,
+      "title": "Week 34 Review",
+      "minutes": 13,
+      "welcome": "Conflict week done: neighbour disputes, mediation, anger — plus Week33's diversity block recap.",
+      "habit": { "text": "Write your conflict philosophy in three lines: how you'll handle disputes for life.", "minutes": 6 },
+      "thought": "A written philosophy is a decision you don't have to remake.",
+      "lesson": {
+        "intro": "Weeks 33–34 in one line:",
+        "points": [
+          "Diversity is the design: harmony through respect, inclusion through design, rights through law.",
+          "Conflict: talk first, mediate second, escalate last — and manage yourself throughout."
+        ]
+      },
+      "activity": "Teach someone the escalation ladder and the anger pause — two skills, five minutes.",
+      "quiz": [
+        {
+          "q": "The escalation ladder for disputes is",
+          "options": ["Talk → written request → community help → police", "Police first", "Social media war"],
+          "answer": 0,
+          "why": "Proportionate escalation saves relationships and resources."
+        }
+      ],
+      "closing": "Week 35: economics of everyday life — money, markets, scams of society."
     }
   ]
 }

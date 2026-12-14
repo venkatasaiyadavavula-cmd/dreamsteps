@@ -1,0 +1,106 @@
+{
+  "id": "nurse",
+  "ageGroup": "school",
+  "language": "en",
+  "totalDays": 3,
+  "title": "Become a Nurse: Your Path",
+  "tagline": "Care with skill and heart.",
+  "stages": [
+    { "id": 1, "name": "Pilot Week: The Nurse's Path", "days": 3, "summary": "What nurses do, the care skills, and the first habits.", "color": "#d946a8" }
+  ],
+  "memoryPairs": [
+    { "a": "Nursing", "b": "Care with skill" },
+    { "a": "Vital signs", "b": "Pulse, BP, temperature" },
+    { "a": "Hygiene", "b": "Infection prevention" },
+    { "a": "Empathy", "b": "Understanding patients" },
+    { "a": "First aid", "b": "Immediate care" },
+    { "a": "Hospital", "b": "Where care happens" },
+    { "a": "PHC", "b": "Primary health centre" },
+    { "a": "Injection safety", "b": "Single-use needles" },
+    { "a": "Hand washing", "b": "The first medicine" },
+    { "a": "Night shift", "b": "Care around the clock" }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "stage": 1,
+      "title": "What Nurses Do",
+      "minutes": 12,
+      "welcome": "Nursing is the backbone of healthcare. Day one: the real work behind the uniform.",
+      "habit": { "text": "Thank a healthcare worker you know (or a family member who works in care) — one genuine sentence.", "minutes": 3 },
+      "thought": "Care is medicine delivered with hands and heart.",
+      "lesson": {
+        "intro": "A nurse's day:",
+        "points": [
+          "Direct care: checking vitals, giving medicines on time, assisting doctors during procedures.",
+          "Patient support: explaining what happens next, holding hands when scared — the human layer of healing.",
+          "Around the clock: wards don't sleep — nurses keep care running through nights and festivals."
+        ]
+      },
+      "activity": "Write: 'Three things nurses do that patients rarely see.'",
+      "quiz": [
+        {
+          "q": "A nurse's core work includes",
+          "options": ["Checking vitals and giving medicines on time", "Only paperwork", "Only surgery"],
+          "answer": 0,
+          "why": "Vitals and medication rounds are the daily heartbeat of ward care."
+        }
+      ],
+      "closing": "Care understood! Tomorrow: the nursing roles and settings."
+    },
+    {
+      "day": 2,
+      "stage": 1,
+      "title": "Where Nurses Work",
+      "minutes": 13,
+      "welcome": "Hospitals are just the start. Today: the full landscape of nursing settings.",
+      "habit": { "text": "Find the nearest PHC or hospital to your home. Note its name and distance.", "minutes": 6 },
+      "thought": "Care has many addresses.",
+      "lesson": {
+        "intro": "Nursing settings:",
+        "points": [
+          "Hospitals: wards, ICU, emergency, operation theatre support — high intensity, high learning.",
+          "Community: PHCs, sub-centres, health visits — care that travels to homes and villages.",
+          "Special paths: paediatric, cardiac, operating room, research, teaching — nursing has many branches."
+        ]
+      },
+      "activity": "List three nursing settings that interest you most. One line why each.",
+      "quiz": [
+        {
+          "q": "PHC nursing mainly serves",
+          "options": ["Community primary care and villages", "Only city hospitals", "Only schools"],
+          "answer": 0,
+          "why": "Primary health centres are where care reaches communities first."
+        }
+      ],
+      "closing": "Landscape mapped! Tomorrow: the first nurse habits."
+    },
+    {
+      "day": 3,
+      "stage": 1,
+      "title": "The First Nurse Habits",
+      "minutes": 12,
+      "welcome": "Before any training: habits. Today the three that start every caregiver's journey.",
+      "habit": { "text": "Handwashing done properly today:20 seconds, all surfaces — the first medicine you can give anyone.", "minutes": 2 },
+      "thought": "Clean hands prevent more disease than most medicines cure.",
+      "lesson": {
+        "intro": "Three founding habits:",
+        "points": [
+          "Hygiene discipline: proper handwashing, clean surfaces, covered coughs — infection control starts with habits.",
+          "Observation: noticing small changes (colour, mood, pain) — nurses catch what machines miss.",
+          "Kindness with boundaries: empathy for every patient, respect for dignity — care without judgement."
+        ]
+      },
+      "activity": "Practice the6-step handwashing technique. Teach it to one family member.",
+      "quiz": [
+        {
+          "q": "A nurse habit you can start today is",
+          "options": ["Proper handwashing and observation practice", "Waiting for nursing school", "Buying a stethoscope first"],
+          "answer": 0,
+          "why": "Hygiene and keen observation are the soil caregiving grows from."
+        }
+      ],
+      "closing": "Habits armed! Tomorrow: vital signs — the body's dashboard."
+    }
+  ]
+}

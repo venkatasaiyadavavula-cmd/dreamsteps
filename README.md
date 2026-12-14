@@ -32,13 +32,14 @@ npm run preview    # serve the production build
 | Onboarding (language → age group → goal → daily time) | ✅ |
 | English + Telugu + Hindi UI, language selector in top bar | ✅ |
 | 16 goals in the catalog (every ambition has a path) | ✅ |
-| Police course — School (**Day 1–210 EN (Stage 4 started), Day 1–90 TE — Stages 1–2 COMPLETE 🏆**) | ✅ |
+| Police course — School (**Day 1–235 EN (Stage 4 running), Day 1–105 TE (Stage 3 started)**) | ✅ |
 | Police course — Youth (Day 1–6, EN + TE) | ✅ |
 | Police course — Adults (Day 1–6, EN + TE) | ✅ |
 | Doctor course — School (Day 1–3, EN + TE) | ✅ |
 | Teacher course — School (Day 1–3, EN + TE) | ✅ |
 | Engineer course — School (Day 1–3, EN + TE) | ✅ |
 | Army course — School (Day 1–3, EN + TE) | ✅ |
+| Nurse course — School (Day 1–3, EN + TE) | ✅ |
 | Daily lesson flow: habit → thought → lesson → activity → quiz | ✅ |
 | **Games: Knowledge Ladder** (climb 5 levels with your own quiz questions) | ✅ |
 | **Games: Memory Match** (flip & match words with meanings) | ✅ |
@@ -118,9 +119,9 @@ Open `content/courses/<goal>/<age>/<lang>.json` and append to `days`:
 
 1. **Phase 1:** working web app + pilot content ✅
 2. **Phase 2 (current):** expand courses toward 365 days, add more goals ✅ in progress
-   - done: Police School Day 1–210 EN (Stages 1–3 done, Stage 4 running) + Day 1–90 TE
-     (Stages 1–2 complete), Army course, Youth/Adults Day 6, games + Sunday skills
-   - next: Police Stage 4 continuation (Day 211+), TE Stage 3, more goals/skills
+   - done: Police School Day 1–235 EN + Day 1–105 TE, Army + Nurse courses,
+     Youth/Adults Day 6, Doctor + Teacher + Engineer, games + Sunday skills
+   - next: Police Stage 4 end (Day 236–270), TE Stage 3 continuation, more goals
 3. **Phase 3:** more languages (Tamil content, Bengali…), more games
 4. **Phase 4:** pilot testing with students, parents and teachers
 5. **Phase 5:** mobile app + growth
