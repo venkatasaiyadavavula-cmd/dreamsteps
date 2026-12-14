@@ -40,6 +40,18 @@
       "color": "#f59e0b"
     }
   ],
+  "memoryPairs": [
+    { "a": "112", "b": "All-in-one emergency number" },
+    { "a": "Khaki", "b": "Traditional police uniform colour" },
+    { "a": "Uniform", "b": "Shows identity and rank" },
+    { "a": "First duty", "b": "Protect lives, prevent crime, keep order" },
+    { "a": "Public servant", "b": "Works for everyone in the community" },
+    { "a": "Zebra crossing", "b": "Safe place for people to cross" },
+    { "a": "Red light", "b": "Stop" },
+    { "a": "Honesty", "b": "Doing right when no one watches" },
+    { "a": "Courage", "b": "Doing right despite fear" },
+    { "a": "Peer pressure", "b": "Push from friends towards bad choices" }
+  ],
   "days": [
     {
       "day": 1,
@@ -970,6 +982,554 @@
         }
       ],
       "closing": "Stage 1 complete, Explorer! 🏆 Tomorrow opens Stage 2: habits that build a future officer."
+    },
+    {
+      "day": 31,
+      "stage": 2,
+      "title": "Habits Over Motivation",
+      "minutes": 13,
+      "welcome": "Stage 2 begins! For the next60 days you build the daily habits that separate dreamers from officers.",
+      "habit": { "text": "Do one tiny habit right after waking: make your bed in30 seconds.", "minutes": 1 },
+      "thought": "Motivation starts the fire; habits keep it burning.",
+      "lesson": {
+        "intro": "Why habits beat motivation:",
+        "points": [
+          "Motivation is a feeling — it comes and goes. Habits are actions on autopilot.",
+          "Make habits small: two minutes or less, so there is no reason to skip.",
+          "Attach new habits to old ones: after brushing → make bed → open notes."
+        ]
+      },
+      "activity": "Choose ONE2-minute habit for the next7 days and write it with your wake-up time.",
+      "quiz": [
+        {
+          "q": "Why are habits stronger than motivation?",
+          "options": ["They run on autopilot even when feelings change", "They are always exciting", "They need no practice"],
+          "answer": 0,
+          "why": "Automatic actions survive bad days; feelings don't."
+        }
+      ],
+      "closing": "Habit engineer mode: ON. Tomorrow: designing your daily routine."
+    },
+    {
+      "day": 32,
+      "stage": 2,
+      "title": "Design Your Daily Routine",
+      "minutes": 13,
+      "welcome": "A day with a plan runs itself. Today you draft your ideal school-day routine.",
+      "habit": { "text": "Pack your school bag tonight instead of morning — future-you says thanks.", "minutes": 4 },
+      "thought": "A routine is a decision you only make once.",
+      "lesson": {
+        "intro": "Good routines have anchors — fixed points the day hangs on.",
+        "points": [
+          "Morning anchor: wake → water → bed → breakfast → leave at the same time.",
+          "Study anchor: a fixed slot (e.g.,7–8 PM) that belongs to learning only.",
+          "Night anchor: screens off30 minutes before sleep, clothes ready for tomorrow."
+        ]
+      },
+      "activity": "Draw your day as a timeline with three anchors. Stick it above your study table.",
+      "quiz": [
+        {
+          "q": "What is a 'routine anchor'?",
+          "options": ["A fixed point the day hangs on", "A boat part", "A type of exam"],
+          "answer": 0,
+          "why": "Fixed anchors keep the whole day stable."
+        }
+      ],
+      "closing": "Timeline drawn! Tomorrow: time-blocking for homework without panic."
+    },
+    {
+      "day": 33,
+      "stage": 2,
+      "title": "Focus Sprints",
+      "minutes": 12,
+      "welcome": "Today: the focus sprint — short bursts of full attention, like interval training for your brain.",
+      "habit": { "text": "Before you start, put your phone in another room — not face-down, away.", "minutes": 1 },
+      "thought": "Where attention goes, progress follows.",
+      "lesson": {
+        "intro": "Children (and adults!) focus best in short sprints.",
+        "points": [
+          "Sprint:25 minutes of one task, then5 minutes of rest — repeat2–3 times.",
+          "One task per sprint: books closed except the current subject.",
+          "If your mind wanders, note the distraction on paper and return — no scolding."
+        ]
+      },
+      "activity": "Run one focus sprint on your homework today. Write how many minutes you stayed on task.",
+      "quiz": [
+        {
+          "q": "A focus sprint means",
+          "options": ["25 min of one task, then a short break", "Five subjects at once", "Studying until you drop"],
+          "answer": 0,
+          "why": "Short bursts with breaks beat long, tired hours."
+        }
+      ],
+      "closing": "Sprint trained! Tomorrow: digital discipline — your screen, your rules."
+    },
+    {
+      "day": 34,
+      "stage": 2,
+      "title": "Digital Discipline",
+      "minutes": 12,
+      "welcome": "Your phone is a tool — or a thief of hours. Today you set the rules.",
+      "habit": { "text": "Turn off non-essential notifications for the rest of today.", "minutes": 2 },
+      "thought": "You choose when to look — not the ping.",
+      "lesson": {
+        "intro": "Screen time rules that actually work:",
+        "points": [
+          "Fixed windows: entertainment screens only after homework, not during.",
+          "No phones at the study table or dinner table — adults follow this too.",
+          "Track one day honestly: hours on screen vs hours on goals. Let the number talk."
+        ]
+      },
+      "activity": "Write your personal3-line screen charter: when, where, how long. Sign it.",
+      "quiz": [
+        {
+          "q": "Which rule is easiest to keep?",
+          "options": ["Screens in fixed windows after homework", "Unlimited screens all day", "No rules at all"],
+          "answer": 0,
+          "why": "Clear boundaries beat willpower battles."
+        }
+      ],
+      "closing": "Rules set! Tomorrow: tidy space, tidy mind."
+    },
+    {
+      "day": 35,
+      "stage": 2,
+      "title": "Tidy Space, Tidy Mind",
+      "minutes": 11,
+      "welcome": "Police stations run on order. So can your desk.",
+      "habit": { "text": "Spend3 minutes putting everything in your study area back in its place.", "minutes": 3 },
+      "thought": "Clutter on the table becomes clutter in the head.",
+      "lesson": {
+        "intro": "Organisation is a professional habit.",
+        "points": [
+          "One place for everything: notes in one file, pens in one holder.",
+          "Reset before sleep: clear the desk so tomorrow starts at zero friction.",
+          "A5-minute weekly sort prevents the big messy weekend clean-up."
+        ]
+      },
+      "activity": "Organise your study table into three zones: current subject, next subject, rest.",
+      "quiz": [
+        {
+          "q": "When is the best time to reset your desk?",
+          "options": ["Before sleep, so tomorrow starts clean", "Only when guests visit", "Never"],
+          "answer": 0,
+          "why": "A reset at night removes friction from tomorrow's start."
+        }
+      ],
+      "closing": "Order restored! Tomorrow: punctuality — the officer's signature."
+    },
+    {
+      "day": 36,
+      "stage": 2,
+      "title": "Punctuality",
+      "minutes": 12,
+      "welcome": "Being on time is a promise kept. Today you make it your signature.",
+      "habit": { "text": "Leave for school or class5 minutes earlier than usual today.", "minutes": 1 },
+      "thought": "On time is actually10 minutes early in disguise.",
+      "lesson": {
+        "intro": "Why services (police, hospital, army) treasure punctuality:",
+        "points": [
+          "Delays in emergencies cost more than minutes — they can cost lives.",
+          "Plan backwards: be ready, then subtract travel time, then subtract buffer.",
+          "Being early gives calm; being late gives excuses."
+        ]
+      },
+      "activity": "For one event tomorrow, plan backwards on paper: be-ready time, leave time, buffer.",
+      "quiz": [
+        {
+          "q": "Plan backwards means",
+          "options": ["Start from when you must arrive and subtract time", "Wake up later each day", "Skip breakfast to save time"],
+          "answer": 0,
+          "why": "Backward planning makes delays visible early."
+        }
+      ],
+      "closing": "Time kept! Tomorrow: the fitness habit of a future officer."
+    },
+    {
+      "day": 37,
+      "stage": 2,
+      "title": "Week 5 Review",
+      "minutes": 13,
+      "welcome": "First habit-week done! Routine, focus sprints, digital rules, tidiness, punctuality.",
+      "habit": { "text": "Rate each new habit from this week: keep, adjust, or drop — honest score only.", "minutes": 4 },
+      "thought": "Review is the steering wheel of habits.",
+      "lesson": {
+        "intro": "Week 5 in one line:",
+        "points": [
+          "Small habits on autopilot, anchored to your routine.",
+          "Focus sprints + phone-out-of-room + tidy desk + planned arrival times.",
+          "Keep the ones that stuck; shrink the ones that didn't."
+        ]
+      },
+      "activity": "Talk to a family member about one habit you'll keep — make them your accountability partner.",
+      "quiz": [
+        {
+          "q": "If a habit feels too hard, you should",
+          "options": ["Shrink it until it feels easy", "Abandon all habits", "Double it instantly"],
+          "answer": 0,
+          "why": "Tiny habits survive; heroic ones collapse."
+        }
+      ],
+      "closing": "Week 6: body habits — the physical base of a future officer."
+    },
+    {
+      "day": 38,
+      "stage": 2,
+      "title": "The Fitness Habit",
+      "minutes": 13,
+      "welcome": "Physical tests are part of police selection. This week you build the base — joyfully.",
+      "habit": { "text": "Do10 gentle jump-ups (or stretch high) right now — first rep of the week.", "minutes": 2 },
+      "thought": "A strong body carries a steady mind.",
+      "movement": "Try this starter set:10 jumping jacks,5 squats,5 wall push-ups — rest, repeat once.",
+      "lesson": {
+        "intro": "Fitness as a habit, not a punishment:",
+        "points": [
+          "Frequency over intensity:4–5 short sessions a week beat one exhausting day.",
+          "Warm up before, cool down after — injury is the biggest enemy of consistency.",
+          "Track reps, not feelings: last week5 squats, this week6. Progress is measurable."
+        ]
+      },
+      "activity": "Start a fitness log: date, activity, reps. Fill today's first row.",
+      "quiz": [
+        {
+          "q": "Which matters most for fitness progress?",
+          "options": ["Regular short sessions", "One heroic session a month", "Buying equipment first"],
+          "answer": 0,
+          "why": "Consistency compounds; intensity alone burns out."
+        }
+      ],
+      "closing": "Base building! Tomorrow: food — fuel for the mission."
+    },
+    {
+      "day": 39,
+      "stage": 2,
+      "title": "Fuel for the Mission",
+      "minutes": 12,
+      "welcome": "Your brain is2% of body weight but uses much more energy. Feed it right.",
+      "habit": { "text": "Eat one fruit or vegetable with breakfast today — colour on the plate.", "minutes": 1 },
+      "thought": "You don't rise to your goals; you fall to your plate.",
+      "lesson": {
+        "intro": "Simple food rules for young officers-in-training:",
+        "points": [
+          "Regular meals, especially breakfast — skipping it steals morning focus.",
+          "More colour (fruits, vegetables, dal), less packaging (chips, sugary drinks).",
+          "Home food beats junk most days; water beats every packaged drink."
+        ]
+      },
+      "activity": "Draw a 'fuel plate': half vegetables, quarter grains, quarter protein — label it.",
+      "quiz": [
+        {
+          "q": "The simplest drink choice all day is",
+          "options": ["Water", "Sugary soda", "Energy drinks"],
+          "answer": 0,
+          "why": "Water hydrates the brain without sugar crashes."
+        }
+      ],
+      "closing": "Fueled! Tomorrow: sleep — the secret training session."
+    },
+    {
+      "day": 40,
+      "stage": 2,
+      "title": "Sleep: The Secret Session",
+      "minutes": 12,
+      "welcome": "While you sleep, your brain files the day's lessons. Skip sleep, lose the files.",
+      "habit": { "text": "Set a fixed 'screens off' time tonight — same time every night this week.", "minutes": 2 },
+      "thought": "Sleep is not idleness; it is maintenance of a champion.",
+      "lesson": {
+        "intro": "Why growing bodies need8–10 hours:",
+        "points": [
+          "Memory consolidates during sleep — revisions literally sink in overnight.",
+          "A consistent sleep time beats a 'catch-up weekend' every time.",
+          "Cool, dark, quiet room; no screens30 minutes before bed."
+        ]
+      },
+      "activity": "Calculate your bedtime: wake time minus9 hours (for growing bodies). Write it down.",
+      "quiz": [
+        {
+          "q": "Why does sleep help studies?",
+          "options": ["The brain consolidates memories overnight", "It stops thinking forever", "It replaces homework"],
+          "answer": 0,
+          "why": "Sleep files the day's learning into long-term memory."
+        }
+      ],
+      "closing": "Champion's rest! Tomorrow: energy through hydration and posture."
+    },
+    {
+      "day": 41,
+      "stage": 2,
+      "title": "Water & Posture",
+      "minutes": 11,
+      "welcome": "Two invisible performance boosters: water and a straight spine.",
+      "habit": { "text": "Drink a glass of water now, and keep one beside your notes all day.", "minutes": 1 },
+      "thought": "Small inputs, big outputs.",
+      "lesson": {
+        "intro": "Hydration and posture are free performance tools.",
+        "points": [
+          "Even mild dehydration reduces focus — sip water through the day, not one big gulp at night.",
+          "Sit with feet flat, back supported, screen at eye level — tired posture = tired mind.",
+          "Stand up and stretch every30–40 minutes of study."
+        ]
+      },
+      "activity": "Check your study chair and screen height today; adjust one thing for better posture.",
+      "quiz": [
+        {
+          "q": "How should you drink water during study?",
+          "options": ["Sip through the day", "Only at midnight", "Never during class"],
+          "answer": 0,
+          "why": "Steady hydration keeps focus steady."
+        }
+      ],
+      "closing": "Optimised! Tomorrow: gratitude and self-talk."
+    },
+    {
+      "day": 42,
+      "stage": 2,
+      "title": "Gratitude & Self-Talk",
+      "minutes": 12,
+      "welcome": "Officers face tough days. Today you install the inner voice that keeps you steady.",
+      "habit": { "text": "Write three things you're grateful for today — small things count.", "minutes": 3 },
+      "thought": "You talk to yourself all day; make that voice your coach.",
+      "lesson": {
+        "intro": "Mental fitness is fitness too.",
+        "points": [
+          "Gratitude journals shift attention from what's missing to what's working.",
+          "Replace 'I can't' with 'I can't YET — here's the next step'.",
+          "Helping someone daily builds the prosocial mindset policing requires."
+        ]
+      },
+      "activity": "Catch one negative self-talk today and rewrite it kindly on paper.",
+      "quiz": [
+        {
+          "q": "A growth-minded rewrite of 'I can't' is",
+          "options": ["'I can't yet — next step is…'", "'I'll never'", "'Why bother'"],
+          "answer": 0,
+          "why": "'Yet' keeps the door open to progress."
+        }
+      ],
+      "closing": "Inner coach hired! Tomorrow: memory drills."
+    },
+    {
+      "day": 43,
+      "stage": 2,
+      "title": "Memory Drills",
+      "minutes": 12,
+      "welcome": "Police work remembers names, plates and details. Today: fun memory drills.",
+      "habit": { "text": "Recall your day in reverse — from now back to waking — before sleeping.", "minutes": 3 },
+      "thought": "Memory is a muscle; drills are its gym.",
+      "lesson": {
+        "intro": "Three drills you can do anywhere:",
+        "points": [
+          "List game: name10 things in a category (vehicles, birds) in60 seconds, then recall.",
+          "Number chain: hear5 digits, repeat backwards; grow by one each week.",
+          "Spaced recall: revisit notes after1 day,3 days,7 days — not just the night before."
+        ]
+      },
+      "activity": "Play the60-second list game twice with a family member. Beat your own score.",
+      "quiz": [
+        {
+          "q": "When should you revisit notes for best memory?",
+          "options": ["After1,3 and7 days", "Only the night before", "Never"],
+          "answer": 0,
+          "why": "Spaced repetition beats last-minute cramming."
+        }
+      ],
+      "closing": "Memory sharpened! Tomorrow: describe like a witness."
+    },
+    {
+      "day": 44,
+      "stage": 2,
+      "title": "Week 6 Review",
+      "minutes": 13,
+      "welcome": "Body-and-mind week done: fitness, food, sleep, water, gratitude, memory drills.",
+      "habit": { "text": "Pick your top2 habits from this week and schedule them for next week explicitly.", "minutes": 4 },
+      "thought": "A healthy officer protects; a healthy student learns.",
+      "lesson": {
+        "intro": "Week 6 in one line:",
+        "points": [
+          "Train regularly, eat colour, sleep on time, drink water, sit straight.",
+          "Gratitude and kind self-talk keep the inner voice loyal.",
+          "Memory drills + spaced recall make revisions faster."
+        ]
+      },
+      "activity": "Share one health habit with a friend this week and check on each other once.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 6?",
+          "options": ["Sleep and hydration habits", "Traffic signals", "Police ranks"],
+          "answer": 0,
+          "why": "Week 6 built body-and-mind habits."
+        }
+      ],
+      "closing": "Week 7: observation goes pro — the witness training begins."
+    },
+    {
+      "day": 45,
+      "stage": 2,
+      "title": "The Observation Journal",
+      "minutes": 12,
+      "welcome": "Professionals keep journals. Today you start your observation journal.",
+      "habit": { "text": "Buy or make a small notebook titled 'Observation Log' — first page today.", "minutes": 3 },
+      "thought": "A camera misses; a journaler remembers.",
+      "lesson": {
+        "intro": "How to run an observation log:",
+        "points": [
+          "Daily entry: one scene,5 details (colour, size, direction, time, sound).",
+          "Weekly test: read an old entry and re-visualise it fully.",
+          "Keep it private and honest — it is training, not homework."
+        ]
+      },
+      "activity": "Write today's first log entry: your study room in five precise details.",
+      "quiz": [
+        {
+          "q": "A good observation entry includes",
+          "options": ["Five precise details of one scene", "Only feelings", "Copy of textbook"],
+          "answer": 0,
+          "why": "Precision is the muscle being trained."
+        }
+      ],
+      "closing": "Journal started! Tomorrow: the7-second description drill."
+    },
+    {
+      "day": 46,
+      "stage": 2,
+      "title": "The7-Second Description",
+      "minutes": 12,
+      "welcome": "Witnesses have seconds, not minutes. Today: describing anything in7 seconds.",
+      "habit": { "text": "Describe a classmate to yourself in7 seconds: height, colour, one feature.", "minutes": 2 },
+      "thought": "Brevity is the soul of a useful witness statement.",
+      "lesson": {
+        "intro": "The formula: who → what → where → one distinguishing detail.",
+        "points": [
+          "Practice on objects: 'Blue steel bottle, half full, on the left of my desk.'",
+          "Cut adjectives that don't help: 'very very big' → '2 feet tall'.",
+          "Speed comes after accuracy — first correct, then quick."
+        ]
+      },
+      "activity": "Do ten7-second descriptions of things around you. Time yourself.",
+      "quiz": [
+        {
+          "q": "The witness formula is",
+          "options": ["Who → what → where → one detail", "Long story first", "Feelings only"],
+          "answer": 0,
+          "why": "That order gives responders everything fast."
+        }
+      ],
+      "closing": "Witness-ready! Tomorrow: the7-item memory drill."
+    },
+    {
+      "day": 47,
+      "stage": 2,
+      "title": "The7-Item Memory Drill",
+      "minutes": 12,
+      "welcome": "Today's drill: remember seven items after a single glance.",
+      "habit": { "text": "Glance at your open shelf for10 seconds, close eyes, name as many items as you can.", "minutes": 3 },
+      "thought": "Grouping turns chaos into chunks.",
+      "lesson": {
+        "intro": "Trick of the trade: chunk and story-link.",
+        "points": [
+          "Chunk: group7 items into2–3 categories instead of7 separate facts.",
+          "Story-link: connect items with a silly narrative — weird stories stick.",
+          "Daily practice: one7-item drill, then slowly grow to10."
+        ]
+      },
+      "activity": "Ask a family member to place7 objects on a tray. One glance — then recall all.",
+      "quiz": [
+        {
+          "q": "Chunking means",
+          "options": ["Grouping items into categories", "Cutting paper", "Ignoring details"],
+          "answer": 0,
+          "why": "Fewer, bigger pieces are easier to hold."
+        }
+      ],
+      "closing": "Chunks mastered! Tomorrow: speaking with a clear voice."
+    },
+    {
+      "day": 48,
+      "stage": 2,
+      "title": "Voice & Clarity",
+      "minutes": 12,
+      "welcome": "A clear voice is a tool of service — calm, audible, kind.",
+      "habit": { "text": "Read one paragraph aloud for2 minutes: slow, clear, upright posture.", "minutes": 3 },
+      "thought": "Volume is not force; clarity is confidence.",
+      "lesson": {
+        "intro": "Speaking like a future officer:",
+        "points": [
+          "Breathe from the belly, not the throat — steadier sound, less strain.",
+          "Pause at punctuation; pauses sound confident, not weak.",
+          "Adjust to your listener: closer for elders, louder (not shouting) for groups."
+        ]
+      },
+      "activity": "Record a30-second message on your phone and listen back. Improve one thing and re-record.",
+      "quiz": [
+        {
+          "q": "Where should your voice come from for steadiness?",
+          "options": ["The belly (diaphragm)", "The throat only", "The nose"],
+          "answer": 0,
+          "why": "Diaphragmatic breathing gives a calm, steady tone."
+        }
+      ],
+      "closing": "Voice tuned! Tomorrow: the daily log habit."
+    },
+    {
+      "day": 49,
+      "stage": 2,
+      "title": "The Daily Log",
+      "minutes": 12,
+      "welcome": "Officers file reports daily. Today you start a two-line daily log.",
+      "habit": { "text": "Before sleep, write two lines: one win, one lesson.", "minutes": 3 },
+      "thought": "Unexamined days repeat; examined days improve.",
+      "lesson": {
+        "intro": "Why two lines beat a diary marathon:",
+        "points": [
+          "Two lines take60 seconds — so you'll actually do it every day.",
+          "Pattern-spotting: after2 weeks, read all entries and find your recurring win/lesson.",
+          "The log becomes your personal report book for Stage5's reflection."
+        ]
+      },
+      "activity": "Write tonight's two lines. Continue for7 days — that's next week's review material.",
+      "quiz": [
+        {
+          "q": "The daily log should be",
+          "options": ["Short (2 lines) and done every day", "A long essay monthly", "Written only when bored"],
+          "answer": 0,
+          "why": "Brevity guarantees consistency."
+        }
+      ],
+      "closing": "Logging begun! Tomorrow: Week 7 review and the art of adjusting habits."
+    },
+    {
+      "day": 50,
+      "stage": 2,
+      "title": "Week 7 Review & Habit Audit",
+      "minutes": 14,
+      "welcome": "Day50 — a real milestone! Half of Stage 2's first half. Time for a full habit audit.",
+      "habit": { "text": "List every habit you've tried since Day31. Mark: keep / shrink / drop.", "minutes": 5 },
+      "thought": "At50 days, you are no longer a beginner — you are a practitioner.",
+      "movement": "Do your full fitness routine today — it should feel familiar by now.",
+      "lesson": {
+        "intro": "The habit audit framework:",
+        "points": [
+          "Keep: habits that happen without willpower (you just do them).",
+          "Shrink: habits that resist — halve them until they feel easy again.",
+          "Drop: habits that don't serve your goal — replace, don't just delete."
+        ]
+      },
+      "activity": "Celebrate! Do something fun for30 minutes guilt-free — rewards cement habits.",
+      "quiz": [
+        {
+          "q": "A habit that needs willpower every day should be",
+          "options": ["Shrunk until easier", "Doubled immediately", "Left as is forever"],
+          "answer": 0,
+          "why": "Willpower is finite; easy habits last."
+        },
+        {
+          "q": "Milestone Day50 means",
+          "options": ["You are a practitioner now, not a beginner", "You can stop", "Nothing changes"],
+          "answer": 0,
+          "why": "Consistency has already changed your identity."
+        }
+      ],
+      "closing": "50 days strong, Explorer! 🎉 Next: Days51–90 sharpen communication and teamwork."
     }
   ]
 }

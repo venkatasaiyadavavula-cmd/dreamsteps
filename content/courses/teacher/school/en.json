@@ -1,0 +1,109 @@
+{
+  "id": "teacher-school-en",
+  "title": "Future Teacher Explorer",
+  "tagline": "A 365-day journey into teaching, patience and lighting the lamp of knowledge.",
+  "totalDays": 365,
+  "stages": [
+    { "id": 1, "name": "Discover", "days": "1–30", "summary": "What teaching really is", "color": "#6366f1" },
+    { "id": 2, "name": "Build Habits", "days": "31–90", "summary": "Patience, listening and preparation", "color": "#8b5cf6" },
+    { "id": 3, "name": "Learn Foundations", "days": "91–180", "summary": "How learning works", "color": "#0ea5e9" },
+    { "id": 4, "name": "Explore Society", "days": "181–270", "summary": "Classrooms and communities", "color": "#10b981" },
+    { "id": 5, "name": "Apply & Reflect", "days": "271–365", "summary": "Practice, revision and your future map", "color": "#f59e0b" }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "stage": 1,
+      "title": "What Does a Teacher Do?",
+      "minutes": 12,
+      "welcome": "Today begins your journey into the oldest profession of all: teaching.",
+      "habit": { "text": "Thank one teacher (in person or in a note) for something specific they taught you.", "minutes": 3 },
+      "thought": "A teacher's lamp lights a thousand lamps — without dimming itself.",
+      "movement": "Stretch and stand tall for one minute — teachers are on their feet too.",
+      "lesson": {
+        "intro": "Teaching is more than explaining from a textbook.",
+        "points": [
+          "Teachers explain new ideas, check understanding and clear doubts patiently.",
+          "They design lessons, give feedback and notice when a student is struggling.",
+          "Great teachers believe in students before the students believe in themselves."
+        ]
+      },
+      "activity": "Write about a teacher who changed something for you. What exactly did they do?",
+      "quiz": [
+        {
+          "q": "Which is a core job of a teacher?",
+          "options": ["Checking understanding and clearing doubts", "Only giving homework", "Staying silent"],
+          "answer": 0,
+          "why": "Understanding — not talking — is the measure of teaching."
+        },
+        {
+          "q": "What do great teachers do first?",
+          "options": ["Believe in their students", "Compare students publicly", "Skip preparation"],
+          "answer": 0,
+          "why": "Belief creates the safety students need to try."
+        }
+      ],
+      "closing": "Your classroom journey starts! Tomorrow: inside a classroom."
+    },
+    {
+      "day": 2,
+      "stage": 1,
+      "title": "Inside a Classroom",
+      "minutes": 13,
+      "welcome": "A classroom is a tiny society. Today you learn how a good one runs.",
+      "habit": { "text": "Arrive at your next class a minute early and notice three things about the room.", "minutes": 2 },
+      "thought": "Order in the room creates space for wonder.",
+      "lesson": {
+        "intro": "What makes a classroom work:",
+        "points": [
+          "Clear rules and routines: everyone knows what happens when.",
+          "Every voice heard: pair-share first, then whole class — shy students join in.",
+          "Mistakes are data: a wrong answer tells the teacher where to help next."
+        ]
+      },
+      "activity": "Design your dream classroom in a drawing: seating, corners, rules on the wall.",
+      "quiz": [
+        {
+          "q": "A wrong answer in class is",
+          "options": ["Information for the teacher", "A reason for shame", "A reason to stop answering"],
+          "answer": 0,
+          "why": "Errors show exactly where learning needs to happen."
+        }
+      ],
+      "closing": "Classroom architect! Tomorrow: the patient art of explaining."
+    },
+    {
+      "day": 3,
+      "stage": 1,
+      "title": "The Patient Art of Explaining",
+      "minutes": 13,
+      "welcome": "Today: how to explain anything so that someone else actually gets it.",
+      "habit": { "text": "Explain one concept from your homework to a younger sibling or a toy — out loud.", "minutes": 4 },
+      "thought": "If they didn't learn, you didn't teach — yet.",
+      "lesson": {
+        "intro": "The explainer's toolkit:",
+        "points": [
+          "Start from what they already know; build one step at a time.",
+          "Use an example or picture for every abstract idea.",
+          "Check with a question ('So, in your words…') — silence is not understanding."
+        ]
+      },
+      "activity": "Take a hard topic from class and explain it in three simple sentences with one example.",
+      "quiz": [
+        {
+          "q": "Where should a good explanation start?",
+          "options": ["From what the listener already knows", "From the hardest part", "From a random story"],
+          "answer": 0,
+          "why": "New knowledge needs existing knowledge as scaffolding."
+        },
+        {
+          "q": "How do you check understanding?",
+          "options": ["Ask the listener to explain it back", "Assume silence means yes", "Talk faster"],
+          "answer": 0,
+          "why": "Teaching-back is the true test of learning."
+        }
+      ],
+      "closing": "Explainer unlocked! Tomorrow: patience — the teacher's superpower."
+    }
+  ]
+}

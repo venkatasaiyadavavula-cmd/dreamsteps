@@ -28,6 +28,16 @@ const dict = {
       'Complete a few lessons first — your quiz questions become the ladder!',
     'game.locked': 'Complete lessons to unlock',
 
+    'game.choose': 'Choose a game',
+    'game.memory': 'Memory Match',
+    'game.memoryDesc':
+      'Flip cards and match each word with its meaning. Fewer moves = sharper memory!',
+    'game.moves': 'Moves',
+    'game.change': 'Choose another game',
+    'game.flipTwo': 'Flip two cards to find a pair.',
+    'game.perfect': 'What a memory! 🧠',
+    'game.noPairs': 'No match data for this course yet — try Knowledge Ladder!',
+
     'onboard.welcome': 'Welcome to DreamSteps',
     'onboard.welcomeSub':
       'Pick your dream, and we will walk with you — one small step every day.',
@@ -185,6 +195,16 @@ const dict = {
       'ముందుగా కొన్ని పాఠాలు పూర్తిచేయండి — మీ క్విజ్ ప్రశ్నలే మెట్లు అవుతాయి!',
     'game.locked': 'అన్లాక్ చేయడానికి పాఠాలు పూర్తిచేయండి',
 
+    'game.choose': 'ఆట ఎంచుకోండి',
+    'game.memory': 'జ్ఞాపకం మ్యాచ్',
+    'game.memoryDesc':
+      'కార్డులు తిప్పి ప్రతి పదాన్ని దాని అర్థంతో కలపండి. తక్కువ కదలికలు = పదునైన జ్ఞాపకం!',
+    'game.moves': 'కదలికలు',
+    'game.change': 'ఇంకో ఆట ఎంచుకోండి',
+    'game.flipTwo': 'జత కనుగొనడానికి రెండు కార్డులు తిప్పండి.',
+    'game.perfect': 'ఎంత గొప్ప జ్ఞాపకం! 🧠',
+    'game.noPairs': 'ఈ కోర్స్‌కు ఇంకా match data లేదు — జ్ఞాన మెట్లు ప్రయత్నించండి!',
+
     'onboard.welcome': 'DreamSteps కి స్వాగతం',
     'onboard.welcomeSub':
       'మీ కలను ఎంచుకోండి — ప్రతిరోజూ ఒక చిన్న అడుగుతో మేము మీతో నడుస్తాం.',
@@ -340,6 +360,16 @@ const dict = {
     'game.needQuestions':
       'पहले कुछ पाठ पूरे करें — आपके प्रश्न ही सीढ़ी बनेंगे!',
     'game.locked': 'अनलॉक करने के लिए पाठ पूरे करें',
+
+    'game.choose': 'खेल चुनें',
+    'game.memory': 'स्मृति मैच',
+    'game.memoryDesc':
+      'कार्ड पलटें और हर शब्द को उसके अर्थ से मिलाएँ। कम चालें = तेज़ स्मृति!',
+    'game.moves': 'चालें',
+    'game.change': 'दूसरा खेल चुनें',
+    'game.flipTwo': 'जोड़ी खोजने के लिए दो कार्ड पलटें।',
+    'game.perfect': 'क्या स्मृति है! 🧠',
+    'game.noPairs': 'इस कोर्स का मैच डेटा अभी नहीं — ज्ञान सीढ़ी आज़माएँ!',
 
     'onboard.welcome': 'DreamSteps में आपका स्वागत है',
     'onboard.welcomeSub':
