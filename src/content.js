@@ -35,15 +35,30 @@ export function getGoal(goalId) {
 
 export function getCourse(goalId, ageGroup, lang) {
   if (!goalId || !ageGroup) return null
-  return (
-    courses[`${goalId}/${ageGroup}/${lang}`] ||
-    courses[`${goalId}/${ageGroup}/en`] ||
-    null
-  )
+  const localized = courses[`${goalId}/${ageGroup}/${lang}`]
+  const base = courses[`${goalId}/${ageGroup}/en`]
+  if (!localized) return base || null
+  if (!base || lang === 'en') return localized
+
+  // Merge: keep localized structure, fill days that are not yet translated
+  // from the English base so learners never hit a dead end.
+  const localizedDayNumbers = new Set(localized.days.map((d) => d.day))
+  const missingDays = base.days.filter((d) => !localizedDayNumbers.has(d.day))
+  const untranslated = missingDays.map((d) => d.day)
+  return {
+    ...localized,
+    stages: localized.stages && localized.stages.length ? localized.stages : base.stages,
+    days: [...localized.days, ...missingDays],
+    untranslatedDays: untranslated
+  }
 }
 
 export function isCourseTranslated(goalId, ageGroup, lang) {
-  return Boolean(courses[`${goalId}/${ageGroup}/${lang}`])
+  const localized = courses[`${goalId}/${ageGroup}/${lang}`]
+  const base = courses[`${goalId}/${ageGroup}/en`]
+  if (!localized) return Boolean(base) && lang === 'en' ? true : Boolean(base) && lang === 'en'
+  if (!base || lang === 'en') return true
+  return localized.days.length >= base.days.length
 }
 
 export function hasAnyCourse(goalId) {

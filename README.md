@@ -32,14 +32,17 @@ npm run preview    # serve the production build
 | Onboarding (language → age group → goal → daily time) | ✅ |
 | English + Telugu + Hindi UI, language selector in top bar | ✅ |
 | 16 goals in the catalog (every ambition has a path) | ✅ |
-| Police course — School (Day 1–7, EN + TE) | ✅ |
+| Police course — School (**Stage 1 complete: Day 1–30 EN, Day 1–16 TE**) | ✅ |
 | Police course — Youth (Day 1–3, EN + TE) | ✅ |
 | Police course — Adults (Day 1–3, EN + TE) | ✅ |
+| Doctor course — School (Day 1–3, EN + TE) | ✅ |
 | Daily lesson flow: habit → thought → lesson → activity → quiz | ✅ |
+| **Games: Knowledge Ladder** (climb 5 levels with your own quiz questions) | ✅ |
 | Sunday Skills (Communication — 5 Sundays, EN + TE) | ✅ |
 | Progress map, badges, encouraging (no-guilt) messaging | ✅ |
+| Translation fallback: missing days auto-fill from English (banner shown) | ✅ |
 | Local progress saving (browser storage, no accounts) | ✅ |
-| More days, goals and translations | 🚧 being added |
+| Remaining days, goals and translations | 🚧 being added |
 
 ## Project structure
 
@@ -109,8 +112,11 @@ Open `content/courses/<goal>/<age>/<lang>.json` and append to `days`:
 
 ## Roadmap
 
-1. **Phase 1 (current):** working web app + pilot content ✅
-2. **Phase 2:** expand Police course to full 365 days, add 3–5 more goals
-3. **Phase 3:** more languages (Tamil, Hindi content, Bengali…), games
+1. **Phase 1:** working web app + pilot content ✅
+2. **Phase 2 (current):** expand courses toward 365 days, add more goals ✅ in progress
+   - done: Police School Stage 1 (Day 30), Doctor course started, Knowledge Ladder game,
+     translation fallback
+   - next: Police School Stage 2 (Day 31–90), Teacher/Engineer courses, more skills
+3. **Phase 3:** more languages (Tamil content, Bengali…), more games
 4. **Phase 4:** pilot testing with students, parents and teachers
 5. **Phase 5:** mobile app + growth

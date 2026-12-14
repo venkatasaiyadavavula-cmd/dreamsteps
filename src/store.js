@@ -12,7 +12,8 @@ const initial = {
   },
   courses: {},   // courseKey -> { done: [dayNumbers], quizBest: { day: pct } }
   skills: {},    // skillId -> { done: [sundayNumbers] }
-  interests: []  // goalIds the user asked for
+  interests: [], // goalIds the user asked for
+  games: { ladder: {} } // courseKey -> best level reached (1..5)
 }
 
 function clone(obj) {
@@ -98,6 +99,13 @@ export const actions = {
   addInterest(goalId) {
     if (state.interests.includes(goalId)) return
     setState({ interests: [...state.interests, goalId] })
+  },
+
+  recordLadder(courseKey, level) {
+    if (!courseKey) return
+    const ladder = { ...(state.games && state.games.ladder) }
+    ladder[courseKey] = Math.max(ladder[courseKey] || 0, level)
+    setState({ games: { ...(state.games || {}), ladder } })
   },
 
   resetAll() {

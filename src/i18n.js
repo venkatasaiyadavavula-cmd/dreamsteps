@@ -7,7 +7,26 @@ const dict = {
     'nav.home': 'Journey',
     'nav.progress': 'Progress',
     'nav.skills': 'Sunday Skills',
+    'nav.games': 'Games',
     'nav.goals': 'Goals',
+
+    'game.title': 'Games Zone',
+    'game.sub': 'Learn like a champion — revise while you play.',
+    'game.ladder': 'Knowledge Ladder',
+    'game.ladderDesc':
+      'Climb five levels by answering your own lesson quizzes. Three lives — reach the top!',
+    'game.start': 'Start climbing',
+    'game.playAgain': 'Play again',
+    'game.level': 'Level',
+    'game.lives': 'Lives',
+    'game.win': 'You reached the top! 🏆',
+    'game.winSub': 'True kotiswarudu of knowledge — your lesson quiz conquered.',
+    'game.lose': 'Out of lives — climb again!',
+    'game.loseSub': 'Every attempt teaches you something. Revise a lesson and retry.',
+    'game.best': 'Best',
+    'game.needQuestions':
+      'Complete a few lessons first — your quiz questions become the ladder!',
+    'game.locked': 'Complete lessons to unlock',
 
     'onboard.welcome': 'Welcome to DreamSteps',
     'onboard.welcomeSub':
@@ -145,7 +164,26 @@ const dict = {
     'nav.home': 'ప్రయాణం',
     'nav.progress': 'పురోగతి',
     'nav.skills': 'ఆదివారం స్కిల్స్',
+    'nav.games': 'ఆటలు',
     'nav.goals': 'గోల్స్',
+
+    'game.title': 'ఆటల ప్రాంతం',
+    'game.sub': 'ఛాంపియన్‌లా నేర్చుకోండి — ఆడుతూనే రివైజ్ చేయండి.',
+    'game.ladder': 'జ్ఞాన మెట్లు',
+    'game.ladderDesc':
+      'మీ పాఠాల క్విజ్ ప్రశ్నలతో ఐదు స్థాయిలు ఎక్కండి. మూడు ప్రాణాలు — పైకి చేరండి!',
+    'game.start': 'ఎక్కడం మొదలుపెట్టండి',
+    'game.playAgain': 'మళ్లీ ఆడండి',
+    'game.level': 'స్థాయి',
+    'game.lives': 'ప్రాణాలు',
+    'game.win': 'మీరు పైకి చేరారు! 🏆',
+    'game.winSub': 'జ్ఞానపు నిజమైన కోటీశ్వరుడు — మీ పాఠాల క్విజ్ గెలిచింది.',
+    'game.lose': 'ప్రాణాలు అయిపోయాయి — మళ్లీ ఎక్కండి!',
+    'game.loseSub': 'ప్రతి ప్రయత్నం ఏదో నేర్పుతుంది. ఒక పాఠం రివైజ్ చేసి మళ్లీ ప్రయత్నించండి.',
+    'game.best': 'ఉత్తమం',
+    'game.needQuestions':
+      'ముందుగా కొన్ని పాఠాలు పూర్తిచేయండి — మీ క్విజ్ ప్రశ్నలే మెట్లు అవుతాయి!',
+    'game.locked': 'అన్లాక్ చేయడానికి పాఠాలు పూర్తిచేయండి',
 
     'onboard.welcome': 'DreamSteps కి స్వాగతం',
     'onboard.welcomeSub':
@@ -282,7 +320,26 @@ const dict = {
     'nav.home': 'यात्रा',
     'nav.progress': 'प्रगति',
     'nav.skills': 'रविवार कौशल',
+    'nav.games': 'खेल',
     'nav.goals': 'लक्ष्य',
+
+    'game.title': 'खेल क्षेत्र',
+    'game.sub': 'चैंपियन की तरह सीखें — खेलते हुए दोहराएँ।',
+    'game.ladder': 'ज्ञान सीढ़ी',
+    'game.ladderDesc':
+      'अपने पाठों के प्रश्नों से पाँच स्तर चढ़ें। तीन जीवन — शीर्ष तक पहुँचें!',
+    'game.start': 'चढ़ना शुरू करें',
+    'game.playAgain': 'फिर खेलें',
+    'game.level': 'स्तर',
+    'game.lives': 'जीवन',
+    'game.win': 'आप शीर्ष पर पहुँचे! 🏆',
+    'game.winSub': 'ज्ञान के असली कोटिश्वर — आपकी पाठ प्रश्नोत्तरी जीत गई।',
+    'game.lose': 'जीवन समाप्त — फिर चढ़ें!',
+    'game.loseSub': 'हर कोशिश कुछ सिखाती है। एक पाठ दोहराएँ और फिर कोशिश करें।',
+    'game.best': 'सर्वश्रेष्ठ',
+    'game.needQuestions':
+      'पहले कुछ पाठ पूरे करें — आपके प्रश्न ही सीढ़ी बनेंगे!',
+    'game.locked': 'अनलॉक करने के लिए पाठ पूरे करें',
 
     'onboard.welcome': 'DreamSteps में आपका स्वागत है',
     'onboard.welcomeSub':

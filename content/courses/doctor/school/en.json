@@ -1,0 +1,115 @@
+{
+  "id": "doctor-school-en",
+  "title": "Future Doctor Explorer",
+  "tagline": "A 365-day journey into healing, healthy habits and caring for people.",
+  "totalDays": 365,
+  "stages": [
+    { "id": 1, "name": "Discover", "days": "1–30", "summary": "What doctors do and how bodies work", "color": "#6366f1" },
+    { "id": 2, "name": "Build Habits", "days": "31–90", "summary": "Hygiene, sleep, food and focus", "color": "#8b5cf6" },
+    { "id": 3, "name": "Learn Foundations", "days": "91–180", "summary": "Biology basics, senses and safety", "color": "#0ea5e9" },
+    { "id": 4, "name": "Explore Society", "days": "181–270", "summary": "Community health and empathy", "color": "#10b981" },
+    { "id": 5, "name": "Apply & Reflect", "days": "271–365", "summary": "Projects, revision and your future map", "color": "#f59e0b" }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "stage": 1,
+      "title": "What Does a Doctor Do?",
+      "minutes": 12,
+      "welcome": "Today begins your healing journey: understanding the people who help sick bodies get well.",
+      "habit": { "text": "Wash your hands properly for20 seconds — doctors do this dozens of times a day.", "minutes": 2 },
+      "thought": "Healing begins with care, long before medicine.",
+      "movement": "Roll your shoulders and stretch for one minute — healthy doctors move too.",
+      "lesson": {
+        "intro": "Doctors are trained observers and caregivers.",
+        "points": [
+          "Doctors listen to symptoms, examine patients, and diagnose what is wrong.",
+          "They explain treatment clearly and follow up until patients recover.",
+          "Government hospitals, clinics and mobile health units bring care to villages too."
+        ]
+      },
+      "activity": "Interview a family member: 'Which doctor helped you most, and what did they do?' Write it in three lines.",
+      "quiz": [
+        {
+          "q": "What do doctors do first when a patient arrives?",
+          "options": ["Listen to symptoms and examine", "Prescribe sweets", "Send everyone home"],
+          "answer": 0,
+          "why": "Listening and examination come before any treatment."
+        },
+        {
+          "q": "Why is washing hands important for doctors?",
+          "options": ["It prevents germs spreading to patients", "It looks nice", "It cools their hands"],
+          "answer": 0,
+          "why": "Hand hygiene is the simplest way to stop infections."
+        }
+      ],
+      "closing": "Your white-coat journey starts! Tomorrow: what happens inside a hospital."
+    },
+    {
+      "day": 2,
+      "stage": 1,
+      "title": "Inside a Hospital",
+      "minutes": 13,
+      "welcome": "Hospitals are teams, not single heroes. Today you map how the team works.",
+      "habit": { "text": "Sit upright and take five slow breaths — calm bodies learn better.", "minutes": 2 },
+      "thought": "Every hospital runs on teamwork.",
+      "lesson": {
+        "intro": "A hospital has many roles working together.",
+        "points": [
+          "Doctors diagnose and treat; nurses give medicines and monitor patients day and night.",
+          "Pharmacists dispense medicines; lab technicians run tests that guide treatment.",
+          "Reception, cleaning and ambulance staff keep the whole system moving."
+        ]
+      },
+      "activity": "Draw a simple hospital map with five roles and one line about what each does.",
+      "quiz": [
+        {
+          "q": "Who gives medicines and monitors patients through the day?",
+          "options": ["Nurses", "Only the principal", "Electricians"],
+          "answer": 0,
+          "why": "Nurses are the constant caregivers at the bedside."
+        },
+        {
+          "q": "Lab technicians help by",
+          "options": ["Running tests that guide treatment", "Teaching maths", "Flying planes"],
+          "answer": 0,
+          "why": "Test results tell doctors what treatment will work."
+        }
+      ],
+      "closing": "Team spotted! Tomorrow: how your own body fights illness."
+    },
+    {
+      "day": 3,
+      "stage": 1,
+      "title": "Your Body's Defence Army",
+      "minutes": 13,
+      "welcome": "You already have a doctor inside you — your immune system. Today you meet it.",
+      "habit": { "text": "Drink a full glass of water now — hydration keeps defences running.", "minutes": 1 },
+      "thought": "The body heals itself — medicine helps it win faster.",
+      "lesson": {
+        "intro": "Your immune system is a standing army of cells.",
+        "points": [
+          "Germs (bacteria and viruses) try to enter; skin is the first wall, mucus and stomach acid the second.",
+          "White blood cells fight invaders and 'remember' past enemies for faster defence.",
+          "Sleep, nutritious food, clean water and exercise keep the army strong — that is prevention."
+        ]
+      },
+      "activity": "Make a 'defence checklist' for tomorrow: handwash, water, fruits, sleep time — tick each as you do it.",
+      "quiz": [
+        {
+          "q": "What is the body's first wall against germs?",
+          "options": ["Skin", "Shoes", "Hair colour"],
+          "answer": 0,
+          "why": "Skin is the physical barrier that blocks most germs."
+        },
+        {
+          "q": "Which habit keeps your immune system strong?",
+          "options": ["Sleep, good food and exercise", "Staying up all night", "Skipping water"],
+          "answer": 0,
+          "why": "Defences need rest, nutrition and movement to work well."
+        }
+      ],
+      "closing": "Army briefed! Tomorrow: hygiene — the simplest superpower."
+    }
+  ]
+}

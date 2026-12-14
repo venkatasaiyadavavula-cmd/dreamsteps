@@ -39,6 +39,12 @@ export default function Header({ current, onNavigate, greet }) {
             {t(profile.lang, 'nav.skills')}
           </button>
           <button
+            className={current === 'games' ? 'nav-btn active' : 'nav-btn'}
+            onClick={() => onNavigate('games')}
+          >
+            {t(profile.lang, 'nav.games')}
+          </button>
+          <button
             className={current === 'goals' ? 'nav-btn active' : 'nav-btn'}
             onClick={() => onNavigate('goals')}
           >

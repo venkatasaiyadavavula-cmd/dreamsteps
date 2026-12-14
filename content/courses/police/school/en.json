@@ -305,6 +305,671 @@
         }
       ],
       "closing": "Congratulations, Explorer! 🎉 Your roadmap continues with observation skills — the detective's first tool."
+    },
+    {
+      "day": 8,
+      "stage": 1,
+      "title": "The Observant Eye",
+      "minutes": 12,
+      "welcome": "Week 2 begins — the detective's toolkit. Today: noticing details others miss.",
+      "habit": { "text": "Look at a room for30 seconds, close your eyes, and name five objects you saw.", "minutes": 2 },
+      "thought": "Details are the seeds of truth.",
+      "lesson": {
+        "intro": "Observation is a trainable skill — police officers use it every day.",
+        "points": [
+          "Notice colour, size, direction and time — these four describe almost any scene.",
+          "Scan calmly instead of staring; observing is quiet, not suspicious.",
+          "Practice daily: describe one new thing you saw on your way to school."
+        ]
+      },
+      "activity": "Walk through your house for two minutes. Write down three details you had never noticed before.",
+      "quiz": [
+        {
+          "q": "Which four details help describe almost any scene?",
+          "options": ["Colour, size, direction, time", "Price, brand, weight, shape", "Name, age, height, food"],
+          "answer": 0,
+          "why": "Those four dimensions capture most of what an observer needs."
+        }
+      ],
+      "closing": "Eyes trained! Tomorrow: memory — how to remember what you observe."
+    },
+    {
+      "day": 9,
+      "stage": 1,
+      "title": "Memory & Description",
+      "minutes": 12,
+      "welcome": "Seeing is one part; remembering and describing accurately is the next.",
+      "habit": { "text": "Recall yesterday's schedule in order, right after you wake up — a quick memory jog.", "minutes": 2 },
+      "thought": "A clear description helps more than a loud voice.",
+      "lesson": {
+        "intro": "Witnesses who describe well help the right person get help faster.",
+        "points": [
+          "Group what you remember: place, people, sequence of events.",
+          "Stick to what you actually saw — guessing mixes truth with imagination.",
+          "Short and ordered beats long and messy."
+        ]
+      },
+      "activity": "Describe today's lunch to a sibling in order: first, then, finally. Ask them to repeat it back.",
+      "quiz": [
+        {
+          "q": "When describing an event you should",
+          "options": ["Stick to what you actually saw", "Add exciting details you imagined", "Skip the order of events"],
+          "answer": 0,
+          "why": "Accuracy — not drama — is what helps."
+        }
+      ],
+      "closing": "Your memory gym is open! Tomorrow: listening without interrupting."
+    },
+    {
+      "day": 10,
+      "stage": 1,
+      "title": "Listening Without Interrupting",
+      "minutes": 11,
+      "welcome": "Today's tool: two ears, one mouth — using them in that ratio.",
+      "habit": { "text": "In one conversation today, count to two silently after the other person stops before you reply.", "minutes": 1 },
+      "thought": "Listening is the first form of respect.",
+      "lesson": {
+        "intro": "Police officers solve most problems by listening first.",
+        "points": [
+          "Interrupting loses information — let the speaker finish their thought.",
+          "Listen to understand, not just to reply.",
+          "A short recap ('So you mean…') shows you were really listening."
+        ]
+      },
+      "activity": "Listen to a family member describe their day for three minutes without interrupting, then summarise it in one sentence.",
+      "quiz": [
+        {
+          "q": "Why should you let someone finish before replying?",
+          "options": ["You may lose important information otherwise", "It is always boring", "To win an argument later"],
+          "answer": 0,
+          "why": "The last pieces of information are often the most important."
+        }
+      ],
+      "closing": "Quiet minds hear everything. Tomorrow: asking the right questions."
+    },
+    {
+      "day": 11,
+      "stage": 1,
+      "title": "Asking the Right Questions",
+      "minutes": 12,
+      "welcome": "Good questions open doors that good answers cannot.",
+      "habit": { "text": "Ask someone in your family one question today that starts with 'how' or 'why'.", "minutes": 1 },
+      "thought": "Curiosity is intelligence with the lid off.",
+      "lesson": {
+        "intro": "Investigators build cases with questions — and so do good students and friends.",
+        "points": [
+          "Open questions (what, how, why) give richer answers than yes/no questions.",
+          "Ask one thing at a time — a pile of questions confuses people.",
+          "Follow-up questions ('Can you tell me more?') reveal the real story."
+        ]
+      },
+      "activity": "Interview a parent or grandparent for five minutes: 'What was your favourite school day like?' Use at least three follow-ups.",
+      "quiz": [
+        {
+          "q": "Which is an open question?",
+          "options": ["How did that make you feel?", "Did you like it?", "Is it blue?"],
+          "answer": 0,
+          "why": "Open questions invite explanation; yes/no questions end conversations."
+        }
+      ],
+      "closing": "Question power unlocked! Tomorrow: spotting safety hazards around you."
+    },
+    {
+      "day": 12,
+      "stage": 1,
+      "title": "Spotting Safety Hazards",
+      "minutes": 12,
+      "welcome": "Today you train your eyes to find what could go wrong — before it does.",
+      "habit": { "text": "Check that your room's door and window close properly before you sleep tonight.", "minutes": 2 },
+      "thought": "Prevention is quieter than rescue.",
+      "lesson": {
+        "intro": "Safety audits start at home and school.",
+        "points": [
+          "Common hazards: loose wires, blocked exits, overloaded sockets, wet floors.",
+          "If you spot a hazard: tell a trusted adult immediately — do not fix risky things yourself.",
+          "Walk your home's escape routes once — everyone should know the way out."
+        ]
+      },
+      "activity": "Do a10-minute safety walk at home with a parent. List three hazards found (or 'clear') and report them.",
+      "quiz": [
+        {
+          "q": "You notice a frayed wire at school. You should",
+          "options": ["Tell a trusted adult right away", "Touch it to check", "Ignore it"],
+          "answer": 0,
+          "why": "Adults can fix hazards safely; children should report, not repair."
+        }
+      ],
+      "closing": "Hazard hunter status earned! Tomorrow: the helpers beyond police."
+    },
+    {
+      "day": 13,
+      "stage": 1,
+      "title": "Help Beyond Police",
+      "minutes": 12,
+      "welcome": "Police are one part of a bigger rescue team. Today you meet the others.",
+      "habit": { "text": "Save112 in your family's phone contacts (with a parent) as 'EMERGENCY'.", "minutes": 3 },
+      "thought": "Knowing who to call is half the rescue.",
+      "lesson": {
+        "intro": "India's emergency ecosystem works as one network.",
+        "points": [
+          "112 connects police, fire and ambulance across India.",
+          "108 runs ambulance services in many states; fire services have local numbers too.",
+          "When you call: location first, then what happened, then who needs help."
+        ]
+      },
+      "activity": "Make a small chart: Emergency → Number → Who responds. Stick it inside your study table.",
+      "quiz": [
+        {
+          "q": "What should you say FIRST when calling for help?",
+          "options": ["Where you are", "Your favourite colour", "A long story"],
+          "answer": 0,
+          "why": "Location lets help reach you — the rest comes next."
+        }
+      ],
+      "closing": "You're building a real safety network! Tomorrow: Week 2 review."
+    },
+    {
+      "day": 14,
+      "stage": 1,
+      "title": "Week 2 Review",
+      "minutes": 13,
+      "welcome": "Half of Stage 1 done! Today we revise observation, memory, listening, questions and hazards.",
+      "habit": { "text": "Arrange your notes from days 8–13 in order — a mini filing system like an office.", "minutes": 3 },
+      "thought": "Review turns experience into expertise.",
+      "movement": "March in place for two minutes while reciting one safety tip from this week.",
+      "lesson": {
+        "intro": "The detective's toolkit so far:",
+        "points": [
+          "Observe details (colour, size, direction, time) and describe them accurately.",
+          "Listen fully, ask open questions, and summarise what you heard.",
+          "Spot hazards, report to adults, and know112 by heart."
+        ]
+      },
+      "activity": "Play a memory game with a sibling: place five objects on a tray, cover it, and recall them after30 seconds.",
+      "quiz": [
+        {
+          "q": "Which set is the full Week-2 toolkit?",
+          "options": ["Observing, listening, questioning, hazard spotting", "Running, jumping, climbing, swimming", "Singing, dancing, drawing, acting"],
+          "answer": 0,
+          "why": "Week 2 built the observation and inquiry skills."
+        },
+        {
+          "q": "The all-India emergency number is",
+          "options": ["112", "1000", "119"],
+          "answer": 0,
+          "why": "112 unifies police, fire and ambulance."
+        }
+      ],
+      "closing": "Week 3 brings confident communication — speaking so people listen."
+    },
+    {
+      "day": 15,
+      "stage": 1,
+      "title": "Confident Body Language",
+      "minutes": 12,
+      "welcome": "Your body speaks before your mouth does. Today you make it say 'reliable'.",
+      "habit": { "text": "Stand tall for one minute: shoulders back, feet firm, gentle eye contact with whoever you greet.", "minutes": 2 },
+      "thought": "Posture is confidence you can practice.",
+      "lesson": {
+        "intro": "Non-verbal communication is more than half of every message.",
+        "points": [
+          "Stand or sit upright — slouching signals uncertainty.",
+          "Gentle eye contact shows honesty; staring is not required.",
+          "A firm (not crushing) handshake or a warm greeting builds trust."
+        ]
+      },
+      "activity": "Practise a30-second introduction: name, class, one hobby — with good posture, to a family member.",
+      "quiz": [
+        {
+          "q": "Confident body language mainly means",
+          "options": ["Upright posture and gentle eye contact", "Loud voice only", "Crossed arms always"],
+          "answer": 0,
+          "why": "Posture and eye contact carry the message of reliability."
+        }
+      ],
+      "closing": "You look the part! Tomorrow: the exact words to use when calling for help."
+    },
+    {
+      "day": 16,
+      "stage": 1,
+      "title": "Calling for Help — What to Say",
+      "minutes": 13,
+      "welcome": "In an emergency, a clear call saves minutes — and minutes save lives.",
+      "habit": { "text": "Practise your full address aloud once today until you can say it in15 seconds flat.", "minutes": 3 },
+      "thought": "Calm words are fast words.",
+      "lesson": {
+        "intro": "There is a simple script for emergency calls.",
+        "points": [
+          "Script: 'My name is ___. There is an emergency at ___. I need help.'",
+          "Give location, then the problem, then stay on the line if asked.",
+          "Speak slowly and loudly enough — panic makes words jumble."
+        ]
+      },
+      "activity": "Role-play with a family member: they pretend to be the call operator, you run the full script twice.",
+      "quiz": [
+        {
+          "q": "What is the correct order of information on an emergency call?",
+          "options": ["Location, problem, details", "Problem, joke, name", "Details, location, bye"],
+          "answer": 0,
+          "why": "Location first means help can start moving immediately."
+        }
+      ],
+      "closing": "Script memorised! Tomorrow: writing a clear message or complaint."
+    },
+    {
+      "day": 17,
+      "stage": 1,
+      "title": "Writing It Clearly",
+      "minutes": 12,
+      "welcome": "Sometimes the help you need starts with a written note — today you learn to write one well.",
+      "habit": { "text": "Write tomorrow's top three tasks on a slip and pin it where you will see it.", "minutes": 3 },
+      "thought": "Clear writing is clear thinking on paper.",
+      "lesson": {
+        "intro": "Whether it's a leave note or reporting a problem, structure matters.",
+        "points": [
+          "Structure: what happened → when and where → what you need.",
+          "Short sentences and correct facts beat long, fancy ones.",
+          "Re-read once before sending — mistakes create confusion."
+        ]
+      },
+      "activity": "Write a short note to your class teacher reporting one school improvement idea (3–4 lines).",
+      "quiz": [
+        {
+          "q": "What is the best order for a clear report?",
+          "options": ["What happened → when/where → what you need", "Feelings → drawings → jokes", "Conclusion first, facts later"],
+          "answer": 0,
+          "why": "Structure lets readers act quickly."
+        }
+      ],
+      "closing": "Words with order! Tomorrow: respect for every person you meet."
+    },
+    {
+      "day": 18,
+      "stage": 1,
+      "title": "Respect for All",
+      "minutes": 12,
+      "welcome": "A police officer serves everyone equally. Today you practice that mindset.",
+      "habit": { "text": "Today, greet one person you usually ignore — the guard, the cleaner, the new student.", "minutes": 1 },
+      "thought": "Every job, every person deserves dignity.",
+      "lesson": {
+        "intro": "Equality is not a slogan; it is daily behaviour.",
+        "points": [
+          "Treat people the same regardless of money, language, caste or looks.",
+          "Polite words ('please', 'thank you', 'sorry') cost nothing and build bridges.",
+          "Mocking anyone — even 'for fun' — is a form of bullying."
+        ]
+      },
+      "activity": "Write three respectful phrases you will use more often this week, and use each one today.",
+      "quiz": [
+        {
+          "q": "Respectful behaviour means treating people",
+          "options": ["Equally, whatever their background", "According to their marks", "Only when elders are watching"],
+          "answer": 0,
+          "why": "Equal dignity is the foundation of public service."
+        }
+      ],
+      "closing": "Dignity practiced! Tomorrow: standing up to peer pressure."
+    },
+    {
+      "day": 19,
+      "stage": 1,
+      "title": "Standing Up to Peer Pressure",
+      "minutes": 13,
+      "welcome": "The hardest 'no' is the one your friends don't like. Today you build that muscle.",
+      "habit": { "text": "Identify one thing you will say no to this week — write it on a sticky note.", "minutes": 2 },
+      "thought": "A real friend respects your 'no'.",
+      "lesson": {
+        "intro": "Peer pressure is pressure from people your age — it can push good people towards bad choices.",
+        "points": [
+          "Have a ready line: 'No thanks, I'm not into that' — short and firm.",
+          "Change the subject or walk away; you don't owe anyone a debate.",
+          "If something feels wrong, tell a trusted adult — secrecy protects trouble, not friends."
+        ]
+      },
+      "activity": "Role-play with a sibling or parent: they pressurise you about something small; you practise your 'no' line twice.",
+      "quiz": [
+        {
+          "q": "The best first response to peer pressure is",
+          "options": ["A short, firm 'no thanks'", "Doing it to fit in", "Promising to do it later"],
+          "answer": 0,
+          "why": "Short and firm avoids argument and keeps your boundary clear."
+        }
+      ],
+      "closing": "Backbone built! Tomorrow: first-aid awareness — what you should and shouldn't do."
+    },
+    {
+      "day": 20,
+      "stage": 1,
+      "title": "First-Aid Awareness",
+      "minutes": 13,
+      "welcome": "Small injuries happen often. Today you learn the safe, simple response.",
+      "habit": { "text": "Check your home first-aid box with a parent: dressings, antiseptic, gloves — restock what's missing.", "minutes": 5 },
+      "thought": "Knowing your limits is also first aid.",
+      "lesson": {
+        "intro": "For children, first aid mostly means: help, call, comfort.",
+        "points": [
+          "Minor cut: wash with clean water, cover with a dressing — tell an adult.",
+          "For anything bigger (burns, fractures, heavy bleeding): call an adult and108/112 — never treat it alone.",
+          "Keep the person calm, still and warm until help arrives."
+        ]
+      },
+      "activity": "Learn to find108 in a phone and explain to a younger child at home when to call it.",
+      "quiz": [
+        {
+          "q": "A friend gets a deep cut. You should",
+          "options": ["Call an adult and emergency services", "Fix it quietly yourself", "Ignore it and play"],
+          "answer": 0,
+          "why": "Children should trigger adult help, not perform risky treatment."
+        },
+        {
+          "q": "For a small cut with clean water you should",
+          "options": ["Wash it and cover with a dressing", "Put dirt on it", "Leave it uncovered in dust"],
+          "answer": 0,
+          "why": "Clean water and a covering prevent infection."
+        }
+      ],
+      "closing": "Prepared, not panicked! Tomorrow: Week 3 review."
+    },
+    {
+      "day": 21,
+      "stage": 1,
+      "title": "Week 3 Review",
+      "minutes": 13,
+      "welcome": "Communication week done! Today: confident body language, clear calls, writing, respect, pressure and first aid.",
+      "habit": { "text": "Tidy your notes for days 15–20 and highlight your favourite tip from the week.", "minutes": 3 },
+      "thought": "Review is where lessons become yours.",
+      "lesson": {
+        "intro": "Week 3 in one breath:",
+        "points": [
+          "Speak and stand with confidence; follow the emergency call script: location first.",
+          "Write clearly, respect everyone, resist pressure with a firm 'no'.",
+          "In injuries: help, call, comfort — adults and108/112 do the rest."
+        ]
+      },
+      "activity": "Teach one Week-3 tip to a friend or sibling — teaching proves you learned it.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 3?",
+          "options": ["The emergency call script", "Traffic signals in detail", "Police ranks"],
+          "answer": 0,
+          "why": "Week 3 was about communication and safety response."
+        },
+        {
+          "q": "First aid for children mainly means",
+          "options": ["Help, call, comfort", "Performing surgery", "Ignoring injuries"],
+          "answer": 0,
+          "why": "Children trigger adult and professional help."
+        }
+      ],
+      "closing": "Week 4: rules, rights and society — the citizen's handbook begins."
+    },
+    {
+      "day": 22,
+      "stage": 1,
+      "title": "What Rules Are Made Of",
+      "minutes": 12,
+      "welcome": "Week 4 opens the citizen's handbook. First chapter: why rules exist at all.",
+      "habit": { "text": "Follow one rule today without being reminded, and notice how it helps someone.", "minutes": 1 },
+      "thought": "Rules are promises a society makes to itself.",
+      "lesson": {
+        "intro": "Laws and rules are the framework police uphold.",
+        "points": [
+          "A rule is fair when it applies equally to everyone — including you.",
+          "Rules are created through discussion and representatives, not by one person's mood.",
+          "Breaking rules has consequences; following them protects your freedom too."
+        ]
+      },
+      "activity": "Pick one school rule. Write: who it protects and what would happen without it.",
+      "quiz": [
+        {
+          "q": "What makes a rule fair?",
+          "options": ["It applies equally to everyone", "It punishes only the weak", "It changes daily for fun"],
+          "answer": 0,
+          "why": "Equality before rules is the core of justice."
+        }
+      ],
+      "closing": "Rule reasoning unlocked! Tomorrow: your rights as a child."
+    },
+    {
+      "day": 23,
+      "stage": 1,
+      "title": "My Rights, My Protection",
+      "minutes": 13,
+      "welcome": "Alongside duties, every child has rights. Today you learn the essentials.",
+      "habit": { "text": "Write one right you're grateful for — education, protection, play — and why.", "minutes": 3 },
+      "thought": "Rights work best when paired with responsibilities.",
+      "lesson": {
+        "intro": "The Constitution and child protection laws guarantee every child safety and schooling.",
+        "points": [
+          "Right to education: every child aged6–14 is entitled to free schooling (Right to Education Act).",
+          "Right to protection: no child should face violence, abuse or unsafe work.",
+          "Rights come with duties: attend school, respect others' rights, ask adults for help when a right is threatened."
+        ]
+      },
+      "activity": "Discuss with a family member: 'Which right matters most in our neighbourhood, and why?'",
+      "quiz": [
+        {
+          "q": "Which is a guaranteed child right in India?",
+          "options": ["Free and compulsory education (6–14)", "Owning a phone", "Skipping school"],
+          "answer": 0,
+          "why": "The Right to Education Act guarantees schooling for children aged6–14."
+        }
+      ],
+      "closing": "Rights-aware citizen! Tomorrow: staying safe in the digital world."
+    },
+    {
+      "day": 24,
+      "stage": 1,
+      "title": "Digital Safety",
+      "minutes": 13,
+      "welcome": "The internet is a public place. Today: the safety rules for it.",
+      "habit": { "text": "Check your social media/bio today — remove any personal details (address, school name, phone).", "minutes": 4 },
+      "thought": "Once posted, pixels travel forever.",
+      "lesson": {
+        "intro": "Cyber police handle online crime — you can prevent most of it yourself.",
+        "points": [
+          "Never share personal details (address, school, phone, passwords) with online strangers.",
+          "Don't meet online friends in person without a parent — profiles can be fake.",
+          "If anything online scares or confuses you, tell a trusted adult immediately — you won't be punished for reporting."
+        ]
+      },
+      "activity": "Make a family digital-safety rule of three lines and stick it near the study table.",
+      "quiz": [
+        {
+          "q": "An online stranger asks for your school name and address. You should",
+          "options": ["Refuse and tell a trusted adult", "Share 'just a little'", "Meet them to check"],
+          "answer": 0,
+          "why": "Personal details plus strangers equals danger — adults handle it."
+        },
+        {
+          "q": "What does 'once posted, travels forever' mean?",
+          "options": ["Screenshots can spread beyond your control", "Posts disappear in one day", "Only friends see everything"],
+          "answer": 0,
+          "why": "Digital content can be copied and shared permanently."
+        }
+      ],
+      "closing": "Cyber-smart! Tomorrow: saying no to bullying."
+    },
+    {
+      "day": 25,
+      "stage": 1,
+      "title": "No to Bullying",
+      "minutes": 13,
+      "welcome": "Bullying is repeated, intentional harm with a power gap. Today: stop it safely.",
+      "habit": { "text": "Say something kind to someone who is usually left out — one line is enough.", "minutes": 1 },
+      "thought": "Silence protects the bully; your voice protects the victim.",
+      "lesson": {
+        "intro": "Bullying can be physical, verbal or online — all three are wrong.",
+        "points": [
+          "If you are bullied: don't retaliate physically; move to a safe place and tell a trusted adult.",
+          "If you see bullying: support the person and report — being a bystander who acts is brave, not 'snitching'.",
+          "Schools and police both take action when bullying is reported."
+        ]
+      },
+      "activity": "Write an anti-bullying pledge (3 lines) and sign it. Share it with your class group if you have one.",
+      "quiz": [
+        {
+          "q": "If you see someone being bullied you should",
+          "options": ["Support them and tell a trusted adult", "Film it", "Laugh along"],
+          "answer": 0,
+          "why": "Active bystanders stop bullying cycles."
+        }
+      ],
+      "closing": "Upstander energy! Tomorrow: equal respect — gender and dignity."
+    },
+    {
+      "day": 26,
+      "stage": 1,
+      "title": "Equal Respect — Gender and Dignity",
+      "minutes": 12,
+      "welcome": "Today's principle: every gender deserves the same respect and the same opportunities.",
+      "habit": { "text": "Notice one stereotype ('girls can't…', 'boys shouldn't…') and challenge it kindly in conversation.", "minutes": 2 },
+      "thought": "Talent has no gender; character has no colour.",
+      "lesson": {
+        "intro": "Respectful societies — and good police forces — treat everyone equally.",
+        "points": [
+          "Everyone, regardless of gender, deserves safety, education and choice.",
+          "Jokes that demean any group are not humour — they normalise disrespect.",
+          "If anyone makes you feel unsafe because of who you are, tell a trusted adult or call112."
+        ]
+      },
+      "activity": "List two people (any gender) you admire for their character. Write what exactly you admire.",
+      "quiz": [
+        {
+          "q": "Equal respect means",
+          "options": ["Same dignity and opportunity for everyone", "Only some groups get chances", "Strength decides worth"],
+          "answer": 0,
+          "why": "Dignity and opportunity are not zero-sum."
+        }
+      ],
+      "closing": "Dignity champion! Tomorrow: saying no to harmful habits."
+    },
+    {
+      "day": 27,
+      "stage": 1,
+      "title": "Say No to Harmful Habits",
+      "minutes": 13,
+      "welcome": "Today: the habits that steal health and future — and how to refuse them.",
+      "habit": { "text": "Drink a full glass of water right now — your brain works better hydrated.", "minutes": 1 },
+      "thought": "Your body is the vehicle of every dream you hold.",
+      "lesson": {
+        "intro": "Tobacco, alcohol and drugs harm growing bodies and minds — and they're often pushed by 'friends'.",
+        "points": [
+          "There is no 'safe first try' — addiction starts small.",
+          "Refusal lines work: 'Not my thing, thanks' — then walk away.",
+          "If someone is pressuring you, tell a trusted adult; police and counsellors also help."
+        ]
+      },
+      "activity": "Research one fact about how tobacco harms the body (ask a teacher or use a textbook) and write it down.",
+      "quiz": [
+        {
+          "q": "The safest approach to tobacco/drugs is",
+          "options": ["A firm, immediate refusal", "Trying once to see", "Waiting to get addicted first"],
+          "answer": 0,
+          "why": "There is no safe first try — refusal is the only guarantee."
+        }
+      ],
+      "closing": "Strong choices! Tomorrow: road safety, deep dive edition."
+    },
+    {
+      "day": 28,
+      "stage": 1,
+      "title": "Road Safety Deep Dive",
+      "minutes": 13,
+      "welcome": "Day6 gave you the rules. Today: the situations where they're tested.",
+      "habit": { "text": "Check your bicycle or school bag reflector/colour — be visible today.", "minutes": 3 },
+      "thought": "On the road, your alertness is your helmet too.",
+      "lesson": {
+        "intro": "Most road accidents are preventable with predictable behaviour.",
+        "points": [
+          "Cross at zebra crossings; look right-left-right even on green.",
+          "Never use phones while walking or cycling; headphones off near traffic.",
+          "Helmet and seat belt every single time — 'just this once' is when accidents happen."
+        ]
+      },
+      "activity": "Map your school route: mark three safe crossing points and one danger spot to tell an adult about.",
+      "quiz": [
+        {
+          "q": "When crossing on a green signal you should still",
+          "options": ["Look right-left-right for turning vehicles", "Run blindly", "Text while crossing"],
+          "answer": 0,
+          "why": "Green protects you only if vehicles are also stopped."
+        },
+        {
+          "q": "'Just this once, no helmet' is dangerous because",
+          "options": ["Accidents happen precisely in unguarded moments", "Helmets are uncomfortable", "Police only fine sometimes"],
+          "answer": 0,
+          "why": "Protection works only when worn when it matters."
+        }
+      ],
+      "closing": "Road-smart! Tomorrow: your home emergency drill."
+    },
+    {
+      "day": 29,
+      "stage": 1,
+      "title": "Emergency Drill at Home",
+      "minutes": 13,
+      "welcome": "Families that rehearse escape calmly. Today you design yours.",
+      "habit": { "text": "Locate the nearest fire extinguisher or water source at home — know where it is before you need it.", "minutes": 3 },
+      "thought": "Practice converts panic into procedure.",
+      "lesson": {
+        "intro": "A home emergency plan fits on one page.",
+        "points": [
+          "Two exit routes from every room; a meeting point outside the house.",
+          "Emergency numbers on the wall:112,108, a neighbour, a parent's work phone.",
+          "Rules: get out first, call from outside — never go back inside for belongings."
+        ]
+      },
+      "activity": "Create your one-page family emergency plan with a parent tonight: exits, meeting point, numbers.",
+      "quiz": [
+        {
+          "q": "If a fire starts at home, your first action is",
+          "options": ["Get out, then call for help", "Pack your belongings", "Hide under a bed"],
+          "answer": 0,
+          "why": "Life first — property never comes before people."
+        }
+      ],
+      "closing": "Prepared home, safe home! Tomorrow: Stage 1 grand review."
+    },
+    {
+      "day": 30,
+      "stage": 1,
+      "title": "Stage 1 Grand Review & Your Pledge",
+      "minutes": 15,
+      "welcome": "Thirty days ago you asked: 'Who are the police?' Today you answer like a guide.",
+      "habit": { "text": "Set up your study space for Stage 2: a fresh page titled 'Habits & Skills'.", "minutes": 3 },
+      "thought": "A milestone is a mirror — see how far you've come.",
+      "movement": "Do your favourite exercise from the past month for three minutes.",
+      "lesson": {
+        "intro": "Everything Stage 1 covered, in one map:",
+        "points": [
+          "Discover: police role, uniform,112, community, honesty, courage, rules.",
+          "Toolkit: observation, memory, listening, questions, hazard spotting, clear calls and writing.",
+          "Citizen: rights, digital safety, bullying, equality, road safety and emergency drills."
+        ]
+      },
+      "activity": "Write your Stage-1 completion pledge (5 lines): three things you learned, two habits you'll keep, one goal for Stage 2.",
+      "quiz": [
+        {
+          "q": "Which is NOT part of Stage 1?",
+          "options": ["Advanced exam maths", "Police role & emergency numbers", "Observation & digital safety"],
+          "answer": 0,
+          "why": "Stage 1 was discovery and safety foundations."
+        },
+        {
+          "q": "Stage 2 (days31–90) focuses on",
+          "options": ["Discipline, observation and communication habits", "Nothing", "Only games"],
+          "answer": 0,
+          "why": "Stage 2 turns today's knowledge into daily habits."
+        },
+        {
+          "q": "Your emergency-all-in-one number is",
+          "options": ["112", "123", "101"],
+          "answer": 0,
+          "why": "112 remains your single emergency dial."
+        }
+      ],
+      "closing": "Stage 1 complete, Explorer! 🏆 Tomorrow opens Stage 2: habits that build a future officer."
     }
   ]
 }

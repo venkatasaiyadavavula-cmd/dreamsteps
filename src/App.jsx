@@ -8,6 +8,7 @@ import Home from './components/Home.jsx'
 import Lesson from './components/Lesson.jsx'
 import Progress from './components/Progress.jsx'
 import Skills from './components/Skills.jsx'
+import Games from './components/Games.jsx'
 import GoalPicker from './components/GoalPicker.jsx'
 
 export default function App() {
@@ -57,6 +58,8 @@ export default function App() {
     screen = <Progress course={course} doneDays={doneDays} progress={progress} onBack={() => go('home')} />
   } else if (view.name === 'skills') {
     screen = <Skills onBack={() => go('home')} />
+  } else if (view.name === 'games') {
+    screen = <Games course={course} doneDays={doneDays} onBack={() => go('home')} />
   } else if (view.name === 'goals') {
     screen = <GoalPicker onBack={() => go('home')} />
   } else {
