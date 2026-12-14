@@ -1,0 +1,114 @@
+{
+  "id": "police-youth-en",
+  "title": "Police Career Kickstart",
+  "tagline": "A focused path for16–25: fitness, discipline and a clear preparation plan.",
+  "totalDays": 365,
+  "stages": [
+    { "id": 1, "name": "Understand the Path", "days": "1–30", "summary": "Ranks, roles and eligibility basics", "color": "#6366f1" },
+    { "id": 2, "name": "Build the Base", "days": "31–90", "summary": "Fitness, discipline and daily routine", "color": "#8b5cf6" },
+    { "id": 3, "name": "Prepare Seriously", "days": "91–180", "summary": "Subjects, practice and current affairs", "color": "#0ea5e9" },
+    { "id": 4, "name": "Practice & Test", "days": "181–270", "summary": "Mock tests, interviews and stamina", "color": "#10b981" },
+    { "id": 5, "name": "Apply & Grow", "days": "271–365", "summary": "Applications, revision and Plan B", "color": "#f59e0b" }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "stage": 1,
+      "title": "The Police Career Map",
+      "minutes": 15,
+      "welcome": "Today you draw the map: where a police career starts, where it can go, and what each step needs.",
+      "habit": { "text": "Write down why you want this career — one honest paragraph.", "minutes": 5 },
+      "thought": "A goal you understand is a goal you can plan for.",
+      "lesson": {
+        "intro": "Indian police careers usually start at the entry level and grow through ranks.",
+        "points": [
+          "Common entry points: Constable and Sub-Inspector recruitment through state-level notifications.",
+          "Growth path: Constable → Head Constable → ASI → SI → Inspector and beyond, with promotions and departmental exams.",
+          "Some states also recruit through Public Service Commissions; Central forces (CRPF, BSF, CISF etc.) run their own exams."
+        ]
+      },
+      "activity": "Open a notebook page titled 'My Police Plan'. Write the entry level you are targeting and one line on why.",
+      "quiz": [
+        {
+          "q": "Which are common entry levels into state police forces?",
+          "options": ["Constable and Sub-Inspector", "Only Director General", "No entry exists"],
+          "answer": 0,
+          "why": "Most state recruitment drives start at Constable or SI level."
+        },
+        {
+          "q": "Where should you check eligibility and exam dates?",
+          "options": ["Official recruitment notifications and commission websites", "Random social media forwards", "Guessing"],
+          "answer": 0,
+          "why": "Rules and dates change — official notifications are the source of truth."
+        }
+      ],
+      "closing": "Important: eligibility rules change. Always verify with the official notification before applying. Tomorrow: the fitness base."
+    },
+    {
+      "day": 2,
+      "stage": 1,
+      "title": "Fitness & Discipline Base",
+      "minutes": 15,
+      "welcome": "Physical tests are real parts of police selection. Today you build a routine you can actually keep.",
+      "habit": { "text": "Sleep and wake at the same time tonight — discipline starts with the clock.", "minutes": 2 },
+      "thought": "Motivation gets you started; routine keeps you going.",
+      "lesson": {
+        "intro": "A sustainable routine beats an intense week you abandon.",
+        "points": [
+          "Start with: brisk walking or running 20–30 minutes, 4–5 days a week.",
+          "Add simple strength work: push-ups, squats, planks — progress slowly, avoid injury.",
+          "Track it: mark each day on a calendar; consistency matters more than intensity."
+        ]
+      },
+      "activity": "Design your week: pick 4 exercise slots of 30 minutes and write them into your calendar now.",
+      "quiz": [
+        {
+          "q": "What matters most in a fitness routine?",
+          "options": ["Consistency over weeks", "One exhausting session", "Buying gear first"],
+          "answer": 0,
+          "why": "Sustainable, regular practice builds real endurance."
+        },
+        {
+          "q": "Before hard exercise you should",
+          "options": ["Warm up gradually", "Skip it", "Sprint immediately after waking"],
+          "answer": 0,
+          "why": "Warm-ups reduce injury risk."
+        }
+      ],
+      "closing": "Your body is your first tool. Tomorrow: a90-day preparation plan."
+    },
+    {
+      "day": 3,
+      "stage": 1,
+      "title": "Your 90-Day Preparation Plan",
+      "minutes": 16,
+      "welcome": "Today turns ambition into a calendar: three months, three phases, one clear plan.",
+      "habit": { "text": "Clear your phone of distractions for one study hour today — put it in another room.", "minutes": 3 },
+      "thought": "A plan written down is a promise to yourself.",
+      "lesson": {
+        "intro": "Split your 90 days so knowledge, speed and health all grow together.",
+        "points": [
+          "Days 1–30: learn the syllabus — general studies, reasoning, maths basics, and the official notification for your target post.",
+          "Days 31–60: practice — daily topic tests, current affairs notes, and running 3–4 times a week.",
+          "Days 61–90: mock tests weekly, review mistakes, and refine your time management."
+        ]
+      },
+      "activity": "Write your90-day plan on one page: three phases, three actions each. Pin it where you study.",
+      "quiz": [
+        {
+          "q": "What belongs in days 1–30?",
+          "options": ["Understanding the syllabus and official notification", "Only mock tests", "Nothing structured"],
+          "answer": 0,
+          "why": "You must know the syllabus before you can attack it."
+        },
+        {
+          "q": "When should mock tests become regular?",
+          "options": ["In the final30 days of the plan", "Never", "Only on holidays"],
+          "answer": 0,
+          "why": "Weekly mocks in the last phase build exam temperament."
+        }
+      ],
+      "closing": "Plan written = battle half won. Tomorrow: how to read current affairs without drowning in it."
+    }
+  ]
+}

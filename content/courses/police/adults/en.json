@@ -1,0 +1,114 @@
+{
+  "id": "police-adults-en",
+  "title": "Police Career — Fresh Start at Any Age",
+  "tagline": "For adults 26+: understand the department, build a routine, and plan around work and family.",
+  "totalDays": 365,
+  "stages": [
+    { "id": 1, "name": "Know the Department", "days": "1–30", "summary": "Roles, wings and where you fit", "color": "#6366f1" },
+    { "id": 2, "name": "Fit Around Life", "days": "31–90", "summary": "Fitness and study in a busy schedule", "color": "#8b5cf6" },
+    { "id": 3, "name": "Focused Preparation", "days": "91–180", "summary": "Syllabus, mocks and current affairs", "color": "#0ea5e9" },
+    { "id": 4, "name": "Apply Strategically", "days": "181–270", "summary": "Notifications, applications, interviews", "color": "#10b981" },
+    { "id": 5, "name": "Grow or Pivot", "days": "271–365", "summary": "Results, Plan B and long-term growth", "color": "#f59e0b" }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "stage": 1,
+      "title": "Why This Path, Why Now",
+      "minutes": 14,
+      "welcome": "Starting something new at26+ takes strength. Today we turn your reason into a clear picture of the job.",
+      "habit": { "text": "Write your 'why' in one sentence and put it where you will see it every morning.", "minutes": 3 },
+      "thought": "The best time to start was yesterday; the second best is today.",
+      "lesson": {
+        "intro": "Modern police departments are far more than patrol duty.",
+        "points": [
+          "Wings include law & order, traffic, cyber crime, women's safety, investigation and more — there is room for many strengths.",
+          "Your maturity, calmness and life experience are real advantages in public dealing.",
+          "Check the official notification for your state/post: age limits, education and physical standards vary."
+        ]
+      },
+      "activity": "List three strengths you already have (patience, leadership, technical skill…) and match each to a police wing you learned about today.",
+      "quiz": [
+        {
+          "q": "Which is NOT typically a police wing?",
+          "options": ["Cyber crime", "Traffic", "Space research"],
+          "answer": 2,
+          "why": "Space research belongs to scientific agencies, not police departments."
+        },
+        {
+          "q": "Where do age and education limits come from?",
+          "options": ["The official recruitment notification", "Social media rumours", "Old assumptions"],
+          "answer": 0,
+          "why": "Each notification defines eligibility; it changes between recruitments."
+        }
+      ],
+      "closing": "Remember: eligibility rules change and no course can guarantee a job — verify every detail with official sources. Tomorrow: fitting fitness and study into real life."
+    },
+    {
+      "day": 2,
+      "stage": 1,
+      "title": "Fit & Ready: Real-Life Routine",
+      "minutes": 14,
+      "welcome": "Work, family, preparation — today you build a routine that survives real life, not a fantasy timetable.",
+      "habit": { "text": "Block30 minutes today in your calendar for preparation — treat it like an appointment.", "minutes": 2 },
+      "thought": "Small consistent hours beat rare marathon sessions.",
+      "lesson": {
+        "intro": "Design around your energy, not against it.",
+        "points": [
+          "Morning40–60 min: physical activity — brisk walk, running or bodyweight exercises, 4–5 days a week.",
+          "Evening 60–90 min: study block — one subject at a time, phone on silent in another room.",
+          "Weekly review:30 minutes on Sunday to check what worked and adjust — no guilt, just adjustment."
+        ]
+      },
+      "activity": "Write tomorrow's two blocks (exercise + study) with exact times. Put reminders on your phone.",
+      "quiz": [
+        {
+          "q": "What makes a routine stick?",
+          "options": ["Fixed times that fit your real life", "Perfect plans you never follow", "Only weekend effort"],
+          "answer": 0,
+          "why": "Realistic, scheduled habits survive busy weeks."
+        },
+        {
+          "q": "A missed study block should lead to",
+          "options": ["Cancelling the plan forever", "Rescheduling the next slot and continuing", "Skipping the whole week"],
+          "answer": 1,
+          "why": "Adjust, don't abandon — consistency recovers quickly."
+        }
+      ],
+      "closing": "Your calendar is now your coach. Tomorrow: writing the90-day focused plan."
+    },
+    {
+      "day": 3,
+      "stage": 1,
+      "title": "Your 90-Day Focused Plan",
+      "minutes": 15,
+      "welcome": "Today you convert the routine into a90-day plan with clear phases and weekly targets.",
+      "habit": { "text": "Gather your materials in one place: syllabus copy, notebook, previous question papers.", "minutes": 5 },
+      "thought": "Clarity reduces anxiety; a written plan creates clarity.",
+      "lesson": {
+        "intro": "Three phases, one goal: walk into the exam prepared and calm.",
+        "points": [
+          "Days 1–30: finish the syllabus map — which subjects, which sources, how much time each gets.",
+          "Days 31–60: practice mode — daily questions, weekly mock, current affairs notes in your own words.",
+          "Days 61–90: test mode — full mocks, error log review, and physical test practice if your post requires it."
+        ]
+      },
+      "activity": "Draft your90-day plan on one page and share it with one supportive person who can ask you about it weekly.",
+      "quiz": [
+        {
+          "q": "What is an 'error log'?",
+          "options": ["A list of mistakes you review to stop repeating them", "A list of favourite songs", "A secret diary"],
+          "answer": 0,
+          "why": "Reviewing mistakes is one of the fastest ways to improve scores."
+        },
+        {
+          "q": "Why share your plan with someone?",
+          "options": ["Friendly accountability helps you stay on track", "To show off", "It has no effect"],
+          "answer": 0,
+          "why": "Regular check-ins from a supporter boost follow-through."
+        }
+      ],
+      "closing": "Plan locked. Tomorrow: current affairs — reading the news like an aspirant."
+    }
+  ]
+}

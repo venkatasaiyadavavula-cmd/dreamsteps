@@ -1,0 +1,310 @@
+{
+  "id": "police-school-en",
+  "title": "Future Police Explorer",
+  "tagline": "A 365-day journey into police work, discipline and community safety.",
+  "totalDays": 365,
+  "stages": [
+    {
+      "id": 1,
+      "name": "Discover",
+      "days": "1–30",
+      "summary": "Who police are and how they help us",
+      "color": "#6366f1"
+    },
+    {
+      "id": 2,
+      "name": "Build Habits",
+      "days": "31–90",
+      "summary": "Discipline, observation and communication",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": 3,
+      "name": "Learn Foundations",
+      "days": "91–180",
+      "summary": "Awareness, reasoning and teamwork",
+      "color": "#0ea5e9"
+    },
+    {
+      "id": 4,
+      "name": "Explore Society",
+      "days": "181–270",
+      "summary": "Community, safety and responsibility",
+      "color": "#10b981"
+    },
+    {
+      "id": 5,
+      "name": "Apply & Reflect",
+      "days": "271–365",
+      "summary": "Mini projects, revision and your future map",
+      "color": "#f59e0b"
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "stage": 1,
+      "title": "Who Are the Police?",
+      "minutes": 12,
+      "welcome": "Today we begin a big journey: understanding the people who keep our communities safe — the police.",
+      "habit": {
+        "text": "Tidy your study table. Keep only the book and notebook you need right now.",
+        "minutes": 2
+      },
+      "thought": "Small daily steps build big courage.",
+      "movement": "If you feel like it, stretch your arms and shoulders gently for one minute.",
+      "lesson": {
+        "intro": "Let's learn who the police are and what they do.",
+        "points": [
+          "Police are public servants — they work for everyone in the community.",
+          "They help people in trouble and respond when someone calls for help.",
+          "Their main goals are to protect lives, prevent crime and keep order."
+        ]
+      },
+      "activity": "Write down one way police help people in your town. Share it with your family this evening.",
+      "quiz": [
+        {
+          "q": "Who do the police work for?",
+          "options": ["Only a few rich people", "Everyone in the community", "Only themselves"],
+          "answer": 1,
+          "why": "Police are public servants who serve the whole community."
+        },
+        {
+          "q": "Which is a main job of the police?",
+          "options": ["Protecting lives and keeping order", "Selling vegetables", "Teaching in schools"],
+          "answer": 0,
+          "why": "Protection, preventing crime and keeping order are core duties."
+        }
+      ],
+      "closing": "Wonderful start! Tomorrow we'll look at the uniform and the symbols on it."
+    },
+    {
+      "day": 2,
+      "stage": 1,
+      "title": "The Uniform and Its Symbols",
+      "minutes": 12,
+      "welcome": "A uniform is more than clothes. Today we decode what a police uniform tells us.",
+      "habit": {
+        "text": "Polish your shoes or wipe them clean. Neatness is the first drill of discipline.",
+        "minutes": 3
+      },
+      "thought": "Respect begins with how you carry yourself.",
+      "movement": "Stand straight, shoulders back, chin up — hold a 'salute posture' for 10 seconds.",
+      "lesson": {
+        "intro": "Every part of the uniform has a meaning.",
+        "points": [
+          "The uniform makes police easily identifiable, so people know who to approach for help.",
+          "Badges and stars show rank — who has more experience and responsibility.",
+          "The khaki colour has a long history in Indian policing and stands for service."
+        ]
+      },
+      "activity": "Draw a police uniform and label three parts. Under each label, write what it stands for.",
+      "quiz": [
+        {
+          "q": "Why do police wear a uniform?",
+          "options": ["For fashion", "So people can identify them and ask for help", "To stay warm"],
+          "answer": 1,
+          "why": "A uniform makes officers recognizable in emergencies."
+        },
+        {
+          "q": "Badges and stars on a uniform usually show:",
+          "options": ["Rank and responsibility", "Favourite colour", "Home address"],
+          "answer": 0,
+          "why": "Insignia indicate rank and experience."
+        }
+      ],
+      "closing": "Sharp eye! Tomorrow: emergencies — the numbers every Indian child should know."
+    },
+    {
+      "day": 3,
+      "stage": 1,
+      "title": "Emergencies: When to Call for Help",
+      "minutes": 13,
+      "welcome": "Knowing what to do in an emergency is a superpower. Today you learn it.",
+      "habit": {
+        "text": "Write your home address and one guardian's phone number on a card and keep it near your study table.",
+        "minutes": 3
+      },
+      "thought": "Calm minds take the fastest correct action.",
+      "movement": "Shake your hands out, then take five slow breaths — in for 4, out for 4.",
+      "lesson": {
+        "intro": "In India, one number connects you to police, fire and ambulance help.",
+        "points": [
+          "112 is the all-in-one emergency number in India — police, fire and ambulance.",
+          "When you call: say your name, what happened, and where you are — clearly.",
+          "Never call emergency numbers as a joke — it can stop someone real from getting help."
+        ]
+      },
+      "activity": "With a parent, practise saying your full address and phone number out loud in 15 seconds.",
+      "quiz": [
+        {
+          "q": "What is India's all-in-one emergency number?",
+          "options": ["112", "1234", "999"],
+          "answer": 0,
+          "why": "112 connects to police, fire and ambulance services across India."
+        },
+        {
+          "q": "What should you NOT do with emergency numbers?",
+          "options": ["Call during a real emergency", "Call as a joke or to test", "Tell a child in need about it"],
+          "answer": 1,
+          "why": "Joke calls can block real emergencies from getting through."
+        }
+      ],
+      "closing": "You're already a responsible citizen. Tomorrow: how police and community work together."
+    },
+    {
+      "day": 4,
+      "stage": 1,
+      "title": "Police and Community Together",
+      "minutes": 12,
+      "welcome": "Police cannot do it alone. Today we see how a community and its police help each other.",
+      "habit": {
+        "text": "Greet one neighbour or shopkeeper with a smile and 'good morning' today.",
+        "minutes": 1
+      },
+      "thought": "A safe street is built by many caring hands.",
+      "movement": "Walk around your room or terrace for two minutes while counting your steps.",
+      "lesson": {
+        "intro": "Policing works best when the community takes part.",
+        "points": [
+          "Neighbourhood meetings (like Mohalla meetings) let police hear local problems.",
+          "People who watch out for each other help prevent crime before it happens.",
+          "Children can help too: by telling a trusted adult about unsafe situations."
+        ]
+      },
+      "activity": "Ask a family member: 'What is one safety problem in our area?' Write the answer and one idea to fix it.",
+      "quiz": [
+        {
+          "q": "How can ordinary people help prevent crime?",
+          "options": ["By watching out for each other and reporting concerns", "By ignoring everything", "By confronting danger alone"],
+          "answer": 0,
+          "why": "Communities that communicate with police prevent many problems early."
+        },
+        {
+          "q": "If you notice something unsafe at school, you should:",
+          "options": ["Tell a trusted adult", "Keep it secret forever", "Post it online first"],
+          "answer": 0,
+          "why": "A trusted adult can take the right action quickly."
+        }
+      ],
+      "closing": "Teamwork makes safety work! Tomorrow: honesty and courage — a police officer's two pillars."
+    },
+    {
+      "day": 5,
+      "stage": 1,
+      "title": "Honesty and Courage",
+      "minutes": 12,
+      "welcome": "Today we meet the two inner qualities every good officer builds: honesty and courage.",
+      "habit": {
+        "text": "Do one small honest thing without anyone noticing — return something you borrowed, or admit a small mistake.",
+        "minutes": 2
+      },
+      "thought": "Truth needs no rehearsal; courage needs small daily practice.",
+      "movement": "Do five gentle jump-ups (or stretch high if jumping is not for you).",
+      "lesson": {
+        "intro": "Strength without values can harm; values give strength its direction.",
+        "points": [
+          "Honesty means acting fairly even when no one is watching.",
+          "Courage means doing the right thing even when it is uncomfortable.",
+          "Both are trained daily — in small choices, not just big moments."
+        ]
+      },
+      "activity": "Write about a time you told the truth when it was hard. How did it feel afterwards?",
+      "quiz": [
+        {
+          "q": "Honesty means doing what is right:",
+          "options": ["Only when someone is watching", "Even when no one is watching", "Only for big things"],
+          "answer": 1,
+          "why": "Integrity is choosing right when there is no audience."
+        },
+        {
+          "q": "Courage is best described as:",
+          "options": ["Never feeling fear", "Doing the right thing despite fear", "Showing off"],
+          "answer": 1,
+          "why": "Courage is action in spite of fear, not absence of fear."
+        }
+      ],
+      "closing": "These qualities will matter in every stage of your journey. Tomorrow: rules that keep us safe."
+    },
+    {
+      "day": 6,
+      "stage": 1,
+      "title": "Rules Keep Us Safe",
+      "minutes": 13,
+      "welcome": "Traffic signals, seat belts, zebra crossings — rules are how society protects itself.",
+      "habit": {
+        "text": "Before using anything, put it back exactly where it belongs. Order at home builds order in mind.",
+        "minutes": 2
+      },
+      "thought": "Rules are not restrictions on freedom — they are its shield.",
+      "movement": "March in place for two minutes: left-right-left, like a parade drill.",
+      "lesson": {
+        "intro": "Police enforce rules so that everyone can move and live safely.",
+        "points": [
+          "Traffic rules prevent accidents — red means stop, green means go, zebra crossings are for people.",
+          "Following school and community rules trains the discipline an officer needs.",
+          "When rules are fair, following them protects the weakest person in the room."
+        ]
+      },
+      "activity": "Make a list of three rules you follow every day. Next to each, write who it protects.",
+      "quiz": [
+        {
+          "q": "What should you do at a red traffic light?",
+          "options": ["Stop and wait", "Speed up", " honk and go"],
+          "answer": 0,
+          "why": "Red means stop — it protects everyone crossing or driving."
+        },
+        {
+          "q": "Why do we follow rules at all?",
+          "options": ["To trouble people", "To protect everyone, especially the vulnerable", "Because rules are never fair"],
+          "answer": 1,
+          "why": "Fair rules create safety for all."
+        }
+      ],
+      "closing": "One more day to complete your first week! Tomorrow: your Week 1 review and celebration."
+    },
+    {
+      "day": 7,
+      "stage": 1,
+      "title": "Week 1 Review and Your Pledge",
+      "minutes": 14,
+      "welcome": "You made it through your first week! Today we revise, reflect and set your next target.",
+      "habit": {
+        "text": "Arrange your study space for the week ahead: notes on the left, water bottle on the right, mind in the middle.",
+        "minutes": 3
+      },
+      "thought": "Review is not repetition — it is how learning becomes yours.",
+      "movement": "Do your favourite movement from this week for two minutes.",
+      "lesson": {
+        "intro": "Let's revisit what you learned in days 1–6.",
+        "points": [
+          "Police are public servants who protect lives, prevent crime and keep order.",
+          "Uniform and badges identify officers and show rank; 112 is India's emergency number.",
+          "Communities and police work together; honesty, courage and rules keep everyone safe."
+        ]
+      },
+      "activity": "Write a short pledge (4–5 lines) about how you will be a safer, more responsible student from this week on.",
+      "quiz": [
+        {
+          "q": "Which number would you dial for police or ambulance help in India?",
+          "options": ["112", "1000", "11"],
+          "answer": 0,
+          "why": "112 is the single emergency number across India."
+        },
+        {
+          "q": "Which pair of qualities did we learn today matter most to an officer?",
+          "options": ["Luck and money", "Honesty and courage", "Speed and height"],
+          "answer": 1,
+          "why": "Honesty and courage are the inner pillars of policing."
+        },
+        {
+          "q": "What is the theme of Week 2?",
+          "options": ["Observation and listening skills", "Nothing new", "Only games"],
+          "answer": 0,
+          "why": "Next week begins Stage 2's first habit: noticing details like a true investigator."
+        }
+      ],
+      "closing": "Congratulations, Explorer! 🎉 Your roadmap continues with observation skills — the detective's first tool."
+    }
+  ]
+}

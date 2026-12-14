@@ -1,0 +1,37 @@
+{
+  "id": "communication",
+  "order": 1,
+  "emoji": "🗣️",
+  "names": {
+    "en": "Communication",
+    "te": "సంభాషణ",
+    "hi": "संवाद"
+  },
+  "sundays": [
+    {
+      "title": "Speaking clearly",
+      "activity": "Pick a topic you like (your street, a cricket match, your favourite book) and explain it out loud to a family member for2 minutes without stopping.",
+      "tip": "Speak slowly. Clarity beats speed every time."
+    },
+    {
+      "title": "Listening first",
+      "activity": "In one conversation today, do not interrupt. After the other person finishes, summarise what they said in one sentence and check if you got it right.",
+      "tip": "Good communicators listen twice as much as they speak."
+    },
+    {
+      "title": "The 30-second story",
+      "activity": "Tell something from your day in exactly30 seconds — beginning, middle, end. Ask your listener if the message was clear.",
+      "tip": "If you cannot say it simply, you have not understood it fully."
+    },
+    {
+      "title": "Asking good questions",
+      "activity": "Ask five curious questions to someone this week — about their work, childhood or hobby. Notice how questions build connection.",
+      "tip": "Open questions (what, how, why) create better conversations than yes/no questions."
+    },
+    {
+      "title": "Review & reflect",
+      "activity": "Record a short voice note: what you learned about communication in these five Sundays and one habit you will keep using.",
+      "tip": "Recordings feel strange at first — they are the fastest mirror for improvement."
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "police",
+    "emoji": "🚓",
+    "category": "service",
+    "names": {
+      "en": "Police Officer",
+      "te": "పోలీస్ అధికారి",
+      "hi": "पुलिस अधिकारी"
+    },
+    "blurbs": {
+      "en": "Serve and protect your community",
+      "te": "మీ సమాజాన్ని సేవించి రక్షించండి",
+      "hi": "अपने समुदाय की सेवा और रक्षा करें"
+    }
+  },
+  {
+    "id": "doctor",
+    "emoji": "🩺",
+    "category": "health",
+    "names": {
+      "en": "Doctor",
+      "te": "వైద్యుడు",
+      "hi": "डॉक्टर"
+    },
+    "blurbs": {
+      "en": "Heal people and ease suffering",
+      "te": "మనుషులను నయం చేసి బాధ తగ్గించండి",
+      "hi": "लोगों का इलाज करें और पीड़ा कम करें"
+    }
+  },
+  {
+    "id": "nurse",
+    "emoji": "💉",
+    "category": "health",
+    "names": {
+      "en": "Nurse",
+      "te": "నర్సు",
+      "hi": "नर्स"
+    },
+    "blurbs": {
+      "en": "Care for patients with kindness",
+      "te": "దయతో రోగుల సేవ చేయండి",
+      "hi": "दया से मरीजों की देखभाल करें"
+    }
+  },
+  {
+    "id": "engineer",
+    "emoji": "🏗️",
+    "category": "tech",
+    "names": {
+      "en": "Engineer",
+      "te": "ఇంజినీర్",
+      "hi": "इंजीनियर"
+    },
+    "blurbs": {
+      "en": "Build bridges, machines and futures",
+      "te": "వంతెనలు, యంత్రాలు, భవిష్యత్తులు నిర్మించండి",
+      "hi": "पुल, मशीनें और भविष्य बनाएं"
+    }
+  },
+  {
+    "id": "software-developer",
+    "emoji": "💻",
+    "category": "tech",
+    "names": {
+      "en": "Software Developer",
+      "te": "సాఫ్ట్‌వేర్ డెవలపర్",
+      "hi": "सॉफ़्टवेयर डेवलपर"
+    },
+    "blurbs": {
+      "en": "Create apps and websites",
+      "te": "యాప్‌లు, వెబ్‌సైట్లు తయారుచేయండి",
+      "hi": "ऐप्स और वेबसाइट बनाएं"
+    }
+  },
+  {
+    "id": "scientist",
+    "emoji": "🔬",
+    "category": "tech",
+    "names": {
+      "en": "Scientist",
+      "te": "శాస్త్రవేత్త",
+      "hi": "वैज्ञानिक"
+    },
+    "blurbs": {
+      "en": "Discover how the world works",
+      "te": "ప్రపంచం ఎలా పనిచేస్తుందో కనుగొనండి",
+      "hi": "दुनिया कैसे काम करती है यह जानें"
+    }
+  },
+  {
+    "id": "teacher",
+    "emoji": "📚",
+    "category": "education",
+    "names": {
+      "en": "Teacher",
+      "te": "ఉపాధ్యాయుడు",
+      "hi": "शिक्षक"
+    },
+    "blurbs": {
+      "en": "Light the lamp of knowledge",
+      "te": "జ్ఞాన దీపాన్ని వెలిగించండి",
+      "hi": "ज्ञान का दीपक जलाएं"
+    }
+  },
+  {
+    "id": "lawyer",
+    "emoji": "⚖️",
+    "category": "education",
+    "names": {
+      "en": "Lawyer",
+      "te": "న్యాయవాది",
+      "hi": "वकील"
+    },
+    "blurbs": {
+      "en": "Stand up for what is right",
+      "te": "న్యాయం కోసం నిలబడండి",
+      "hi": "सही के लिए खड़े हों"
+    }
+  },
+  {
+    "id": "journalist",
+    "emoji": "📰",
+    "category": "creative",
+    "names": {
+      "en": "Journalist",
+      "te": "పాత్రికేయుడు",
+      "hi": "पत्रकार"
+    },
+    "blurbs": {
+      "en": "Tell the stories that matter",
+      "te": "ముఖ్యమైన కథలు చెప్పండి",
+      "hi": "ज़रूरी कहानियाँ कहें"
+    }
+  },
+  {
+    "id": "entrepreneur",
+    "emoji": "🚀",
+    "category": "business",
+    "names": {
+      "en": "Entrepreneur",
+      "te": "వ్యవసాయ దక్షుడు / ఎంట్రప్రెన్యూర్",
+      "hi": "उद्यमी"
+    },
+    "blurbs": {
+      "en": "Solve problems and build a business",
+      "te": "సమస్యలు పరిష్కరించి వ్యాపారం నిర్మించండి",
+      "hi": "समस्याएँ हल करें और व्यवसाय बनाएं"
+    }
+  },
+  {
+    "id": "farmer",
+    "emoji": "🌾",
+    "category": "business",
+    "names": {
+      "en": "Farmer",
+      "te": "రైతు",
+      "hi": "किसान"
+    },
+    "blurbs": {
+      "en": "Grow food and green the land",
+      "te": "ఆహారం పండించి భూమిని పచ్చగా ఉంచండి",
+      "hi": "अन्न उगाएं और धरती को हरा रखें"
+    }
+  },
+  {
+    "id": "artist",
+    "emoji": "🎨",
+    "category": "creative",
+    "names": {
+      "en": "Artist",
+      "te": "కళాకారుడు",
+      "hi": "कलाकार"
+    },
+    "blurbs": {
+      "en": "Paint, draw and express your world",
+      "te": "పెయింట్, డ్రా చేసి మీ ప్రపంచాన్ని చెప్పండి",
+      "hi": "चित्र बनाएं और अपनी दुनिया व्यक्त करें"
+    }
+  },
+  {
+    "id": "sportsperson",
+    "emoji": "🏅",
+    "category": "sports",
+    "names": {
+      "en": "Sportsperson",
+      "te": "క్రీడాకారుడు",
+      "hi": "खिलाड़ी"
+    },
+    "blurbs": {
+      "en": "Train hard and win with discipline",
+      "te": "కష్టపడి శిక్షణ పొంది, క్రమశిక్షణతో గెలవండి",
+      "hi": "कड़ी मेहनत करें और अनुशासन से जीतें"
+    }
+  },
+  {
+    "id": "army",
+    "emoji": "🪖",
+    "category": "service",
+    "names": {
+      "en": "Army / Defence",
+      "te": "సైన్యం / రక్షణ",
+      "hi": "सेना / रक्षा"
+    },
+    "blurbs": {
+      "en": "Guard the nation with courage",
+      "te": "ధైర్యంతో దేశాన్ని కాపాడండి",
+      "hi": "साहस से देश की रक्षा करें"
+    }
+  },
+  {
+    "id": "civil-services",
+    "emoji": "🏛️",
+    "category": "service",
+    "names": {
+      "en": "Civil Services",
+      "te": "పౌర సేవలు",
+      "hi": "सिविल सेवाएँ"
+    },
+    "blurbs": {
+      "en": "Serve the country through governance",
+      "te": "పాలన ద్వారా దేశానికి సేవ చేయండి",
+      "hi": "शासन के ज़रिए देश की सेवा करें"
+    }
+  },
+  {
+    "id": "pilot",
+    "emoji": "✈️",
+    "category": "tech",
+    "names": {
+      "en": "Pilot",
+      "te": "పైలట్",
+      "hi": "पायलट"
+    },
+    "blurbs": {
+      "en": "Fly high and connect the world",
+      "te": "ఎత్తుగా ఎగరండి, ప్రపంచాన్ని కలపండి",
+      "hi": "ऊँचा उड़ें और दुनिया को जोड़ें"
+    }
+  }
+]
