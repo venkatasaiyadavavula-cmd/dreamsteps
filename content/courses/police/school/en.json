@@ -2622,6 +2622,984 @@
         }
       ],
       "closing": "STAGE 2 COMPLETE, OFFICER! 🏆 Day91 opens Stage 3: foundations of awareness and reasoning."
+    },
+    {
+      "day": 91,
+      "stage": 3,
+      "title": "Stage 3: The Awareness Engine",
+      "minutes": 13,
+      "welcome": "Stage 3 begins:90 days of general awareness, reasoning and teamwork — the knowledge foundation of an officer.",
+      "habit": { "text": "Read one news headline today and write one question it raises in your mind.", "minutes": 3 },
+      "thought": "Awareness is attention trained on the world.",
+      "lesson": {
+        "intro": "What Stage 3 builds:",
+        "points": [
+          "General awareness: your country, its symbols, governance and geography.",
+          "Reasoning: thinking in steps — patterns, cause-effect, quick judgement.",
+          "Numbers sense: the maths officers use in real life every day."
+        ]
+      },
+      "activity": "Write your Stage-3 knowledge goals: three topics you want to master by Day180.",
+      "quiz": [
+        {
+          "q": "Stage 3 focuses on",
+          "options": ["Awareness, reasoning and numbers sense", "Only sports", "Only drawing"],
+          "answer": 0,
+          "why": "These are the knowledge foundations every aspirant needs."
+        }
+      ],
+      "closing": "Engine started! Tomorrow: India's national symbols."
+    },
+    {
+      "day": 92,
+      "stage": 3,
+      "title": "National Symbols",
+      "minutes": 12,
+      "welcome": "Every nation has symbols that carry its story. Today: India's official set.",
+      "habit": { "text": "Find the Ashoka Chakra in something you own or see today — note where.", "minutes": 2 },
+      "thought": "Symbols are a country's signature.",
+      "lesson": {
+        "intro": "Know these by heart:",
+        "points": [
+          "Flag: tricolour — saffron (courage), white (peace), green (prosperity), Ashoka Chakra (24 spokes, dharma).",
+          "National animal: Bengal tiger; bird: Indian peafowl; flower: lotus; fruit: mango.",
+          "Anthem: Jana Gana Mana; emblem: Lion Capital of Ashoka at Sarnath."
+        ]
+      },
+      "activity": "Draw a one-page 'Symbol Sheet' with all official symbols labelled.",
+      "quiz": [
+        {
+          "q": "India's national bird is the",
+          "options": ["Indian peafowl (peacock)", "Crow", "Parrot"],
+          "answer": 0,
+          "why": "The Indian peafowl was declared national bird in1963."
+        },
+        {
+          "q": "The Ashoka Chakra has",
+          "options": ["24 spokes", "12 spokes", "8 spokes"],
+          "answer": 0,
+          "why": "24 spokes represent the wheel of dharma — constant motion of righteousness."
+        }
+      ],
+      "closing": "Symbols locked! Tomorrow: states, union territories and map sense."
+    },
+    {
+      "day": 93,
+      "stage": 3,
+      "title": "States & Map Sense",
+      "minutes": 13,
+      "welcome": "An officer must know the land. Today: India's map in your mind.",
+      "habit": { "text": "Look at an Indian map for5 minutes. Trace your state and name two neighbouring states.", "minutes": 5 },
+      "thought": "A map is a country's photograph from above.",
+      "lesson": {
+        "intro": "Map sense basics:",
+        "points": [
+          "India has28 states and8 union territories — boundaries matter for jurisdiction.",
+          "Directions: north (Himalayas), south (Indian Ocean), east (Bay of Bengal), west (Arabian Sea).",
+          "Regional grouping: north, south, east, west, northeast, central — learn capitals region-wise."
+        ]
+      },
+      "activity": "Blank-map drill: outline your state on paper, mark its capital and two major cities.",
+      "quiz": [
+        {
+          "q": "India is bordered on the south by the",
+          "options": ["Indian Ocean", "Arctic Ocean", "Pacific Ocean"],
+          "answer": 0,
+          "why": "The Indian Ocean lies south of the peninsula."
+        },
+        {
+          "q": "How many states does India have?",
+          "options": ["28", "25", "32"],
+          "answer": 0,
+          "why": "28 states and8 union territories as of current boundaries — verify the latest map."
+        }
+      ],
+      "closing": "Map-minded! Tomorrow: rivers and geography essentials."
+    },
+    {
+      "day": 94,
+      "stage": 3,
+      "title": "Rivers & Geography Essentials",
+      "minutes": 12,
+      "welcome": "Rivers shaped India's settlements, floods and festivals. Today: the essentials.",
+      "habit": { "text": "Find out which river flows nearest to your town. Ask a family member how it's used.", "minutes": 4 },
+      "thought": "Every river is a story the land tells.",
+      "lesson": {
+        "intro": "Geography every Indian should know:",
+        "points": [
+          "Himalayas: the northern wall, source of major rivers; Ganga is the longest river in India.",
+          "Godavari, Krishna, Cauvery feed the south; Brahmaputra in the northeast.",
+          "Western & Eastern Ghats shape rainfall — geography decides where floods and droughts come."
+        ]
+      },
+      "activity": "Draw a simple map: three major rivers with directions of flow (north-to-south or vice versa).",
+      "quiz": [
+        {
+          "q": "Which is India's longest river?",
+          "options": ["Ganga", "Yamuna", "Godavari"],
+          "answer": 0,
+          "why": "The Ganga is the longest river flowing within India."
+        }
+      ],
+      "closing": "Geography grounded! Tomorrow: festivals — unity in diversity."
+    },
+    {
+      "day": 95,
+      "stage": 3,
+      "title": "Festivals & Unity",
+      "minutes": 12,
+      "welcome": "India celebrates in a hundred languages. Today: the national calendar of unity.",
+      "habit": { "text": "Learn one festival celebrated in a state other than yours — its date and meaning.", "minutes": 4 },
+      "thought": "Unity is not sameness — it is celebration of difference.",
+      "lesson": {
+        "intro": "National festivals and the unity idea:",
+        "points": [
+          "Republic Day (Jan26), Independence Day (Aug15), Gandhi Jayanti (Oct2) are national holidays.",
+          "Every region has harvest and cultural festivals — Pongal, Onam, Baisakhi, Durga Puja and more.",
+          "For police: festival duty means crowd safety — awareness of dates and gatherings matters."
+        ]
+      },
+      "activity": "Make a festival calendar for the year: month → festival → state it's big in.",
+      "quiz": [
+        {
+          "q": "Republic Day is celebrated on",
+          "options": ["January26", "August15", "October2"],
+          "answer": 0,
+          "why": "Jan26,1950 — the Constitution came into effect."
+        }
+      ],
+      "closing": "Unity expert! Tomorrow: the Constitution in simple words."
+    },
+    {
+      "day": 96,
+      "stage": 3,
+      "title": "The Constitution, Simply",
+      "minutes": 13,
+      "welcome": "India's rulebook: the longest written Constitution in the world. Today: its spirit in plain words.",
+      "habit": { "text": "Write the Preamble's four key words you remember: Justice, Liberty, Equality, Fraternity.", "minutes": 3 },
+      "thought": "A constitution is a promise a nation makes to itself.",
+      "lesson": {
+        "intro": "What every young citizen should know:",
+        "points": [
+          "Adopted Nov26,1949; effective Jan26,1950 — drafted by the Constituent Assembly.",
+          "It defines rights (what you're owed) and duties (what you owe others).",
+          "Fundamental rights include equality, freedom of speech, education and protection — with limits that protect others' rights too."
+        ]
+      },
+      "activity": "List three Fundamental Duties you already follow and one you'll start this week.",
+      "quiz": [
+        {
+          "q": "The Constitution came into effect on",
+          "options": ["January26,1950", "August15,1947", "November26,1949"],
+          "answer": 0,
+          "why": "Republic Day marks the effective date of the Constitution."
+        },
+        {
+          "q": "Which pairs rights and duties correctly?",
+          "options": ["Rights are what you're owed; duties are what you owe", "Both are the same", "Duties are optional always"],
+          "answer": 0,
+          "why": "Rights and duties are two sides of civic life."
+        }
+      ],
+      "closing": "Civic brain on! Tomorrow: Week 13 review."
+    },
+    {
+      "day": 97,
+      "stage": 3,
+      "title": "Week 13 Review",
+      "minutes": 13,
+      "welcome": "Awareness week done: symbols, map, rivers, festivals, Constitution.",
+      "habit": { "text": "Close your notes and recite everything from memory — mark gaps, then fill them.", "minutes": 5 },
+      "thought": "Recall is the proof of learning.",
+      "lesson": {
+        "intro": "Week 13 in one line:",
+        "points": [
+          "Symbols, states, rivers, festivals — the identity of India.",
+          "The Constitution: rights, duties, and the spirit of justice and equality."
+        ]
+      },
+      "activity": "Teach a family member three facts from this week — teaching locks them in.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 13?",
+          "options": ["National symbols and Constitution", "Percentages", "Direction sense"],
+          "answer": 0,
+          "why": "Week 13 covered national identity and civic foundations."
+        }
+      ],
+      "closing": "Week 14: how governance actually works."
+    },
+    {
+      "day": 98,
+      "stage": 3,
+      "title": "Who Governs: Local to National",
+      "minutes": 13,
+      "welcome": "Week 14: governance. Start close to home — panchayat to Parliament.",
+      "habit": { "text": "Find out your gram panchayat/municipality office name and what services it offers.", "minutes": 4 },
+      "thought": "Democracy is a ladder that starts at your doorstep.",
+      "lesson": {
+        "intro": "Three levels of governance:",
+        "points": [
+          "Local (Panchayat/Municipality): roads, water, sanitation — closest to daily life.",
+          "State: police, schools, health — headed by the Chief Minister and Governor.",
+          "Nation: defence, railways, foreign affairs — Parliament makes laws with the President as head of state."
+        ]
+      },
+      "activity": "Draw the governance ladder: three rungs with two functions each.",
+      "quiz": [
+        {
+          "q": "Which level handles local roads and water?",
+          "options": ["Panchayat / Municipality", "United Nations", "Supreme Court"],
+          "answer": 0,
+          "why": "Local self-government handles day-to-day civic services."
+        }
+      ],
+      "closing": "Ladder mapped! Tomorrow: where police fit in governance."
+    },
+    {
+      "day": 99,
+      "stage": 3,
+      "title": "Where Police Fit In",
+      "minutes": 12,
+      "welcome": "Your goal, seen through the governance lens: police as part of the executive.",
+      "habit": { "text": "Note your district's police station name — the one nearest to you.", "minutes": 3 },
+      "thought": "Understanding your own institution is the first step to joining it.",
+      "lesson": {
+        "intro": "Police in the structure:",
+        "points": [
+          "Police are a state subject — each state has its own force under the Home Ministry.",
+          "District structure: SP (district), Inspector/SHO (station) — your future map.",
+          "Law & order is an executive function: police enforce laws the legislature makes."
+        ]
+      },
+      "activity": "Sketch the district police ladder: SP → Inspector → SI → ASI → Constable.",
+      "quiz": [
+        {
+          "q": "Police is primarily a",
+          "options": ["State subject", "Subject of private companies", "School subject"],
+          "answer": 0,
+          "why": "Each state runs its own police force under its government."
+        }
+      ],
+      "closing": "Structure clear! Tomorrow: courts and the justice path."
+    },
+    {
+      "day": 100,
+      "stage": 3,
+      "title": "Day100! Courts & the Justice Path",
+      "minutes": 14,
+      "welcome": "One hundred days! Today you learn where cases go after police work: the courts.",
+      "habit": { "text": "Celebrate Day100 with a small reward — you've earned it. Then write your top3 learnings so far.", "minutes": 6 },
+      "thought": "100 days of steps = a different person than Day1.",
+      "lesson": {
+        "intro": "The justice ladder:",
+        "points": [
+          "District Court → High Court → Supreme Court — appeals climb this ladder.",
+          "Police investigate and file charges; lawyers argue; judges decide — roles stay separate.",
+          "The principle: innocent until proven guilty — justice protects even the accused."
+        ]
+      },
+      "activity": "Write a100-day letter to your future self: where you started, what changed, what's next.",
+      "quiz": [
+        {
+          "q": "The highest court in India is the",
+          "options": ["Supreme Court", "District Court", "Police Station"],
+          "answer": 0,
+          "why": "The Supreme Court in New Delhi is the final appellate court."
+        },
+        {
+          "q": "Who decides guilt in court?",
+          "options": ["The judge", "The police", "The public"],
+          "answer": 0,
+          "why": "Police investigate; judges adjudicate — separation of roles."
+        }
+      ],
+      "closing": "CENTURY! 🎉 Tomorrow: rights in everyday action."
+    },
+    {
+      "day": 101,
+      "stage": 3,
+      "title": "Rights in Everyday Action",
+      "minutes": 12,
+      "welcome": "Rights are not museum pieces — they live in daily moments.",
+      "habit": { "text": "Today, defend someone's right quietly: let someone speak, hold a door, include someone.", "minutes": 2 },
+      "thought": "Rights others lose today can be yours tomorrow.",
+      "lesson": {
+        "intro": "Rights in practice:",
+        "points": [
+          "Freedom of speech means you may disagree — with respect, without harm.",
+          "Right to equality: same rules for rich and poor; that's why queues and laws exist.",
+          "Right to protection: any child facing harm has the right to be heard and helped."
+        ]
+      },
+      "activity": "Write two real-life examples: one right being used well, one being misused.",
+      "quiz": [
+        {
+          "q": "Misusing freedom of speech means",
+          "options": ["Harming others' rights while claiming yours", "Disagreeing politely", "Asking questions"],
+          "answer": 0,
+          "why": "Rights end where another's rights begin."
+        }
+      ],
+      "closing": "Rights in motion! Tomorrow: public services that reach people."
+    },
+    {
+      "day": 102,
+      "stage": 3,
+      "title": "Public Services That Reach You",
+      "minutes": 12,
+      "welcome": "Governance is invisible until the bus doesn't come. Today: the services map.",
+      "habit": { "text": "List three government services your family uses: ration, health camp, bus, water…", "minutes": 4 },
+      "thought": "A government is judged by what reaches its last village.",
+      "lesson": {
+        "intro": "Key public services:",
+        "points": [
+          "Health: PHCs, government hospitals, immunisation drives — free or low-cost care.",
+          "Education: government schools, mid-day meals, scholarships for eligible students.",
+          "Citizen services: ration cards, Aadhaar-linked services, helplines like112 and181 (women)."
+        ]
+      },
+      "activity": "Make a family services card: which document is used where (ration, health, school).",
+      "quiz": [
+        {
+          "q": "A PHC stands for",
+          "options": ["Primary Health Centre", "Police Headquarters Circle", "Public Holiday Calendar"],
+          "answer": 0,
+          "why": "PHCs are the first stop of rural public healthcare."
+        }
+      ],
+      "closing": "Service-aware! Tomorrow: verify before you believe."
+    },
+    {
+      "day": 103,
+      "stage": 3,
+      "title": "Verify Before You Believe",
+      "minutes": 13,
+      "welcome": "In the age of forwards, verification is a civic superpower.",
+      "habit": { "text": "Before you forward anything today, check the source. If unsure — don't send.", "minutes": 2 },
+      "thought": "A lie with a share button travels faster than the truth with a correction.",
+      "lesson": {
+        "intro": "The verification habit:",
+        "points": [
+          "Check the source: official website or reputed outlet beats 'forwarded many times'.",
+          "Cross-check: two independent reliable sources before believing big claims.",
+          "For aspirants: exam dates and rules come ONLY from official notifications — not coaching rumors."
+        ]
+      },
+      "activity": "Take one viral claim you've seen. Find its fact-check in10 minutes and note what you learned.",
+      "quiz": [
+        {
+          "q": "A WhatsApp forward says exam pattern changed. You should",
+          "options": ["Check the official commission website", "Forward it immediately", "Assume it's true"],
+          "answer": 0,
+          "why": "Official notifications are the single source of truth."
+        }
+      ],
+      "closing": "Fact-checker! Tomorrow: Week 14 review."
+    },
+    {
+      "day": 104,
+      "stage": 3,
+      "title": "Week 14 Review",
+      "minutes": 13,
+      "welcome": "Governance week done: levels, police structure, courts, rights, services, verification.",
+      "habit": { "text": "Explain the governance ladder to a family member in60 seconds flat.", "minutes": 4 },
+      "thought": "Citizens who understand government improve it.",
+      "lesson": {
+        "intro": "Week 14 in one line:",
+        "points": [
+          "Local → state → nation; police are a state subject; courts climb district → high → supreme.",
+          "Rights live daily; services reach people; verification defeats rumors."
+        ]
+      },
+      "activity": "Draw one diagram connecting: voter → representative → law → police → court.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 14?",
+          "options": ["Courts and governance levels", "Rivers", "Fire science"],
+          "answer": 0,
+          "why": "Week 14 covered the machinery of governance."
+        }
+      ],
+      "closing": "Week 15: reasoning — the thinking gym."
+    },
+    {
+      "day": 105,
+      "stage": 3,
+      "title": "Thinking in Steps: Reasoning",
+      "minutes": 13,
+      "welcome": "Week 15: reasoning. Not magic — a method for thinking in order.",
+      "habit": { "text": "Solve one small logic puzzle from a book or app today. Time yourself.", "minutes": 6 },
+      "thought": "Slow, ordered thinking beats fast, messy thinking.",
+      "lesson": {
+        "intro": "The reasoning mindset:",
+        "points": [
+          "Identify what's given and what's asked — write both down if needed.",
+          "Choose a rule: pattern, sequence, elimination — then apply it step by step.",
+          "Check your answer against the question — the most-skipped step in exams."
+        ]
+      },
+      "activity": "Solve: 'If all roses are flowers, and some flowers fade fast, do roses fade fast?' — reason in writing.",
+      "quiz": [
+        {
+          "q": "The first step in reasoning is",
+          "options": ["Know what's given and what's asked", "Guess quickly", "Skip the question"],
+          "answer": 0,
+          "why": "Clear inputs prevent wrong-track solutions."
+        }
+      ],
+      "closing": "Gym open! Tomorrow: number series and patterns."
+    },
+    {
+      "day": 106,
+      "stage": 3,
+      "title": "Number Series & Patterns",
+      "minutes": 12,
+      "welcome": "Series questions love entrance exams. Today: the pattern hunter's toolkit.",
+      "habit": { "text": "Create your own number series (5 numbers) and challenge a family member.", "minutes": 4 },
+      "thought": "Every series is a rule hiding in plain sight.",
+      "lesson": {
+        "intro": "Common series types:",
+        "points": [
+          "Addition/subtraction: +3, +3… — check differences first.",
+          "Multiplication: ×2, ×3… — check ratios when numbers jump fast.",
+          "Alternating or paired rules: two interleaved sequences — test odd and even positions separately."
+        ]
+      },
+      "activity": "Solve:2,5,10,17,26,? (answer:37 — differences are3,5,7,9,11) and make two of your own.",
+      "quiz": [
+        {
+          "q": "In2,5,10,17,26,? the next number is",
+          "options": ["37", "33", "40"],
+          "answer": 0,
+          "why": "Differences grow by2: +3,+5,+7,+9,+11 →26+11=37."
+        }
+      ],
+      "closing": "Pattern hunter! Tomorrow: visual and shape patterns."
+    },
+    {
+      "day": 107,
+      "stage": 3,
+      "title": "Visual & Shape Patterns",
+      "minutes": 12,
+      "welcome": "Today: patterns you can see — rotations, reflections and progressions.",
+      "habit": { "text": "Draw a shape that rotates45° in each step — make a4-frame sequence.", "minutes": 4 },
+      "thought": "The eye sees what the mind expects — train both.",
+      "lesson": {
+        "intro": "Visual pattern rules:",
+        "points": [
+          "Rotation: does the figure turn clockwise or anticlockwise by a fixed angle?",
+          "Reflection: is each step a mirror of the last?",
+          "Addition/subtraction: elements appear or disappear one at a time."
+        ]
+      },
+      "activity": "Create a4-frame visual pattern on paper and write the rule beside it.",
+      "quiz": [
+        {
+          "q": "Before predicting the next figure you should check",
+          "options": ["Rotation, reflection or element changes", "Its colour only", "Nothing"],
+          "answer": 0,
+          "why": "Those three rules cover most visual series."
+        }
+      ],
+      "closing": "Shape-smart! Tomorrow: odd-one-out and classification."
+    },
+    {
+      "day": 108,
+      "stage": 3,
+      "title": "Odd One Out & Classification",
+      "minutes": 12,
+      "welcome": "Classification asks: which item breaks the group? Today: finding the rule of the group first.",
+      "habit": { "text": "Make a set of5 items that belong together (fruits, tools) — swap one in and challenge someone.", "minutes": 4 },
+      "thought": "To find what doesn't fit, first define what does.",
+      "lesson": {
+        "intro": "Classification method:",
+        "points": [
+          "Name the shared property: all are birds? all are metals? all are verbs?",
+          "Check each option against that property — the one failing is your answer.",
+          "Beware half-trues: 'all mammals' beats 'all have legs' if one option swims with fins."
+        ]
+      },
+      "activity": "Solve: Apple, Mango, Potato, Banana — which is odd? (Potato: it's a vegetable, not a fruit.) Make two sets.",
+      "quiz": [
+        {
+          "q": "Apple, Mango, Potato, Banana — odd one out",
+          "options": ["Potato", "Apple", "Banana"],
+          "answer": 0,
+          "why": "Potato is a vegetable; the rest are fruits."
+        }
+      ],
+      "closing": "Classifier! Tomorrow: cause and effect."
+    },
+    {
+      "day": 109,
+      "stage": 3,
+      "title": "Cause & Effect Thinking",
+      "minutes": 13,
+      "welcome": "Officers live in cause-effect: what happened, why, what comes next.",
+      "habit": { "text": "Take one event today and write its cause and likely effect in two lines.", "minutes": 3 },
+      "thought": "Effects without causes are rumors; causes without effects are trivia.",
+      "lesson": {
+        "intro": "Chain thinking:",
+        "points": [
+          "Cause precedes effect in time — check order before concluding.",
+          "One cause can have many effects; one effect can have many causes — list before deciding.",
+          "Correlation isn't causation: two things happening together don't prove one caused the other."
+        ]
+      },
+      "activity": "Write three chains: rain → wet roads → slower traffic. Make two of your own from today.",
+      "quiz": [
+        {
+          "q": "'Ice cream sales and drowning rise together' means",
+          "options": ["A hidden cause: hot weather", "Ice cream causes drowning", "Coincidence proves causation"],
+          "answer": 0,
+          "why": "Heat causes both — the classic correlation lesson."
+        }
+      ],
+      "closing": "Chain-thinker! Tomorrow: direction sense."
+    },
+    {
+      "day": 110,
+      "stage": 3,
+      "title": "Direction Sense",
+      "minutes": 12,
+      "welcome": "Today: the mental compass — left, right, north, south.",
+      "habit": { "text": "Walk a short route and narrate every turn as you make it: 'now turning left, facing east'.", "minutes": 4 },
+      "thought": "Lost officers ask for directions; prepared officers carry a map in the head.",
+      "lesson": {
+        "intro": "Direction fundamentals:",
+        "points": [
+          "Fixed map: North up, South down, East right, West left — turn with the sun's path (east→west).",
+          "Turning: a right turn from north faces east; two right turns =180° reversal.",
+          "Draw the path as you read — diagrams solve most direction questions."
+        ]
+      },
+      "activity": "Solve: 'Walk north3 km, turn right, walk2 km, turn right, walk3 km. Where are you relative to start?' (2 km east)",
+      "quiz": [
+        {
+          "q": "After walking north and turning right twice you face",
+          "options": ["South", "North", "West"],
+          "answer": 0,
+          "why": "Two right turns =180° — reverse of north is south."
+        }
+      ],
+      "closing": "Compass-set! Tomorrow: Week 15 reasoning review."
+    },
+    {
+      "day": 111,
+      "stage": 3,
+      "title": "Week 15 Review: Reasoning Test",
+      "minutes": 14,
+      "welcome": "Reasoning week done — today a mini test to prove it.",
+      "habit": { "text": "Redo your favourite three puzzles from this week without looking at answers.", "minutes": 6 },
+      "thought": "Skill shows under timed pressure — practise that way.",
+      "lesson": {
+        "intro": "Week 15 toolkit recap:",
+        "points": [
+          "Given → rule → steps → check — the reasoning routine.",
+          "Series (numbers & shapes), classification, cause-effect, direction.",
+          "Draw diagrams; never solve long logic in your head alone."
+        ]
+      },
+      "activity": "Run a5-question self-test from this week's problems. Time10 minutes. Record score.",
+      "quiz": [
+        {
+          "q": "The safest reasoning habit is",
+          "options": ["Draw it out and check back", "Solve in your head only", "Skip checking"],
+          "answer": 0,
+          "why": "Diagrams prevent mental slips; checking catches them."
+        }
+      ],
+      "closing": "Week 16: numbers sense in real life."
+    },
+    {
+      "day": 112,
+      "stage": 3,
+      "title": "Percentages in Daily Life",
+      "minutes": 13,
+      "welcome": "Week 16: practical numbers. First: percentages — the language of discounts and results.",
+      "habit": { "text": "Find one discount or percentage claim in a shop or app today. Calculate the real price.", "minutes": 4 },
+      "thought": "Per cent means 'out of hundred' — that's the whole trick.",
+      "lesson": {
+        "intro": "Percentage basics that pay off:",
+        "points": [
+          "x% of N = (x/100)×N —10% is N/10,5% is half of that.",
+          "Marks: scored/total×100 — the number that follows you through school.",
+          "Discount trap: '50% off then20% off' is not70% off — apply step by step (0.5×0.8=0.4 →60% off)."
+        ]
+      },
+      "activity": "Calculate: shirt at₹800 with30% off — what do you pay? (₹560) Do two more.",
+      "quiz": [
+        {
+          "q": "20% of250 is",
+          "options": ["50", "25", "75"],
+          "answer": 0,
+          "why": "10% is25, so20% is50."
+        }
+      ],
+      "closing": "Percent-pro! Tomorrow: distance, speed, time."
+    },
+    {
+      "day": 113,
+      "stage": 3,
+      "title": "Distance, Speed, Time",
+      "minutes": 13,
+      "welcome": "Patrol timing, train schedules, race results — today's topic is everywhere.",
+      "habit": { "text": "Time your travel to school or tuition tomorrow. Estimate average speed in your head.", "minutes": 3 },
+      "thought": "Speed tells the story of how time is spent.",
+      "lesson": {
+        "intro": "The triangle: Distance = Speed × Time",
+        "points": [
+          "Units matter: km/h vs m/s — multiply m/s by3.6 to get km/h.",
+          "Average speed: total distance ÷ total time — not the average of two speeds!",
+          "Reverse problems: time = distance ÷ speed — practise flipping the formula."
+        ]
+      },
+      "activity": "Solve: bus travels60 km in2 hours. Speed? (30 km/h) Then: at40 km/h, how long for100 km? (2.5 h)",
+      "quiz": [
+        {
+          "q": "Average speed of60 km in2 h and40 km in2 h is",
+          "options": ["50 km/h", "25 km/h", "40 km/h"],
+          "answer": 1,
+          "why": "Total distance (100 km) ÷ total time (4 h) =25 km/h — never average the two speeds directly!"
+        }
+      ],
+      "closing": "Speed-smart! Tomorrow: averages and budgets."
+    },
+    {
+      "day": 114,
+      "stage": 3,
+      "title": "Averages & Pocket Budgets",
+      "minutes": 12,
+      "welcome": "Averages summarize; budgets constrain. Both are officer-essential maths.",
+      "habit": { "text": "Track today's spending in three categories. Write the total.", "minutes": 3 },
+      "thought": "A budget is a plan your money agrees to.",
+      "lesson": {
+        "intro": "Practical numbers:",
+        "points": [
+          "Average = sum ÷ count — but check if an outlier skews it (one huge expense ruins a 'typical' day).",
+          "Budget rule: needs first, wants second, save a fixed % even if small.",
+          "Compound effect: a small amount saved regularly grows — time is the hidden worker."
+        ]
+      },
+      "activity": "Make a weekly pocket-money budget: needs/wants/savings in percentages. Track for7 days.",
+      "quiz": [
+        {
+          "q": "Average of4,6,8 is",
+          "options": ["6", "5", "7"],
+          "answer": 0,
+          "why": "(4+6+8)/3 =18/3 =6."
+        }
+      ],
+      "closing": "Budget-boss! Tomorrow: reading tables and charts."
+    },
+    {
+      "day": 115,
+      "stage": 3,
+      "title": "Reading Tables & Charts",
+      "minutes": 13,
+      "welcome": "Crime stats, weather data, election results — officers read charts daily.",
+      "habit": { "text": "Find a table or chart in today's newspaper. Summarize it in one sentence.", "minutes": 4 },
+      "thought": "A chart is data with a story — read both.",
+      "lesson": {
+        "intro": "Data literacy basics:",
+        "points": [
+          "Read the title, axis labels and units first — numbers without context lie.",
+          "Bar charts compare quantities; line charts show trends over time; pie shows share of whole.",
+          "Always ask: compared to what? Period? Source? — then interpret."
+        ]
+      },
+      "activity": "Make a bar chart of your study minutes for the last5 days. Write one observation.",
+      "quiz": [
+        {
+          "q": "Which chart best shows a trend over months?",
+          "options": ["Line chart", "Pie chart", "Single number"],
+          "answer": 0,
+          "why": "Lines connect time points and reveal direction of change."
+        }
+      ],
+      "closing": "Data-reader! Tomorrow: estimation — quick officer maths."
+    },
+    {
+      "day": 116,
+      "stage": 3,
+      "title": "Estimation: Quick Officer Maths",
+      "minutes": 12,
+      "welcome": "In the field you won't have a calculator. Today: fast, fair estimates.",
+      "habit": { "text": "Estimate the total items on your dinner table before counting. Check how close you were.", "minutes": 2 },
+      "thought": "A good estimate beats a precise number you don't have.",
+      "lesson": {
+        "intro": "Estimation toolkit:",
+        "points": [
+          "Round to friendly numbers:298≈300, then adjust.",
+          "Break big problems: crowd≈ rows × people per row.",
+          "Sanity-check: does the answer make sense in real units? ₹100 for a car? Red flag."
+        ]
+      },
+      "activity": "Estimate: class of45 students ×₹12 fee ≈? (round:45×12=540 — compute exactly, then estimate first)",
+      "quiz": [
+        {
+          "q": "Best estimate of398+206 is",
+          "options": ["About600", "About1000", "Exactly400"],
+          "answer": 0,
+          "why": "400+200=600 — rounding gives instant direction."
+        }
+      ],
+      "closing": "Estimation expert! Tomorrow: money safety and scams."
+    },
+    {
+      "day": 117,
+      "stage": 3,
+      "title": "Money Safety & Scam Awareness",
+      "minutes": 13,
+      "welcome": "Financial crimes target everyone. Today: the young citizen's anti-scam kit.",
+      "habit": { "text": "Discuss one scam story with a family member — what trick did it use?", "minutes": 4 },
+      "thought": "If it sounds too good to be true, it needs your verification.",
+      "lesson": {
+        "intro": "Scam patterns to know:",
+        "points": [
+          "OTP rule: no bank, police or lottery ever asks for your OTP — never share it.",
+          "Too-good-to-be-true: free prizes, lottery wins, job offers without interviews — all classic bait.",
+          "If suspicious: stop, tell a trusted adult, report on1930 (cybercrime helpline) with their help."
+        ]
+      },
+      "activity": "Make a family 'money safety' fridge note:3 rules including the OTP rule.",
+      "quiz": [
+        {
+          "q": "Someone calls claiming to be your bank and asks for OTP. You",
+          "options": ["Refuse and tell an adult immediately", "Share it to be polite", "Share only partial digits"],
+          "answer": 0,
+          "why": "OTP sharing = account takeover. No legitimate entity asks for it."
+        }
+      ],
+      "closing": "Scam-proof! Tomorrow: Week 16 review."
+    },
+    {
+      "day": 118,
+      "stage": 3,
+      "title": "Week 16 Review",
+      "minutes": 13,
+      "welcome": "Numbers week done: percentages, speed, averages, charts, estimation, money safety.",
+      "habit": { "text": "Solve a mixed5-question set from this week in8 minutes. Record your score.", "minutes": 8 },
+      "thought": "Numbers are a language — fluency comes from daily pages.",
+      "lesson": {
+        "intro": "Week 16 in one line:",
+        "points": [
+          "Percentages, distance-speed-time, averages — everyday formulas.",
+          "Charts tell stories; estimation keeps you fast; OTP rule keeps you safe."
+        ]
+      },
+      "activity": "Teach one Week-16 concept to a younger sibling — use a real example.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 16?",
+          "options": ["Charts and estimation", "Direction sense", "Festivals"],
+          "answer": 0,
+          "why": "Week 16 was the practical numbers block."
+        }
+      ],
+      "closing": "Week 17: everyday science & safety."
+    },
+    {
+      "day": 119,
+      "stage": 3,
+      "title": "Electricity Basics & Safety",
+      "minutes": 13,
+      "welcome": "Week 17: everyday science. First: the invisible power in your walls.",
+      "habit": { "text": "With an adult, check for one electrical hazard at home: loose plug, damaged wire, overloaded socket.", "minutes": 5 },
+      "thought": "Respect electricity — it doesn't forgive mistakes.",
+      "lesson": {
+        "intro": "Circuit sense and safety:",
+        "points": [
+          "A circuit needs a complete path: source → wire → device → back. Break the path, device stops.",
+          "Water + electricity = danger. Wet hands never touch switches.",
+          "Hazards: frayed wires, overloaded extension boards — report to adults, never repair yourself."
+        ]
+      },
+      "activity": "Draw a simple circuit: battery → wire → bulb → switch → back. Label the path.",
+      "quiz": [
+        {
+          "q": "With wet hands you should",
+          "options": ["Never touch switches or plugs", "Work faster", "Test carefully yourself"],
+          "answer": 0,
+          "why": "Water conducts electricity — moisture raises shock risk."
+        }
+      ],
+      "closing": "Circuit-safe! Tomorrow: the fire triangle."
+    },
+    {
+      "day": 120,
+      "stage": 3,
+      "title": "The Fire Triangle",
+      "minutes": 13,
+      "welcome": "Fire needs three things — remove any one and it dies. Today: science that saves lives.",
+      "habit": { "text": "Locate the nearest fire extinguisher or fire exit where you are right now.", "minutes": 3 },
+      "thought": "Understanding fire is the first step to fearing it correctly.",
+      "lesson": {
+        "intro": "The triangle: Heat + Fuel + Oxygen",
+        "points": [
+          "Remove heat (water/blanket), fuel (clear the area) or oxygen (smother) — fire goes out.",
+          "Small grease or electrical fires: do NOT pour water — switch off power, use sand/blanket, call adults.",
+          "Escape first, call112 from outside — never go back inside for belongings."
+        ]
+      },
+      "activity": "Write your home's fire escape plan: two exits, meeting point, who calls112.",
+      "quiz": [
+        {
+          "q": "The fire triangle is",
+          "options": ["Heat + Fuel + Oxygen", "Water + Air + Wood", "Light + Sound + Time"],
+          "answer": 0,
+          "why": "Remove any side and combustion stops."
+        },
+        {
+          "q": "For an electrical fire, first",
+          "options": ["Cut the power, then smother", "Pour water", "Open windows wide"],
+          "answer": 0,
+          "why": "Water on live electricity spreads the danger."
+        }
+      ],
+      "closing": "Fire-wise! Tomorrow: water safety."
+    },
+    {
+      "day": 121,
+      "stage": 3,
+      "title": "Water Safety",
+      "minutes": 12,
+      "welcome": "Drowning is silent — today's rules are loud.",
+      "habit": { "text": "Review with family: no swimming alone, no unknown water bodies, always with an adult.", "minutes": 3 },
+      "thought": "The strongest swimmer still respects the water.",
+      "lesson": {
+        "intro": "Water safety rules:",
+        "points": [
+          "Swim only in supervised, designated areas — never rivers, wells or construction tanks alone.",
+          "Check depth, current and weather before entering; cramps mean get out immediately.",
+          "Rescue smart: shout for help, throw a rope or float — do NOT jump in untrained; call adults and112."
+        ]
+      },
+      "activity": "Teach a younger child two water rules using your own words.",
+      "quiz": [
+        {
+          "q": "If someone is drowning and you can't swim, you should",
+          "options": ["Shout for help and throw a floating object", "Jump in after them", "Ignore"],
+          "answer": 0,
+          "why": "Untrained rescue often creates two victims."
+        }
+      ],
+      "closing": "Water-smart! Tomorrow: weather and disasters."
+    },
+    {
+      "day": 122,
+      "stage": 3,
+      "title": "Weather & Disaster Readiness",
+      "minutes": 13,
+      "welcome": "India faces monsoons, cyclones and floods. Today: readiness beats panic.",
+      "habit": { "text": "Check today's weather forecast and note one precaution it suggests.", "minutes": 3 },
+      "thought": "Preparation is the umbrella you carry before the clouds.",
+      "lesson": {
+        "intro": "Disaster basics:",
+        "points": [
+          "Monsoon: avoid flooded roads —6 inches of moving water can knock you down.",
+          "Cyclone (coasts): track IMD warnings, move to shelter early, stay away from the shore.",
+          "Home kit: water, torch, whistle, copies of documents, basic medicines — review twice a year."
+        ]
+      },
+      "activity": "Build or check a family emergency kit list. Tick what's present, note what's missing.",
+      "quiz": [
+        {
+          "q": "Which is the official weather source in India?",
+          "options": ["IMD (India Meteorological Department)", "Random social media pages", "Rumours"],
+          "answer": 0,
+          "why": "IMD issues official forecasts and cyclone warnings."
+        }
+      ],
+      "closing": "Disaster-ready! Tomorrow: germs and disease prevention."
+    },
+    {
+      "day": 123,
+      "stage": 3,
+      "title": "Germs & Disease Prevention",
+      "minutes": 12,
+      "welcome": "Invisible enemies, visible defences: today's hygiene science.",
+      "habit": { "text": "Wash hands properly before your next meal:20 seconds, soap, all surfaces.", "minutes": 2 },
+      "thought": "The cheapest healthcare is hygiene.",
+      "lesson": {
+        "intro": "Prevention science:",
+        "points": [
+          "Germs spread via hands, droplets and contaminated surfaces — break any link to stop infection.",
+          "Handwash20s with soap; cover coughs; don't touch face with unwashed hands.",
+          "Vaccines train immunity in advance — follow the schedule, trust verified medical sources."
+        ]
+      },
+      "activity": "Time a proper handwash today. Draw the6-step handwashing technique from memory.",
+      "quiz": [
+        {
+          "q": "How long should handwashing with soap take?",
+          "options": ["About20 seconds", "2 seconds", "Only when visibly dirty"],
+          "answer": 0,
+          "why": "20 seconds with all surfaces removes most transient germs."
+        }
+      ],
+      "closing": "Hygiene-hero! Tomorrow: environment and policing."
+    },
+    {
+      "day": 124,
+      "stage": 3,
+      "title": "Environment & Policing",
+      "minutes": 13,
+      "welcome": "Modern policing includes environment protection — today's link between green and law.",
+      "habit": { "text": "Pick up one piece of litter not yours today and dispose of it properly.", "minutes": 2 },
+      "thought": "A clean city is a safer city.",
+      "lesson": {
+        "intro": "Environment and the law:",
+        "points": [
+          "Plastic bans and waste rules exist for public health — compliance is civic duty.",
+          "Noise limits during festivals and nights are enforceable — policing includes quality of life.",
+          "Wildlife protection: forests and animals are guarded by forest police too — crimes against wildlife are serious."
+        ]
+      },
+      "activity": "Start a7-day no-single-use-plastic challenge at home. Log what you replace.",
+      "quiz": [
+        {
+          "q": "Loudspeaker noise after10 pm in residential areas is",
+          "options": ["A violation of noise rules in many places", "Always legal", "Nobody's business"],
+          "answer": 0,
+          "why": "Noise regulations limit night-time amplification to protect rest."
+        }
+      ],
+      "closing": "Green-defender! Tomorrow: Week 17 review."
+    },
+    {
+      "day": 125,
+      "stage": 3,
+      "title": "Week 17 Review",
+      "minutes": 13,
+      "welcome": "Science & safety week done: electricity, fire, water, disasters, germs, environment.",
+      "habit": { "text": "Run a home safety walkthrough with family using this week's checklist.", "minutes": 8 },
+      "thought": "Science you can use is science you remember.",
+      "lesson": {
+        "intro": "Week 17 in one line:",
+        "points": [
+          "Electricity, fire triangle, water rules — respect physics to stay safe.",
+          "Disasters: preparation kits and official warnings; hygiene stops germs.",
+          "Environment rules are enforced rules — green is part of law and order."
+        ]
+      },
+      "activity": "Create a one-page 'Safety Science' poster for your wall from this week's lessons.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 17?",
+          "options": ["Fire triangle and water safety", "Number series", "Election rules"],
+          "answer": 0,
+          "why": "Week 17 covered everyday science and safety."
+        },
+        {
+          "q": "Remove oxygen from the fire triangle and",
+          "options": ["Fire goes out", "Fire grows", "Nothing changes"],
+          "answer": 0,
+          "why": "Combustion requires oxygen — smothering works."
+        }
+      ],
+      "closing": "Half of Stage 3's first phase done! Days126–180 continue with teamwork, communication law and history awareness."
     }
   ]
 }

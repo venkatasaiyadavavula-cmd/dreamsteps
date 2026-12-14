@@ -109,6 +109,87 @@
         }
       ],
       "closing": "Plan written = battle half won. Tomorrow: how to read current affairs without drowning in it."
+    },
+    {
+      "day": 4,
+      "stage": 1,
+      "title": "Current Affairs Without Drowning",
+      "minutes": 15,
+      "welcome": "News is endless; your exam needs the right slice. Today: the filter.",
+      "habit": { "text": "Read one news story fully (not just the headline) and write its 'who, what, where, when, why'.", "minutes": 6 },
+      "thought": "Knowing everything is impossible; knowing what matters is trainable.",
+      "lesson": {
+        "intro": "A sustainable current-affairs method:",
+        "points": [
+          "Sources: one national daily + official PIB/PRS for policy news — quality over quantity.",
+          "One-page daily notes: headline,2 facts, why it matters for your exam.",
+          "Weekly review: flip your4 weekly pages every Sunday — forgetting curves need repetition."
+        ]
+      },
+      "activity": "Create your current-affairs template page: Date | Headline | Facts | Why it matters.",
+      "quiz": [
+        {
+          "q": "The best current-affairs source for exam notifications is",
+          "options": ["Official government/ commission sites", "Unverified forwards", "Random YouTube comments"],
+          "answer": 0,
+          "why": "Official sources are the ground truth for dates, rules and policies."
+        }
+      ],
+      "closing": "Filter installed! Tomorrow: the weekly revision system."
+    },
+    {
+      "day": 5,
+      "stage": 1,
+      "title": "The Weekly Revision System",
+      "minutes": 15,
+      "welcome": "Study without revision is pouring water into a sieve. Today: the weekly loop.",
+      "habit": { "text": "Block one hour this week as 'revision Sunday' — same time every week, non-negotiable.", "minutes": 3 },
+      "thought": "Revision is where preparation becomes performance.",
+      "lesson": {
+        "intro": "The loop that works:",
+        "points": [
+          "Daily:20-minute recall of that day's topic — write what you remember, then check.",
+          "Weekly: full review of the week's notes using active recall, not re-reading.",
+          "Monthly: mix everything into one mock test — mixed recall builds exam-ready memory."
+        ]
+      },
+      "activity": "Put the loop on your wall calendar: daily recall, Sunday review, month-end mock.",
+      "quiz": [
+        {
+          "q": "The monthly step in the revision loop is",
+          "options": ["A mixed mock test covering everything", "Starting a new subject only", "Taking a full month off"],
+          "answer": 0,
+          "why": "Mixed retrieval is what exams actually test."
+        }
+      ],
+      "closing": "Loop locked! Tomorrow: interview and group discussion basics."
+    },
+    {
+      "day": 6,
+      "stage": 1,
+      "title": "Interview & GD Basics",
+      "minutes": 15,
+      "welcome": "Final selection often includes interviews and group discussions. Today: first fundamentals.",
+      "habit": { "text": "Give a2-minute self-introduction aloud: name, education, goal, one strength — with eye contact.", "minutes": 5 },
+      "thought": "Interviews test clarity of thought through clarity of words.",
+      "lesson": {
+        "intro": "Starter skills:",
+        "points": [
+          "Self-intro structure: present → past → goal → value you'll bring (90 seconds max).",
+          "GD: enter with a point, not noise — structure: issue → view → example → close.",
+          "Honesty over scripts: prepared frameworks, genuine answers — interviewers detect rote."
+        ]
+      },
+      "activity": "Record your self-intro once. Watch it: filler words? speed? eye contact? Improve and redo.",
+      "quiz": [
+        {
+          "q": "A strong self-intro should be",
+          "options": ["About90 seconds, structured, honest", "10 minutes long", "Only your marks"],
+          "answer": 0,
+          "why": "Brevity with structure shows respect for time and clarity of thought."
+        }
+      ],
+      "closing": "Interview-ready start! Tomorrow: physical test preparation awareness."
     }
   ]
 }

@@ -109,6 +109,93 @@
         }
       ],
       "closing": "Plan locked. Tomorrow: current affairs — reading the news like an aspirant."
+    },
+    {
+      "day": 4,
+      "stage": 1,
+      "title": "Physical Test Preparation",
+      "minutes": 15,
+      "welcome": "Most police recruitment includes physical tests. Today: preparing for them safely.",
+      "habit": { "text": "Walk briskly for30 minutes today — your base lap. Note time and how you feel.", "minutes": 30 },
+      "thought": "Fitness is built in weeks; injury is built in one bad session.",
+      "lesson": {
+        "intro": "Smart physical preparation:",
+        "points": [
+          "Check the OFFICIAL standards for your post and state first — events and marks vary.",
+          "Progressive training: walking → jogging → running over weeks; add strength work twice a week.",
+          "Warm-up and cool-down are mandatory; stop with sharp pain and consult a professional if needed."
+        ]
+      },
+      "activity": "Find your target post's official physical standards (notification PDF) and write the events down.",
+      "quiz": [
+        {
+          "q": "Physical standards for police recruitment are best checked from",
+          "options": ["The official recruitment notification", "Friends' old experiences alone", "Unverified social posts"],
+          "answer": 0,
+          "why": "Standards change between recruitments — the notification is final."
+        },
+        {
+          "q": "To avoid injury while training you should",
+          "options": ["Progress gradually with warm-ups", "Max out every session", "Skip warm-ups to save time"],
+          "answer": 0,
+          "why": "Gradual load plus warm-up is how endurance is built safely."
+        }
+      ],
+      "closing": "Training smart! Tomorrow: the time audit — balancing work, family and study."
+    },
+    {
+      "day": 5,
+      "stage": 1,
+      "title": "The Time Audit",
+      "minutes": 15,
+      "welcome": "Adults don't lack time — it hides in scrolls and unmanaged gaps. Today: hunting it down.",
+      "habit": { "text": "For one day, log every30-minute block honestly: work, commute, phone, TV, study.", "minutes": 5 },
+      "thought": "What gets measured gets reclaimed.",
+      "lesson": {
+        "intro": "Turning the audit into hours:",
+        "points": [
+          "Most people find45–90 reclaimable minutes daily in phone and TV time.",
+          "Protect two study blocks: one early morning (fresh mind), one evening (after responsibilities).",
+          "Family alignment: explain your goal schedule to family — their support multiplies your hours."
+        ]
+      },
+      "activity": "From your log, reclaim one block tomorrow: same time, study only, phone in another room.",
+      "quiz": [
+        {
+          "q": "The purpose of a time audit is to",
+          "options": ["Find reclaimable minutes hidden in daily scrolling", "Prove you're busy", "Eliminate all rest"],
+          "answer": 0,
+          "why": "You can't manage time you've never seen."
+        }
+      ],
+      "closing": "Time reclaimed! Tomorrow: mock tests and previous papers strategy."
+    },
+    {
+      "day": 6,
+      "stage": 1,
+      "title": "Mocks & Previous Papers",
+      "minutes": 15,
+      "welcome": "The exam rewards those who've rehearsed its exact shape. Today: mocks and papers.",
+      "habit": { "text": "Download one official previous-year paper for your target post (verify the source) and read its structure.", "minutes": 8 },
+      "thought": "The paper has a personality — meet it before the real day.",
+      "lesson": {
+        "intro": "How to use papers like a weapon:",
+        "points": [
+          "Previous papers reveal: topic weightage, question style, difficulty — analyse before solving blindly.",
+          "Timed mocks: full conditions — clock, no phone, rough sheet. Review every error afterwards.",
+          "Error log (from Day3's lesson) + mocks = your personal improvement engine."
+        ]
+      },
+      "activity": "Solve one previous paper under time limits. Calculate score. Write three improvements.",
+      "quiz": [
+        {
+          "q": "After a mock test, the most valuable step is",
+          "options": ["Reviewing every wrong answer", "Tearing it up", "Only noting the score"],
+          "answer": 0,
+          "why": "The learning lives in the review, not the score."
+        }
+      ],
+      "closing": "Rehearsal mode ON! Tomorrow: staying motivated through the long grind."
     }
   ]
 }
