@@ -1,0 +1,163 @@
+{
+  "id": "army",
+  "ageGroup": "school",
+  "language": "en",
+  "totalDays": 3,
+  "title": "Join the Indian Army: Your Path",
+  "tagline": "Service, strength and strategy.",
+  "stages": [
+    {
+      "id": 1,
+      "name": "Pilot Week: The Soldier's Path",
+      "days": 3,
+      "summary": "What soldiers do, the forces, and the first habits.",
+      "color": "#6d8b74"
+    }
+  ],
+  "memoryPairs": [
+    {
+      "a": "Indian Army",
+      "b": "Land forces"
+    },
+    {
+      "a": "Indian Navy",
+      "b": "Sea forces"
+    },
+    {
+      "a": "Indian Air Force",
+      "b": "Air forces"
+    },
+    {
+      "a": "DRDO",
+      "b": "Defence research"
+    },
+    {
+      "a": "National Cadet Corps",
+      "b": "Youth military training"
+    },
+    {
+      "a": "Border security",
+      "b": "Army's core duty"
+    },
+    {
+      "a": "Disaster relief",
+      "b": "Soldiers also serve at home"
+    },
+    {
+      "a": "Marching",
+      "b": "Discipline in motion"
+    },
+    {
+      "a": "Ration",
+      "b": "Field supplies"
+    },
+    {
+      "a": "Salute",
+      "b": "Respect in uniform"
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "stage": 1,
+      "title": "What Soldiers Do",
+      "minutes": 12,
+      "welcome": "The uniform serves a nation. Day one: what a soldier's life really involves.",
+      "habit": {
+        "text": "Watch a short verified documentary clip about Indian soldiers. Note one fact that surprised you.",
+        "minutes": 8
+      },
+      "thought": "Service is choosing something bigger than yourself.",
+      "lesson": {
+        "intro": "A soldier's work:",
+        "points": [
+          "Defending borders: patrols, vigilance, and readiness —24/7, in all weather.",
+          "Serving during disasters: floods, earthquakes, rescue — the army answers when nature strikes.",
+          "Peacekeeping and nation-building: bridges, roads, elections assistance in tough areas."
+        ]
+      },
+      "activity": "Write: 'Three things soldiers do that I didn't know before.'",
+      "quiz": [
+        {
+          "q": "Besides border defence, soldiers often help during",
+          "options": [
+            "Natural disasters and rescue operations",
+            "School exams only",
+            "Cricket matches"
+          ],
+          "answer": 0,
+          "why": "The army is a first responder in floods, earthquakes and other disasters."
+        }
+      ],
+      "closing": "Duty understood! Tomorrow: the three wings of the Indian Armed Forces."
+    },
+    {
+      "day": 2,
+      "stage": 1,
+      "title": "The Three Wings",
+      "minutes": 13,
+      "welcome": "Land, sea and air — today you meet the structure of India's defence.",
+      "habit": {
+        "text": "Draw the three branches with two roles each: Army, Navy, Air Force.",
+        "minutes": 6
+      },
+      "thought": "One nation, three domains, one purpose.",
+      "lesson": {
+        "intro": "Know the forces:",
+        "points": [
+          "Indian Army: land operations — the largest wing, guarding long borders.",
+          "Indian Navy: sea power — protecting coastlines, trade routes (Indian Ocean is strategic).",
+          "Indian Air Force: air superiority, transport, relief operations. All three train together for joint operations."
+        ]
+      },
+      "activity": "Pick one wing that interests you most. Write two reasons why.",
+      "quiz": [
+        {
+          "q": "Which wing protects India's coastlines and trade routes?",
+          "options": [
+            "Indian Navy",
+            "Indian Air Force",
+            "DRDO"
+          ],
+          "answer": 0,
+          "why": "The Navy secures the seas — India has a long coastline and strategic position."
+        }
+      ],
+      "closing": "Wings identified! Tomorrow: the first soldier habits."
+    },
+    {
+      "day": 3,
+      "stage": 1,
+      "title": "The First Soldier Habits",
+      "minutes": 12,
+      "welcome": "Before any uniform: habits. Today the three that start every soldier's journey.",
+      "habit": {
+        "text": "Physical training: brisk walk or jog30 minutes. Note your time and distance.",
+        "minutes": 30
+      },
+      "thought": "Discipline is the uniform you wear before you earn one.",
+      "lesson": {
+        "intro": "Three founding habits:",
+        "points": [
+          "Fitness: running, strength, endurance — the physical standard starts being built NOW.",
+          "Punctuality and order: bed made, kit arranged, time respected — military life is built on small orders kept.",
+          "Mental toughness: doing the hard thing when tired — started with small daily challenges."
+        ]
+      },
+      "activity": "Set your morning routine: fixed wake time, bed-making,10-minute exercise. Follow it tomorrow.",
+      "quiz": [
+        {
+          "q": "A soldier habit you can start today is",
+          "options": [
+            "Fixed wake time + daily exercise",
+            "Waiting for recruitment age",
+            "Buying gear first"
+          ],
+          "answer": 0,
+          "why": "Standards are built in years of small habits, not in one training camp."
+        }
+      ],
+      "closing": "Habits armed! Tomorrow: physical standards and how they're tested."
+    }
+  ]
+}

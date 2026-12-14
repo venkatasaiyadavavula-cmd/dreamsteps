@@ -4695,6 +4695,424 @@
         }
       ],
       "closing": "Checkpoint recorded! Days166–180 finish Stage 3, then Stage 4: exam-oriented skills begin."
+    },
+    {
+      "day": 166,
+      "stage": 3,
+      "title": "The Final15: Stage 3 Finish Plan",
+      "minutes": 13,
+      "welcome": "The last stretch of Stage 3 begins:15 days of health science, ethics and consolidation.",
+      "habit": { "text": "Write your three biggest gaps from Day165's checkpoint — these15 days will target them.", "minutes": 5 },
+      "thought": "The end of a stage is where preparation meets proof.",
+      "lesson": {
+        "intro": "The finish plan:",
+        "points": [
+          "Days166–173: health & fitness science — training the instrument you'll carry to every exam.",
+          "Days174–179: ethics & integration — the values layer that holds everything together.",
+          "Day180: Stage3 grand completion — your knowledge-foundation certificate."
+        ]
+      },
+      "activity": "Schedule your Week-24 study blocks around this plan: health topics mornings, ethics evenings.",
+      "quiz": [
+        {
+          "q": "Stage 3's final stretch covers",
+          "options": ["Health science and ethics", "Only sports", "Nothing new"],
+          "answer": 0,
+          "why": "The last15 days build the body-and-values layer of the foundation."
+        }
+      ],
+      "closing": "Finish plan set! Tomorrow: exercise science."
+    },
+    {
+      "day": 167,
+      "stage": 3,
+      "title": "Exercise Science",
+      "minutes": 13,
+      "welcome": "Week 24: training smarter. Today: why warm-ups, rest and variety actually work.",
+      "habit": { "text": "Do a5-minute warm-up before any exercise today: joints, light jog, dynamic stretches.", "minutes": 5 },
+      "thought": "Training is a science — the body responds to stimulus AND rest.",
+      "lesson": {
+        "intro": "The training triangle:",
+        "points": [
+          "Warm-up raises heart rate and blood flow — cold muscles tear; warm muscles perform.",
+          "Progressive overload: a little more each week (distance, reps, speed) — not everything at once.",
+          "Rest days build muscle, not weakness — growth happens during recovery, not during the workout."
+        ]
+      },
+      "activity": "Design a3-day weekly plan: one cardio day, one strength day, one flexibility day. Track it.",
+      "quiz": [
+        {
+          "q": "Muscles grow primarily",
+          "options": ["During rest after training", "Only during the workout", "Without any training"],
+          "answer": 0,
+          "why": "Exercise creates the stimulus; recovery builds the adaptation."
+        }
+      ],
+      "closing": "Scientific trainer! Tomorrow: nutrition science."
+    },
+    {
+      "day": 168,
+      "stage": 3,
+      "title": "Nutrition Science",
+      "minutes": 13,
+      "welcome": "Day39 covered basics. Today: the science — macros, the plate, and exam fuel.",
+      "habit": { "text": "Build your next plate using the plate method: half vegetables, quarter protein, quarter grains.", "minutes": 20 },
+      "thought": "Food is not just energy — it's the raw material of thought.",
+      "lesson": {
+        "intro": "Nutrition essentials:",
+        "points": [
+          "Macros: carbs (energy), protein (repair), fats (hormones, brain) — all three, in balance.",
+          "Micronutrients matter too: iron (attention), vitamin D/calcium (bones), B-vitamins (nerves).",
+          "Exam fuel: steady meals > heavy dinners before tests; sugar spikes crash concentration."
+        ]
+      },
+      "activity": "Food diary for two days: note energy levels after each meal — find your best-performing meals.",
+      "quiz": [
+        {
+          "q": "For steady exam-day concentration you should prefer",
+          "options": ["Regular balanced meals", "A huge heavy dinner only", "Sugary snacks all day"],
+          "answer": 0,
+          "why": "Stable blood glucose = stable focus; spikes and crashes wreck concentration."
+        }
+      ],
+      "closing": "Nutrition-wise! Tomorrow: hydration and electrolytes."
+    },
+    {
+      "day": 169,
+      "stage": 3,
+      "title": "Hydration & Electrolytes",
+      "minutes": 12,
+      "welcome": "Day41 covered water basics. Today: what happens inside during sweat and long study hours.",
+      "habit": { "text": "Carry water today and drink at fixed hours — note your intake in a small log.", "minutes": 3 },
+      "thought": "Dehydration doesn't announce itself — it silences your focus first.",
+      "lesson": {
+        "intro": "Fluid science:",
+        "points": [
+          "Sweat loses water AND salts (sodium, potassium) — plain water alone in heavy sweat isn't enough.",
+          "Electrolyte sources: ORS, coconut water, bananas — during long outdoor activity, not just water.",
+          "Focus check: mild dehydration (even1–2%) reduces attention — sipping beats gulping."
+        ]
+      },
+      "activity": "For your next physical session: weigh before and after. Estimate sweat loss, replace over hours.",
+      "quiz": [
+        {
+          "q": "During heavy sweating you should replace",
+          "options": ["Water AND electrolytes", "Only coffee", "Nothing until night"],
+          "answer": 0,
+          "why": "Sweat drains salts too — ORS or natural sources restore the balance."
+        }
+      ],
+      "closing": "Hydration scientist! Tomorrow: injury prevention."
+    },
+    {
+      "day": 170,
+      "stage": 3,
+      "title": "Injury Prevention",
+      "minutes": 13,
+      "welcome": "The physical test isn't the risk — bad preparation is. Today: staying in the race.",
+      "habit": { "text": "Do10 minutes of mobility work today: ankles, hips, shoulders, spine — full circuit.", "minutes": 10 },
+      "thought": "The best injury treatment is the one that was never needed.",
+      "lesson": {
+        "intro": "Prevention rules:",
+        "points": [
+          "Most training injuries come from too much too soon — increase volume by no more than10% weekly.",
+          "Technique > numbers: a correct squat at60kg beats a risky one at80kg.",
+          "Pain signals: sharp, one-sided or joint pain = stop; dull muscle fatigue = normal. Know the difference."
+        ]
+      },
+      "activity": "Audit your training: are you increasing load gradually? Write your next week's safe progression.",
+      "quiz": [
+        {
+          "q": "Sharp joint pain during training means",
+          "options": ["Stop and assess — don't push through", "Push harder to warm up", "Ignore it completely"],
+          "answer": 0,
+          "why": "Joint pain is a stop signal; muscle fatigue is normal. Learn the difference."
+        }
+      ],
+      "closing": "Injury-proof! Tomorrow: stress and mental health."
+    },
+    {
+      "day": 171,
+      "stage": 3,
+      "title": "Stress & Mental Health",
+      "minutes": 14,
+      "welcome": "The mind faces its own physical test. Today: stress signals and the support system.",
+      "habit": { "text": "Rate your stress1–10 today. If above6, do one calming activity before sleeping.", "minutes": 5 },
+      "thought": "Asking for support is a skill — not a weakness.",
+      "lesson": {
+        "intro": "Mental health literacy:",
+        "points": [
+          "Stress signals: sleep changes, irritability, loss of interest, constant worry — noticed early, handled early.",
+          "Coping tools that work: exercise, sleep, talking to someone you trust, breaking tasks into small steps.",
+          "Professional help: counsellors and helplines (like tele-MANAS) exist for a reason — using them is smart."
+        ]
+      },
+      "activity": "Build your support map: three people you can talk to honestly, plus one professional resource.",
+      "quiz": [
+        {
+          "q": "A healthy response to sustained stress is",
+          "options": ["Talk to a trusted person or professional", "Bottle it up forever", "Pretend it doesn't exist"],
+          "answer": 0,
+          "why": "Early conversation prevents small storms from becoming crises."
+        }
+      ],
+      "closing": "Mentally aware! Tomorrow: focus training with breath."
+    },
+    {
+      "day": 172,
+      "stage": 3,
+      "title": "Focus Training with Breath",
+      "minutes": 13,
+      "welcome": "Your breath is a focus remote control — today's tool needs no app.",
+      "habit": { "text": "Do one session:4-4-4 breathing (inhale-hold-exhale,4 counts) for2 minutes before study.", "minutes": 3 },
+      "thought": "Where breath goes, attention follows.",
+      "lesson": {
+        "intro": "Breath-based focus:",
+        "points": [
+          "Slow breathing (6–8 breaths/min) calms the nervous system — pre-exam nerves respond to it.",
+          "4-4-4 box breathing: equal inhale-hold-exhale — used by athletes and armed forces worldwide.",
+          "Anchoring: when mind wanders, return to breath counts — the wandering IS the exercise, not a failure."
+        ]
+      },
+      "activity": "Two sessions today:2 minutes before study,2 minutes before sleep. Note focus quality after.",
+      "quiz": [
+        {
+          "q": "Slow, rhythmic breathing primarily",
+          "options": ["Calms the nervous system", "Increases panic", "Replaces sleep"],
+          "answer": 0,
+          "why": "It activates the parasympathetic 'rest and digest' response — control returns."
+        }
+      ],
+      "closing": "Breath-anchored! Tomorrow: Week 24 review."
+    },
+    {
+      "day": 173,
+      "stage": 3,
+      "title": "Week 24 Review",
+      "minutes": 13,
+      "welcome": "Health science week done: exercise, nutrition, hydration, injuries, stress, breath.",
+      "habit": { "text": "Write your one-page 'Health Operating System': weekly training, meals, sleep, stress check.", "minutes": 8 },
+      "thought": "A system you wrote is a system you can improve.",
+      "lesson": {
+        "intro": "Week 24 in one line:",
+        "points": [
+          "Train progressively, eat balanced, hydrate with salts, prevent injuries, monitor stress, breathe to focus.",
+          "The body and mind you bring to Day365 are built by these days."
+        ]
+      },
+      "activity": "Teach your family one health-science fact from this week — dinner table style.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 24?",
+          "options": ["Exercise and nutrition science", "Election process", "Ancient history"],
+          "answer": 0,
+          "why": "Week 24 was the health-science block."
+        }
+      ],
+      "closing": "Week 25: ethics — the officer's inner compass."
+    },
+    {
+      "day": 174,
+      "stage": 3,
+      "title": "Honesty in Exams",
+      "minutes": 13,
+      "welcome": "Week 25: ethics. First: the simplest hardest rule — honesty when nobody checks.",
+      "habit": { "text": "In today's practice test: no cheating of any kind, even 'small' glances. Score honestly.", "minutes": 30 },
+      "thought": "A mark earned dishonestly is a loan — the interest is self-respect.",
+      "lesson": {
+        "intro": "Why integrity is strategy:",
+        "points": [
+          "Cheating trains nothing — the exam you cheat on is the exam you fail for real.",
+          "Self-respect compounds: honest practice scores are TRUE data — they tell you exactly where you stand.",
+          "In service: one dishonesty destroys years of trust — the habit starts in these small rooms."
+        ]
+      },
+      "activity": "Write your personal exam pledge: 'My score is my truth' — sign it, keep it with your books.",
+      "quiz": [
+        {
+          "q": "The main reason to stay honest in practice tests is",
+          "options": ["Honest scores give true feedback for improvement", "Fear of punishment only", "No reason"],
+          "answer": 0,
+          "why": "False data leads to false preparation — integrity is functional, not just moral."
+        }
+      ],
+      "closing": "Honest scorer! Tomorrow: integrity scenarios."
+    },
+    {
+      "day": 175,
+      "stage": 3,
+      "title": "Integrity Scenarios",
+      "minutes": 13,
+      "welcome": "Ethics lives in grey moments. Today: four scenes, one compass.",
+      "habit": { "text": "Discuss one scenario from today with family — what would THEY do? Compare.", "minutes": 6 },
+      "thought": "Character is what you do before anyone's watching.",
+      "lesson": {
+        "intro": "Four scenes to think through:",
+        "points": [
+          "A friend asks for your exam answers mid-test — loyalty or integrity? (Integrity: real friends don't risk your future.)",
+          "A shopkeeper offers you a 'free' gift for promoting his shop — is it free? (It's an expectation — decline politely.)",
+          "You find a wallet with cash and ID — nobody saw you — what now? (Return it; the ID belongs to someone's life.)",
+          "Someone asks you to forward a 'news' post you haven't verified — share or check? (Day103 rule: check first.)"
+        ]
+      },
+      "activity": "Write your answers to all four scenes in your ethics journal — one line of reasoning each.",
+      "quiz": [
+        {
+          "q": "You find a wallet with cash and an ID card, unseen by anyone. Best action:",
+          "options": ["Return it via ID details or nearest police station", "Keep the cash", "Destroy the ID"],
+          "answer": 0,
+          "why": "Integrity is the same with and without witnesses — and it's legally required too."
+        }
+      ],
+      "closing": "Ethics thinker! Tomorrow: empathy in action."
+    },
+    {
+      "day": 176,
+      "stage": 3,
+      "title": "Empathy in Action",
+      "minutes": 12,
+      "welcome": "Day101 covered rights. Today: the emotion that makes service real — empathy.",
+      "habit": { "text": "Listen to someone today for5 minutes without interrupting — then summarise what you heard.", "minutes": 7 },
+      "thought": "Empathy is imagination with a job to do.",
+      "lesson": {
+        "intro": "Practicing empathy:",
+        "points": [
+          "Perspective-taking: before judging an action, ask 'what would I do with THEIR information and fear?'",
+          "Listening first: people often need to be heard before they need solutions.",
+          "In policing: empathy diffuses anger, builds witness trust, and prevents misuse of power."
+        ]
+      },
+      "activity": "Write a short paragraph: a day in the life of someone very different from you — teacher, street vendor, driver.",
+      "quiz": [
+        {
+          "q": "Empathy primarily means",
+          "options": ["Understanding another's perspective and feelings", "Agreeing with everything", "Feeling sorry silently"],
+          "answer": 0,
+          "why": "It's active perspective-taking — the foundation of fair service."
+        }
+      ],
+      "closing": "Empathetic heart! Tomorrow: discipline under pressure."
+    },
+    {
+      "day": 177,
+      "stage": 3,
+      "title": "Discipline Under Pressure",
+      "minutes": 13,
+      "welcome": "Motivation quits first. Today: what remains — discipline in the hard hours.",
+      "habit": { "text": "Do one task you've been avoiding today — start in2 minutes, finish or make real progress.", "minutes": 15 },
+      "thought": "Discipline is choosing what you want most over what you want now.",
+      "lesson": {
+        "intro": "Pressure-tested discipline:",
+        "points": [
+          "Shrink the step: on the worst day, do the20% version — showing up beats skipping.",
+          "Identity over emotion: 'I am someone who studies daily' — actions follow identity, not the other way.",
+          "The10-minute rule: commit to just10 minutes; starting is the battle — momentum finishes it."
+        ]
+      },
+      "activity": "List your three 'pressure triggers' (tired, bored, phone nearby) and one counter-rule for each.",
+      "quiz": [
+        {
+          "q": "On a day when motivation is zero, discipline suggests",
+          "options": ["Do the smallest version of the habit", "Skip everything entirely", "Wait for inspiration"],
+          "answer": 0,
+          "why": "Minimum versions protect the streak of identity — momentum usually follows."
+        }
+      ],
+      "closing": "Pressure-proof! Tomorrow: Stage 3 integration."
+    },
+    {
+      "day": 178,
+      "stage": 3,
+      "title": "Stage 3 Integration",
+      "minutes": 14,
+      "welcome": "The scattered pieces connect today: how90 days of Stage 3 fit into one machine.",
+      "habit": { "text": "Draw a one-page map of Stage 3: weeks around a circle, one keyword each.", "minutes": 8 },
+      "thought": "Knowledge becomes power only when it connects.",
+      "lesson": {
+        "intro": "The machine:",
+        "points": [
+          "Awareness (weeks13–14,19) gives you context: your country, laws, governance.",
+          "Reasoning (week15,16) gives you processing: patterns, numbers, cause-effect.",
+          "Health (weeks17,21,24) keeps the instrument running; communication (week23,20) delivers results.",
+          "Ethics (week25) and digital skills (week22) protect everything you build."
+        ]
+      },
+      "activity": "Connect three unrelated Stage-3 topics in one sentence each — find the hidden links.",
+      "quiz": [
+        {
+          "q": "Ethics in Stage 3 serves to",
+          "options": ["Protect and guide every other skill you built", "Replace technical knowledge", "Fill time"],
+          "answer": 0,
+          "why": "Skill without ethics is dangerous; ethics directs skill toward service."
+        }
+      ],
+      "closing": "Integrated mind! Tomorrow: the Stage 3 mock plan."
+    },
+    {
+      "day": 179,
+      "stage": 3,
+      "title": "The Stage 3 Mock Plan",
+      "minutes": 13,
+      "welcome": "One day from Stage 3's end: today you design the test that proves it.",
+      "habit": { "text": "Gather your Stage-3 weak topics from checkpoints — they go first in tomorrow's review.", "minutes": 6 },
+      "thought": "You don't rise to the occasion; you fall to your preparation.",
+      "lesson": {
+        "intro": "Building the grand review:",
+        "points": [
+          "Coverage map: one question-bank item per week (13–25) —13 questions minimum.",
+          "Timed round:30 minutes, no phone, rough sheet — exam conditions at miniature scale.",
+          "Review ritual: score → error log → relearn the gap → re-test the same question next week."
+        ]
+      },
+      "activity": "Prepare tomorrow's review kit: question list, timer, error-log page — all ready tonight.",
+      "quiz": [
+        {
+          "q": "After a mock, the cycle continues with",
+          "options": ["Error logging and re-testing the gaps", "Only celebrating the score", "Never looking at it"],
+          "answer": 0,
+          "why": "The loop — test, review, fix, re-test — is where growth lives."
+        }
+      ],
+      "closing": "Kit ready! Tomorrow: Day180 — STAGE 3 COMPLETE."
+    },
+    {
+      "day": 180,
+      "stage": 3,
+      "title": "DAY180: STAGE 3 COMPLETE! 🏛️",
+      "minutes": 15,
+      "welcome": "HALF THE YEAR. Ninety more days of foundation behind you: awareness, reasoning, health, ethics. Today you prove it — and celebrate it.",
+      "habit": { "text": "Complete your grand review:13+ questions, timed, honest. Then write your Stage-3 completion note.", "minutes": 30 },
+      "thought": "Halfway is not the middle — it's proof that the end is reachable.",
+      "lesson": {
+        "intro": "What Day180 means:",
+        "points": [
+          "Stage1 (1–30): foundations, habits, safety. Stage2 (31–90): disciplines, fitness, awareness.",
+          "Stage3 (91–180): general knowledge, reasoning, teamwork, first aid, digital literacy, ethics.",
+          "Tomorrow: Stage4 — exam-oriented skills: previous papers, mock strategies, physical test patterns, interview basics."
+        ]
+      },
+      "activity": "Write your180-day letter: three proudest moments, three lessons, one goal for the next180 days. Seal it — open at Day365.",
+      "quiz": [
+        {
+          "q": "Stage 3 covered",
+          "options": ["Awareness, reasoning, health, teamwork and ethics", "Only physical training", "Only games"],
+          "answer": 0,
+          "why": "90 days building the knowledge-and-values foundation."
+        },
+        {
+          "q": "Stage 4 (Day181+) will focus on",
+          "options": ["Exam-oriented skills and previous papers", "Restarting from Day1", "Nothing planned"],
+          "answer": 0,
+          "why": "From knowledge to examination: applying everything under test conditions."
+        },
+        {
+          "q": "Half the365-day journey completed feels best when you",
+          "options": ["Reflect honestly and plan the next half", "Stop permanently", "Change your goal"],
+          "answer": 0,
+          "why": "Milestones are mirrors and launchpads — both at once."
+        }
+      ],
+      "closing": "STAGE 3 COMPLETE! 🏛️🎉 Half the journey — every step real. Tomorrow: Stage 4 opens — the exam arena. Let's finish the other half! 💪"
     }
   ]
 }
