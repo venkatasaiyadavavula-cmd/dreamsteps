@@ -8220,6 +8220,1253 @@
         }
       ],
       "closing": "Recall-champion! Days296+ continue exam systems, then your future map to Day365."
+    },
+    {
+      "day": 296,
+      "stage": 5,
+      "title": "Note-Taking Systems",
+      "minutes": 13,
+      "welcome": "Today: making notes that actually get used — the three-page system.",
+      "habit": { "text": "Convert one subject's notes into the three-page system: summary page, formula/fact page, question page.", "minutes": 15 },
+      "thought": "Notes written once and never opened are souvenirs, not study.",
+      "lesson": {
+        "intro": "The system:",
+        "points": [
+          "Page1: the summary — one page per topic, keywords only, your words.",
+          "Page2: facts & formulas — everything memorizable in one place, grouped for rapid scanning.",
+          "Page3: questions — every doubt and practice question, so revision always has a target."
+        ]
+      },
+      "activity": "Rebuild one topic into the three-page format. Time it — under20 minutes per topic is the goal.",
+      "quiz": [
+        {
+          "q": "The three-page system's pages are",
+          "options": ["Summary, facts/formulas, questions", "Copy, copy, copy", "Blank, blank, blank"],
+          "answer": 0,
+          "why": "Each page serves a different revision mode — scan, memorise, practise."
+        }
+      ],
+      "closing": "Systemised! Tomorrow: exam-day strategy."
+    },
+    {
+      "day": 297,
+      "stage": 5,
+      "title": "Exam-Day Strategy",
+      "minutes": 13,
+      "welcome": "Knowledge meets its hour today: the strategy layer of exam day.",
+      "habit": { "text": "Write your question-paper attack order: easy first pass, flagged questions, time checkpoints.", "minutes": 8 },
+      "thought": "Strategy turns knowledge into marks — knowledge alone sometimes doesn't.",
+      "lesson": {
+        "intro": "The attack order:",
+        "points": [
+          "First pass (fast): answer everything you know instantly — bank the safe marks, flag the rest.",
+          "Second pass (medium): flagged questions with partial knowledge — attempt, don't agonize.",
+          "Third pass (careful): the hardest — remaining time only. Never leave a known answer un-marked.",
+          "Checkpoints: glance at the clock at25/50/75% of time — pace correction beats panic."
+        ]
+      },
+      "activity": "Run a timed practice using the three-pass method. Compare score with your usual approach.",
+      "quiz": [
+        {
+          "q": "The first pass through an exam paper should cover",
+          "options": ["All questions you know instantly", "Only the hardest", "Nothing — start slow"],
+          "answer": 0,
+          "why": "Banking easy marks first secures the floor and builds momentum."
+        }
+      ],
+      "closing": "Strategist! Tomorrow: the error log mastery."
+    },
+    {
+      "day": 298,
+      "stage": 5,
+      "title": "Error Log Mastery",
+      "minutes": 13,
+      "welcome": "Your errors are a syllabus written just for you. Today: mining it.",
+      "habit": { "text": "Review your error log: classify each error — careless, concept, time, or guess. Count each type.", "minutes": 10 },
+      "thought": "Errors repeat when their reasons stay unnamed.",
+      "lesson": {
+        "intro": "Classification & cure:",
+        "points": [
+          "Careless errors: slow down at keywords — underline 'not', 'except', numbers. Cure: reading discipline.",
+          "Concept errors: relearn the concept same-day, re-test in3 days. Cure: back to source material.",
+          "Time errors: pacing plan changes. Guess errors: leave unanswerable ones — negative marking math."
+        ]
+      },
+      "activity": "Classify your last50 errors. Target your top category in this week's practice.",
+      "quiz": [
+        {
+          "q": "The most valuable first step with an error log is",
+          "options": ["Classifying error types", "Copying answers", "Burning it"],
+          "answer": 0,
+          "why": "Types reveal patterns — patterns reveal fixes."
+        }
+      ],
+      "closing": "Error-miner! Tomorrow: Week 43 review."
+    },
+    {
+      "day": 299,
+      "stage": 5,
+      "title": "Week 43 Review",
+      "minutes": 13,
+      "welcome": "Exam-systems week done: papers, timetables, recall, notes, strategy, errors.",
+      "habit": { "text": "Assemble your exam kit: three-page notes for top5 topics, attack order, error log summary — one folder.", "minutes": 15 },
+      "thought": "The exam machine is built — now it runs on consistency.",
+      "lesson": {
+        "intro": "Week 43 in one line:",
+        "points": [
+          "Analyse papers → timetable → active recall → three-page notes → three-pass strategy → classified errors.",
+          "The complete exam operating system."
+        ]
+      },
+      "activity": "One full timed paper using every system from this week. Score, log, schedule the next.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 43?",
+          "options": ["Exam systems", "Physical training", "History"],
+          "answer": 0,
+          "why": "Week 43 was the written-exam block."
+        }
+      ],
+      "closing": "Week 44: interviews — the face behind the file."
+    },
+    {
+      "day": 300,
+      "stage": 5,
+      "title": "DAY300: THE FINAL QUARTER! 🚩",
+      "minutes": 14,
+      "welcome": "THREE HUNDRED DAYS!65 remain. Today: celebrating the milestone and opening the interview block.",
+      "habit": { "text": "Write '10 things I can do now that I couldn't on Day1' — proof of300 days.", "minutes": 8 },
+      "thought": "Day300 — the final quarter starts with proof in hand.",
+      "lesson": {
+        "intro": "Day300 meaning:",
+        "points": [
+          "82% complete: habits, knowledge, reasoning, society, application — all built.",
+          "Final65 days: interviews, grand revision, future map, and the completion ceremony.",
+          "Interviews matter: written tests get you called; interviews get you selected."
+        ]
+      },
+      "activity": "Celebrate deliberately — one hour of something you enjoy. Then write the10-things list.",
+      "quiz": [
+        {
+          "q": "Day300 means",
+          "options": ["Final quarter begins —65 days left", "Halfway", "The end"],
+          "answer": 0,
+          "why": "300/365 = the last stretch starts."
+        },
+        {
+          "q": "The interview stage decides",
+          "options": ["Final selection after written tests", "Your physical marks", "Nothing"],
+          "answer": 0,
+          "why": "Interviews are the last filter — personality, communication, composure."
+        }
+      ],
+      "closing": "300-DAY CHAMPION! 🚩 Tomorrow: interview fundamentals."
+    },
+    {
+      "day": 301,
+      "stage": 5,
+      "title": "Interview Fundamentals",
+      "minutes": 14,
+      "welcome": "Week 44: the interview. Today: what panels actually evaluate.",
+      "habit": { "text": "Research one real police interview process (state recruitment) — note its structure.", "minutes": 8 },
+      "thought": "The panel isn't testing you — they're watching how you handle being watched.",
+      "lesson": {
+        "intro": "What panels evaluate:",
+        "points": [
+          "Communication: clear, structured, honest answers — not vocabulary shows.",
+          "Composure: calm under follow-up questions; admitting 'I don't know' beats bluffing.",
+          "Fit: motivation for service, teamwork signals, realistic expectations of police life.",
+          "Knowledge: current affairs + your own bio — 'tell me about yourself' has a correct shape (see tomorrow)."
+        ]
+      },
+      "activity": "Prepare your30-second self-introduction: name, education, goal, why police. Practise aloud twice.",
+      "quiz": [
+        {
+          "q": "When you don't know an interview answer you should",
+          "options": ["Say so honestly, then reason what you do know", "Bluff confidently", "Change the topic"],
+          "answer": 0,
+          "why": "Panels detect bluffing instantly; honest reasoning shows character."
+        }
+      ],
+      "closing": "Interview-ready start! Tomorrow: telling your story."
+    },
+    {
+      "day": 302,
+      "stage": 5,
+      "title": "Telling Your Story (STAR Deep)",
+      "minutes": 13,
+      "welcome": "Every interview answer is a story. Today: mastering the structure.",
+      "habit": { "text": "Write two STAR stories from your life: one leadership moment, one failure-and-recovery moment.", "minutes": 12 },
+      "thought": "Stories are remembered; lists are forgotten.",
+      "lesson": {
+        "intro": "STAR polish:",
+        "points": [
+          "Situation: one sentence of context — panel attention peaks in the first10 seconds.",
+          "Task: what was expected of YOU specifically — not the group.",
+          "Action: your decisions and steps — 'I' not 'we', two concrete moves max.",
+          "Result: outcome with a number or visible change — plus one line of what you learned."
+        ]
+      },
+      "activity": "Deliver both stories in under90 seconds each. Record, listen, cut the fat.",
+      "quiz": [
+        {
+          "q": "In STAR, the 'Action' section should emphasise",
+          "options": ["Your specific decisions and steps", "The team's whole history", "The weather that day"],
+          "answer": 0,
+          "why": "Panels evaluate YOU — 'I' statements with concrete moves."
+        }
+      ],
+      "closing": "Storysmith! Tomorrow: group discussions."
+    },
+    {
+      "day": 303,
+      "stage": 5,
+      "title": "Group Discussion Skills",
+      "minutes": 13,
+      "welcome": "Some processes include group discussions: many candidates, one topic, silent judges.",
+      "habit": { "text": "Practise a GD topic for5 minutes solo: opening point, two arguments, a summary close.", "minutes": 6 },
+      "thought": "In a GD, the one who structures the conversation leads it.",
+      "lesson": {
+        "intro": "GD playbook:",
+        "points": [
+          "Open well: frame the topic in one line — 'this is really about X' — instant structure credit.",
+          "Substance over volume: one developed point beats three interrupted fragments.",
+          "Bridge others: 'adding to your point...' — collaboration scores; domination doesn't.",
+          "Close: summarise the group's consensus if you get the chance — leadership by synthesis."
+        ]
+      },
+      "activity": "Run a family GD on a current topic — time-boxed, everyone speaks. Debrief what worked.",
+      "quiz": [
+        {
+          "q": "The best GD strategy is",
+          "options": ["Structure and build on others' points", "Speak the loudest longest", "Stay silent entirely"],
+          "answer": 0,
+          "why": "Panels reward synthesis and collaboration — volume without substance reads as insecurity."
+        }
+      ],
+      "closing": "GD-smart! Tomorrow: common interview questions."
+    },
+    {
+      "day": 304,
+      "stage": 5,
+      "title": "Common Interview Questions",
+      "minutes": 14,
+      "welcome": "Today: the question bank every panel returns to — with answer shapes.",
+      "habit": { "text": "Write answer outlines for three questions: 'Why police?', 'Strengths/weaknesses?', 'A difficult decision you made?'", "minutes": 12 },
+      "thought": "Predictable questions deserve rehearsed structure, not memorised speeches.",
+      "lesson": {
+        "intro": "Question shapes:",
+        "points": [
+          "'Tell me about yourself': present → past → goal,60 seconds, ending on why policing.",
+          "'Why police?': personal value + realistic understanding + one concrete step you've taken.",
+          "'Weakness': real but non-fatal, plus the improvement system you run — never 'I work too hard'.",
+          "'Current event': facts you verified → your measured view → what you'd want to learn next."
+        ]
+      },
+      "activity": "Answer all three aloud, timed. Get one family member to ask follow-ups — survive them calmly.",
+      "quiz": [
+        {
+          "q": "The best answer to 'weakness' question shows",
+          "options": ["A real weakness plus your improvement system", "A disguised strength", "Refusal to answer"],
+          "answer": 0,
+          "why": "Self-awareness plus active improvement — the only credible combination."
+        }
+      ],
+      "closing": "Question-master! Tomorrow: dress & body language."
+    },
+    {
+      "day": 305,
+      "stage": 5,
+      "title": "Dress & Body Language",
+      "minutes": 13,
+      "welcome": "Before you speak, you've already been read. Today: the silent channel.",
+      "habit": { "text": "Check your posture for the day: shoulders back, chin level, eye contact with everyone you greet.", "minutes": 2 },
+      "thought": "Body language is the resume the panel reads first.",
+      "lesson": {
+        "intro": "The silent signals:",
+        "points": [
+          "Dress: clean, pressed, conservative — formal shirt, polished shoes; comfort enough to sit calmly.",
+          "Eyes: steady contact when speaking, listening attentively when they speak — no floor or ceiling gazing.",
+          "Hands & voice: visible relaxed hands, unhurried pace — speed reads as nerves; pauses read as thought."
+        ]
+      },
+      "activity": "Mirror practise: two answers with eye contact and open posture. Note what looks natural.",
+      "quiz": [
+        {
+          "q": "A calm, unhurried speaking pace signals",
+          "options": ["Composure and thought", "Laziness", "Disinterest"],
+          "answer": 0,
+          "why": "Measured pacing is a trained interview signal — rushing reads as panic."
+        }
+      ],
+      "closing": "Silent-signal master! Tomorrow: Week 44 review."
+    },
+    {
+      "day": 306,
+      "stage": 5,
+      "title": "Week 44 Review",
+      "minutes": 13,
+      "welcome": "Interview week done: fundamentals, stories, discussions, questions, presence.",
+      "habit": { "text": "Full interview rehearsal:3 minutes intro, two STAR stories, one opinion question — with a panel (family).", "minutes": 20 },
+      "thought": "Rehearsed calm is still calm — the panel sees the result, not the practice.",
+      "lesson": {
+        "intro": "Week 44 in one line:",
+        "points": [
+          "Know what's evaluated → structure stories → collaborate in GDs → prepare answers → command the silent channel.",
+          "Interview competence built deliberately."
+        ]
+      },
+      "activity": "Record your full rehearsal. Watch once with a scorecard: clarity, structure, composure, honesty.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 44?",
+          "options": ["Interview preparation", "Ancient history", "Banking"],
+          "answer": 0,
+          "why": "Week 44 was the interview block."
+        }
+      ],
+      "closing": "Week 45: career navigation — posts, forces, paths."
+    },
+    {
+      "day": 307,
+      "stage": 5,
+      "title": "Posts & Ranks Structure",
+      "minutes": 14,
+      "welcome": "Week 45: navigating the career. Today: the ladder you're climbing.",
+      "habit": { "text": "Draw the police rank ladder for your state: constable → head constable → ASI → SI → CI → SP..., with rough years.", "minutes": 10 },
+      "thought": "You can't navigate a ladder you haven't mapped.",
+      "lesson": {
+        "intro": "The structure:",
+        "points": [
+          "Entry levels: constable (constable-driver, band), ASI/Sub-Inspector via competitive exams.",
+          "Promotion ladder: seniority + departmental exams — constable to SI and beyond is real and documented.",
+          "Gazetted vs non-gazetted: pay scale, authority and posting types shift with rank — know where each rank sits."
+        ]
+      },
+      "activity": "Map three ranks you'd hold at years5,10,20 — duties, posting style, what changes.",
+      "quiz": [
+        {
+          "q": "Promotion in police forces is based on",
+          "options": ["Seniority plus departmental examinations", "Only age", "Only luck"],
+          "answer": 0,
+          "why": "Documented career progression — performance and exams open each step."
+        }
+      ],
+      "closing": "Ladder-mapped! Tomorrow: state vs central forces."
+    },
+    {
+      "day": 308,
+      "stage": 5,
+      "title": "State vs Central Forces",
+      "minutes": 13,
+      "welcome": "Two different careers under one badge colour. Today: choosing your arena.",
+      "habit": { "text": "Compare: one state police posting vs one central force (CRPF/BSF/CBI) — duties, locations, lifestyle.", "minutes": 10 },
+      "thought": "The right fit beats the fancy name.",
+      "lesson": {
+        "intro": "The difference:",
+        "points": [
+          "State police: law & order in your state — familiar language and terrain, city or district postings, community continuity.",
+          "Central forces: CRPF (internal security), BSF (borders), CBI (investigations) — national postings, specialized mandates, more transfers.",
+          "Fit factors: family location preferences, travel appetite, specialization interest — state for roots, central for range."
+        ]
+      },
+      "activity": "Write your fit statement: 'I lean state/central because...' with three reasons.",
+      "quiz": [
+        {
+          "q": "BSF primarily guards",
+          "options": ["India's borders", "Metro railways", "City traffic"],
+          "answer": 0,
+          "why": "Border Security Force — the border mandate."
+        }
+      ],
+      "closing": "Arena-chooser! Tomorrow: department specializations."
+    },
+    {
+      "day": 309,
+      "stage": 5,
+      "title": "Department Specializations",
+      "minutes": 13,
+      "welcome": "Police work is many careers inside one uniform. Today: the specializations.",
+      "habit": { "text": "Pick two specializations that interest you. Find one real officer's work profile in each (verified source).", "minutes": 10 },
+      "thought": "General duty builds the base; specialization builds the identity.",
+      "lesson": {
+        "intro": "The menu:",
+        "points": [
+          "Investigation: crime scenes, evidence, courts — the detective track.",
+          "Traffic: engineering, enforcement, road safety systems.",
+          "Cyber crime: digital forensics, fraud tracking — the growing demand.",
+          "Special units: SWAT-style, intelligence, anti-narcotics — selection on merit and physical standards."
+        ]
+      },
+      "activity": "One-page note on your top specialization: what a day looks like, skills needed, how to get there.",
+      "quiz": [
+        {
+          "q": "Which police specialization deals with digital fraud and online crime?",
+          "options": ["Cyber crime", "Traffic", "Band duty"],
+          "answer": 0,
+          "why": "Cyber units handle online fraud, hacking and digital evidence."
+        }
+      ],
+      "closing": "Specialist-minded! Tomorrow: promotion paths."
+    },
+    {
+      "day": 310,
+      "stage": 5,
+      "title": "Promotion Paths",
+      "minutes": 13,
+      "welcome": "Getting in is the start. Today: how careers actually grow.",
+      "habit": { "text": "Find the departmental exam pattern for one promotion step (ASI→SI or similar) — note eligibility.", "minutes": 8 },
+      "thought": "Careers reward those who keep the exam habit alive after joining.",
+      "lesson": {
+        "intro": "How growth works:",
+        "points": [
+          "Time-bound plus merit: most steps need qualifying years AND passing departmental exams.",
+          "Performance counts: good records, special assignments and commendations accelerate recognition.",
+          "Never stop studying: officers who keep preparing convert vacancies into promotions years earlier."
+        ]
+      },
+      "activity": "Draw your10-year promotion scenario: realistic best case, steady case — with the exams each needs.",
+      "quiz": [
+        {
+          "q": "The best long-term promotion strategy is",
+          "options": ["Continue studying for departmental exams after joining", "Wait for seniority only", "Transfer requests"],
+          "answer": 0,
+          "why": "Merit-plus-seniority systems reward continuous preparation."
+        }
+      ],
+      "closing": "Growth-planner! Tomorrow: transfers & postings."
+    },
+    {
+      "day": 311,
+      "stage": 5,
+      "title": "Transfers & Postings",
+      "minutes": 12,
+      "welcome": "The less-glamorous truth of police life: the bag is always half-packed.",
+      "habit": { "text": "Talk to a police family member (if known) about posting life — or read one verified account.", "minutes": 8 },
+      "thought": "Accepting mobility early makes it a career feature, not a grievance.",
+      "lesson": {
+        "intro": "Posting reality:",
+        "points": [
+          "Postings rotate: city, district, rural, special duty — the map keeps moving.",
+          "Preparation helps: family communication systems, school continuity plans, financial buffers.",
+          "Mindset: every posting is a new community to serve — the resume of a complete officer includes the hard districts."
+        ]
+      },
+      "activity": "Write your mobility mindset: three ways you'd keep a family grounded through transfers.",
+      "quiz": [
+        {
+          "q": "The healthiest approach to frequent transfers is",
+          "options": ["Plan family logistics early and treat each posting as a fresh assignment", "Resist every move", "Ignore family concerns"],
+          "answer": 0,
+          "why": "Preparedness converts disruption into routine."
+        }
+      ],
+      "closing": "Transfer-wise! Tomorrow: life in police service."
+    },
+    {
+      "day": 312,
+      "stage": 5,
+      "title": "Life in Police Service",
+      "minutes": 13,
+      "welcome": "Today: the honest portrait — hours, holidays, heroes, and hard days.",
+      "habit": { "text": "Write 'what police life will ask of me' — five honest costs — and 'what it will give' — five honest gains.", "minutes": 10 },
+      "thought": "A career chosen with open eyes rarely disappoints.",
+      "lesson": {
+        "intro": "The honest picture:",
+        "points": [
+          "Costs: shift work, festival duties, public pressure, risk — the family shares these too.",
+          "Gains: purpose, respect, variety (no two days identical), pension, camaraderie.",
+          "The fit: those who join for service meaning outlast those who join for power fantasies — know your why."
+        ]
+      },
+      "activity": "Balance sheet done? Read it to a family member — their support is part of the career plan.",
+      "quiz": [
+        {
+          "q": "Which is a genuine, realistic gain of police service?",
+          "options": ["Purpose and daily variety in serving people", "Guaranteed desk job", "Zero hard days"],
+          "answer": 0,
+          "why": "Purpose plus variety — the honest gains, stated without sugar."
+        }
+      ],
+      "closing": "Eyes-open! Tomorrow: Week 45 review."
+    },
+    {
+      "day": 313,
+      "stage": 5,
+      "title": "Week 45 Review",
+      "minutes": 13,
+      "welcome": "Career navigation week done: ranks, forces, specializations, promotions, postings, honest life picture.",
+      "habit": { "text": "Complete your one-page career map: entry target, rank path, specialization interest, fit statement.", "minutes": 15 },
+      "thought": "The map doesn't bind you — it means you're never lost.",
+      "lesson": {
+        "intro": "Week 45 in one line:",
+        "points": [
+          "Ranks → arena → specialization → promotion → postings → honest expectations.",
+          "Career navigation complete."
+        ]
+      },
+      "activity": "Share the career map with one mentor-figure. Collect one question you can't answer yet — next week's fuel.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 45?",
+          "options": ["Career navigation", "Fire triangle", "Percentages"],
+          "answer": 0,
+          "why": "Week 45 mapped the professional path."
+        }
+      ],
+      "closing": "Week 46: integrity & leadership — the character block."
+    },
+    {
+      "day": 314,
+      "stage": 5,
+      "title": "Ethics Deep Dive",
+      "minutes": 14,
+      "welcome": "Week 46: character week. Today: ethics as operational equipment.",
+      "habit": { "text": "Take an ethics case study (newspaper) and decide it yourself BEFORE reading outcomes. Write your reasoning.", "minutes": 10 },
+      "thought": "Ethics are the seatbelt of power — worn before the crash, not after.",
+      "lesson": {
+        "intro": "Operational ethics:",
+        "points": [
+          "Duty vs orders: lawful orders bind; unlawful ones you refuse through proper channels — 'following orders' has limits.",
+          "Proportionality: force, discretion, punishment — the response must fit the situation, not the mood.",
+          "Consistency: same rules for the influential and the unknown — inconsistency is where public trust dies."
+        ]
+      },
+      "activity": "Write your personal ethics code: five lines you won't cross, with the reason for each.",
+      "quiz": [
+        {
+          "q": "If ordered to do something clearly unlawful you should",
+          "options": ["Refuse through proper channels and document", "Comply silently", "Quit the force immediately"],
+          "answer": 0,
+          "why": "Chain-of-command refusal with documentation is the lawful, professional path."
+        }
+      ],
+      "closing": "Ethics-anchored! Tomorrow: resisting corruption."
+    },
+    {
+      "day": 315,
+      "stage": 5,
+      "title": "Resisting Corruption",
+      "minutes": 14,
+      "welcome": "The hardest ethics test has a price tag. Today: resistance systems.",
+      "habit": { "text": "Study one anti-corruption mechanism (Vigilance, Lokpal, internal anti-corruption cells) — how to report, protections.", "minutes": 8 },
+      "thought": "Integrity is what you keep when nobody's auditing.",
+      "lesson": {
+        "intro": "Resistance framework:",
+        "points": [
+          "Small starts: informal favours today are demands tomorrow — the first 'no' is cheapest at the start.",
+          "Systems: documented procedures, receipts, digital trails — sunlight is the cheapest disinfectant.",
+          "Reporting channels: internal vigilance, anti-corruption bureaus, helplines — know them before you need them."
+        ]
+      },
+      "activity": "Write your 'first request' script: how you'd politely decline a favour request without burning bridges.",
+      "quiz": [
+        {
+          "q": "The cheapest moment to resist corruption is",
+          "options": ["At the very first request", "After years of compliance", "Never"],
+          "answer": 0,
+          "why": "Escalation is the pattern — early refusal costs least."
+        }
+      ],
+      "closing": "Integrity-fortified! Tomorrow: leadership at every level."
+    },
+    {
+      "day": 316,
+      "stage": 5,
+      "title": "Leadership at Every Level",
+      "minutes": 13,
+      "welcome": "You don't need rank to lead. Today: leadership from constable to commissioner.",
+      "habit": { "text": "Lead one thing today without being asked — organise, decide, or facilitate something at home or school.", "minutes": 10 },
+      "thought": "Rank is granted; leadership is taken.",
+      "lesson": {
+        "intro": "Level-less leadership:",
+        "points": [
+          "Lead yourself first: reliability, punctuality, composure — the base every other leadership rests on.",
+          "Lead beside: peers follow those who share the load and credit the team.",
+          "Lead up: good ideas travelling upward with data and respect — junior officers shape senior decisions this way."
+        ]
+      },
+      "activity": "Inventory: three moments you already led (class, home, team). Write what you did — the pattern is your style.",
+      "quiz": [
+        {
+          "q": "Leadership without rank primarily means",
+          "options": ["Influencing through reliability and initiative", "Giving orders anyway", "Waiting for a title"],
+          "answer": 0,
+          "why": "Influence precedes authority — followers choose, not titles."
+        }
+      ],
+      "closing": "Leader-practised! Tomorrow: mentoring others."
+    },
+    {
+      "day": 317,
+      "stage": 5,
+      "title": "Mentoring Others",
+      "minutes": 13,
+      "welcome": "The profession grows by people pouring experience into juniors. Today: the mentor's craft.",
+      "habit": { "text": "Mentor someone for20 minutes today: listen first, ask questions, share ONE applicable lesson.", "minutes": 20 },
+      "thought": "The best mentors remember being mentored.",
+      "lesson": {
+        "intro": "Mentoring basics:",
+        "points": [
+          "Listen before advice:90% of mentoring failures are talking over the actual problem.",
+          "One lesson at a time: applicable beats comprehensive — the mentee needs the next step, not the whole map.",
+          "Model, don't preach: they'll copy your habits more than your sentences."
+        ]
+      },
+      "activity": "Reflect on your best mentor: what did they do? Write three behaviours you'll pass on.",
+      "quiz": [
+        {
+          "q": "Effective mentoring starts with",
+          "options": ["Listening to the actual problem", "A long lecture", "A certificate"],
+          "answer": 0,
+          "why": "Diagnosis precedes prescription — in mentoring as in medicine."
+        }
+      ],
+      "closing": "Mentor-begun! Tomorrow: community leadership."
+    },
+    {
+      "day": 318,
+      "stage": 5,
+      "title": "Community Leadership",
+      "minutes": 13,
+      "welcome": "Stage 4 built community understanding; today it becomes community leadership.",
+      "habit": { "text": "Identify one small community problem you could help solve this month. Write the first three steps.", "minutes": 8 },
+      "thought": "Leaders serve the neighbourhood before the headline.",
+      "lesson": {
+        "intro": "Community leadership:",
+        "points": [
+          "Show up consistently: community leaders are the ones who attend the boring meetings for years.",
+          "Bridge, don't divide: bring conflicting groups to one table — the facilitator earns permanent trust.",
+          "Credit publicly, blame privately: the fastest way to lose volunteers is stealing their recognition."
+        ]
+      },
+      "activity": "Start your3-step community plan — step one this week, no matter how small.",
+      "quiz": [
+        {
+          "q": "The fastest way for a community leader to lose volunteers is",
+          "options": ["Taking public credit for their work", "Holding meetings", "Sending reminders"],
+          "answer": 0,
+          "why": "Recognition theft kills motivation instantly."
+        }
+      ],
+      "closing": "Community-leader! Tomorrow: courage & whistleblowing."
+    },
+    {
+      "day": 319,
+      "stage": 5,
+      "title": "Courage & Whistleblowing",
+      "minutes": 14,
+      "welcome": "The hardest block: doing right when right costs something. Today: structured courage.",
+      "habit": { "text": "Study one verified whistleblowing case (India) — what protections exist (Whistle Blowers Protection Act), what happened.", "minutes": 10 },
+      "thought": "Courage isn't fearlessness — it's fear plus a decision.",
+      "lesson": {
+        "intro": "Courage systems:",
+        "points": [
+          "Document first: written records protect truth-tellers — memory alone doesn't survive cross-examination.",
+          "Channels matter: report through legal channels (Vigilance, courts, protected disclosures) — not social media raids.",
+          "Support network: family, legal counsel, trusted seniors — nobody should stand alone against a system."
+        ]
+      },
+      "activity": "Write your courage ladder: small truth-telling practice → documented refusal → formal channel — steps you'd actually take.",
+      "quiz": [
+        {
+          "q": "A whistleblower's first protective step is",
+          "options": ["Creating documented records", "Public confrontation", "Doing nothing"],
+          "answer": 0,
+          "why": "Documentation anchors the truth and enables legal protection."
+        }
+      ],
+      "closing": "Courage-planned! Tomorrow: Week 46 review."
+    },
+    {
+      "day": 320,
+      "stage": 5,
+      "title": "Week 46 Review",
+      "minutes": 13,
+      "welcome": "Character week done: ethics, corruption resistance, leadership, mentoring, community, courage.",
+      "habit": { "text": "Finalize your personal ethics code + courage ladder. Sign them. Date them. Keep them visible.", "minutes": 10 },
+      "thought": "Character is what's written before the test arrives.",
+      "lesson": {
+        "intro": "Week 46 in one line:",
+        "points": [
+          "Ethics anchor decisions; resistance systems protect integrity; leadership and mentoring multiply it; courage sustains it.",
+          "The character block complete."
+        ]
+      },
+      "activity": "Teach one person one idea from this week — the test of whether it's really yours.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 46?",
+          "options": ["Integrity and leadership", "Speed-time", "Water safety"],
+          "answer": 0,
+          "why": "Week 46 was the character block."
+        }
+      ],
+      "closing": "Week 47: the grand revision marathon."
+    },
+    {
+      "day": 321,
+      "stage": 5,
+      "title": "Revision Marathon Starts",
+      "minutes": 14,
+      "welcome": "Week 47: everything you've learned, systematically re-won. The marathon begins.",
+      "habit": { "text": "Lay out the full revision plan: stages by day, mock slots, review days — one page on the wall.", "minutes": 12 },
+      "thought": "A marathon has a plan, not a sprint's panic.",
+      "lesson": {
+        "intro": "Marathon structure:",
+        "points": [
+          "Days321–326: one stage per day (1–5 split across two days), active recall only — no fresh reading unless a gap demands it.",
+          "Day327: grand mock across everything, then error classification.",
+          "Rule: recall first, notes second, rest third — never all-nighters; sleep protects recall (Day170 lesson)."
+        ]
+      },
+      "activity": "Wall plan up. Stage 1 recall session #1 tonight —20 minutes, blank page method.",
+      "quiz": [
+        {
+          "q": "During the revision marathon, the first move for each stage is",
+          "options": ["Active recall before any re-reading", "Full re-reading of every note", "Skipping to mocks"],
+          "answer": 0,
+          "why": "Recall reveals actual gaps; re-reading wastes time on what you already know."
+        }
+      ],
+      "closing": "Marathoner! Tomorrow: Stage1–2 recall day."
+    },
+    {
+      "day": 322,
+      "stage": 5,
+      "title": "Stage 1–2 Recall Day",
+      "minutes": 13,
+      "welcome": "Days32–90 revisited: habits, health, self-discipline — the foundations you built first.",
+      "habit": { "text": "Blank-page recall on Stage1+2: write everything about discipline, health basics, safety fundamentals. Then check.", "minutes": 25 },
+      "thought": "Foundations feel boring until the building tests them.",
+      "lesson": {
+        "intro": "What to re-win:",
+        "points": [
+          "Stage1: habit science, sleep, energy management, discipline tools — your operating system.",
+          "Stage2: health basics, fitness, nutrition, first-response awareness — your maintenance system.",
+          "Test: can you teach each in5 minutes? Teaching gaps = recall gaps."
+        ]
+      },
+      "activity": "Two blank-page sessions (one per stage). Fill gaps. Schedule re-test for Day327's mock.",
+      "quiz": [
+        {
+          "q": "The best recall test is",
+          "options": ["Explaining it in5 minutes as if teaching", "Re-reading notes twice", "Highlighting again"],
+          "answer": 0,
+          "why": "Teaching exposes precise gaps that silent review hides."
+        }
+      ],
+      "closing": "Foundations re-won! Tomorrow: Stage3 recall."
+    },
+    {
+      "day": 323,
+      "stage": 5,
+      "title": "Stage 3 Recall Day",
+      "minutes": 14,
+      "welcome": "The knowledge engine re-visited: civics, history, maths, safety science — the exam core.",
+      "habit": { "text": "Recall sprint:50 mixed questions across Stage3 topics (self-made from your three-page notes). Time it.", "minutes": 30 },
+      "thought": "Stage3 was90 days of firepower — today you count the rounds.",
+      "lesson": {
+        "intro": "Stage 3 re-win:",
+        "points": [
+          "Civics & history: the factual spine — timelines, institutions, rights. Facts need spaced re-touching.",
+          "Maths & reasoning: skills decay fastest without practice — do, don't just recall.",
+          "Safety science: electricity, fire, water, germs — applied rules that must stay automatic."
+        ]
+      },
+      "activity": "Full Stage3 recall sprint + score. Weak topics get tomorrow-morning re-test slots.",
+      "quiz": [
+        {
+          "q": "Maths and reasoning skills during revision need",
+          "options": ["Active practice problems, not just recall", "Only memory reading", "Nothing"],
+          "answer": 0,
+          "why": "Procedural skills decay without doing — practise hands-on."
+        }
+      ],
+      "closing": "Stage3-armed! Tomorrow: Stage4 recall."
+    },
+    {
+      "day": 324,
+      "stage": 5,
+      "title": "Stage 4 Recall Day",
+      "minutes": 14,
+      "welcome": "Society block revisited: mapping, safety, service, digital, diversity, economics, health, environment.",
+      "habit": { "text": "Blank-page the Stage4 map: write every theme with three keywords each. Compare with your notes.", "minutes": 25 },
+      "thought": "Society knowledge becomes instinct through re-touching.",
+      "lesson": {
+        "intro": "Stage 4 re-win:",
+        "points": [
+          "The nine themes with their key frameworks: three lenses, prevention economics, channel-smart complaints.",
+          "Project skills: design, execute, document, present — reusable for any future work.",
+          "Verification & digital safety: rules that must stay sharp — scams evolve, your defence must too."
+        ]
+      },
+      "activity": "Nine-theme keyword page from memory. Gaps? One quick session each — then rest.",
+      "quiz": [
+        {
+          "q": "Stage4's nine-theme keyword page is best built by",
+          "options": ["Writing from memory first, then checking notes", "Copying notes again", "Skipping"],
+          "answer": 0,
+          "why": "Memory-first construction is the recall itself."
+        }
+      ],
+      "closing": "Society re-won! Tomorrow: Stage5 recall + skills."
+    },
+    {
+      "day": 325,
+      "stage": 5,
+      "title": "Stage 5 Recall & Skills",
+      "minutes": 13,
+      "welcome": "The final stage's own content: reflection, projects, physical prep, exam systems, careers, ethics.",
+      "habit": { "text": "Recall Stage5's systems list: reflection tools, revision systems, exam strategy, interview structure, career map, ethics code — one line each.", "minutes": 15 },
+      "thought": "The final stage taught systems — systems are remembered by their names and purposes.",
+      "lesson": {
+        "intro": "Stage 5 re-win:",
+        "points": [
+          "Tools: four-line journal, feedback triangulation, three-page notes, three-pass exam strategy, STAR stories.",
+          "Plans: physical training plan, study timetable, career map, ethics code — all written, all alive.",
+          "Integration: every system connects — reflection feeds revision, revision feeds exams, exams feed the goal."
+        ]
+      },
+      "activity": "One-page 'My Systems' index: every tool from Stage5 with its purpose. This is your operating manual.",
+      "quiz": [
+        {
+          "q": "Stage5's systems index serves as",
+          "options": ["Your personal operating manual", "A decoration", "A shopping list"],
+          "answer": 0,
+          "why": "Named systems with purposes are the ones you'll actually use."
+        }
+      ],
+      "closing": "All stages recalled! Tomorrow: the grand mock."
+    },
+    {
+      "day": 326,
+      "stage": 5,
+      "title": "The Grand Mock",
+      "minutes": 15,
+      "welcome": "Today: the biggest test of your325-day preparation. Full mock, exam conditions, everything.",
+      "habit": { "text": "Run the grand mock: timed, no phone, full syllabus coverage — then immediate error classification.", "minutes": 90 },
+      "thought": "One grand mock tells you more than a month of comfortable practice.",
+      "lesson": {
+        "intro": "Mock protocol:",
+        "points": [
+          "Real conditions: start time, duration, rough sheet, breaks exactly as the real exam.",
+          "Post-mock ritual: score → classify every error (careless/concept/time/guess) → schedule each fix.",
+          "Compare trajectory: this mock vs Day276's — improvement measured, feelings ignored."
+        ]
+      },
+      "activity": "Complete the full loop today. Write three targeted fixes for the final stretch.",
+      "quiz": [
+        {
+          "q": "The grand mock's most valuable output is",
+          "options": ["The classified error list driving final fixes", "A confidence number", "Nothing — it's just practice"],
+          "answer": 0,
+          "why": "The error list IS the final syllabus — personalised by325 days of work."
+        }
+      ],
+      "closing": "Grand-mock survivor! Tomorrow: Week 47 review."
+    },
+    {
+      "day": 327,
+      "stage": 5,
+      "title": "Week 47 Review",
+      "minutes": 13,
+      "welcome": "Marathon week done: five stages re-won and the grand mock survived.",
+      "habit": { "text": "Consolidate: revision scorecard per stage (strong/watch/fix) + mock error summary. One page.", "minutes": 15 },
+      "thought": "The scorecard decides the final65 days' work distribution.",
+      "lesson": {
+        "intro": "Week 47 in one line:",
+        "points": [
+          "Stages1–5 recall + grand mock = complete knowledge picture with named gaps.",
+          "Now the remaining days target the gaps, not everything."
+        ]
+      },
+      "activity": "Plan next week around your three weakest areas — schedule first sessions.",
+      "quiz": [
+        {
+          "q": "After the grand mock, study time should go to",
+          "options": ["Your named gaps first", "Your favourite topics", "Everything equally"],
+          "answer": 0,
+          "why": "Targeted repair beats uniform review — the error list knows best."
+        }
+      ],
+      "closing": "Week 48: the future map — your10-year horizon."
+    },
+    {
+      "day": 328,
+      "stage": 5,
+      "title": "Your 10-Year Map",
+      "minutes": 14,
+      "welcome": "Week 48: future-mapping. Today:10 years out — from now to roughly your mid-twenties.",
+      "habit": { "text": "Draw your10-year timeline: near goals (2y), mid goals (5y), far goals (10y) — one line each.", "minutes": 12 },
+      "thought": "The future rewards those who gave it directions.",
+      "lesson": {
+        "intro": "Mapping principles:",
+        "points": [
+          "Near goals: specific and controllable (exams, fitness, skills) — plans, not wishes.",
+          "Mid goals: positions and milestones (joining, first posting, specialization) — direction with flexibility.",
+          "Far goals: impact and identity (the officer you want to be known as) — stars, not contracts."
+        ]
+      },
+      "activity": "Complete the timeline. Mark which goals YOU control fully vs influence — plan the controllables today.",
+      "quiz": [
+        {
+          "q": "The healthiest approach to a10-year plan is",
+          "options": ["Firm direction with flexible routes", "Rigid minute-by-minute schedule", "No plan at all"],
+          "answer": 0,
+          "why": "Plans that can't bend snap; direction with flexibility survives reality."
+        }
+      ],
+      "closing": "Future-mapper! Tomorrow: education path planning."
+    },
+    {
+      "day": 329,
+      "stage": 5,
+      "title": "Education Path Planning",
+      "minutes": 13,
+      "welcome": "Education is the ladder's material. Today: planning yours after school.",
+      "habit": { "text": "Research: which degrees benefit police aspirants (law, criminology, public administration) — note two options that fit you.", "minutes": 8 },
+      "thought": "The right degree is one that opens the door AND feeds the mind.",
+      "lesson": {
+        "intro": "Path options:",
+        "points": [
+          "Direct route:12th → degree (any stream) → competitive exams — eligibility met, exam focus maintained.",
+          "Strategic degrees: BA/MA in law, criminology, public admin — content doubles as exam syllabus.",
+          "Skills alongside: computer courses, physical training, language fluency — stacked with any degree."
+        ]
+      },
+      "activity": "Write two candidate paths with pros, costs, and which fits your circumstances — discuss with family.",
+      "quiz": [
+        {
+          "q": "A strategic degree for police aspirants is one that",
+          "options": ["Feeds the exam syllabus while granting eligibility", "Is the easiest possible", "Has no relation to anything"],
+          "answer": 0,
+          "why": "Double-duty education — eligibility plus content advantage."
+        }
+      ],
+      "closing": "Path-planned! Tomorrow: skill stacking."
+    },
+    {
+      "day": 330,
+      "stage": 5,
+      "title": "Skill Stacking",
+      "minutes": 13,
+      "welcome": "Degrees open doors; stacks make careers. Today: building your combination.",
+      "habit": { "text": "List your current skills (3 minimum) + three you'll add this year. Match each to a course or practice.", "minutes": 10 },
+      "thought": "You're not competing with one skill — you're competing with combinations.",
+      "lesson": {
+        "intro": "Stack design:",
+        "points": [
+          "Core: communication, physical fitness, domain knowledge (your exam subjects) — non-negotiables.",
+          "Differentiators: typing speed, computer basics, a second language, first aid — the stack that stands out.",
+          "Maintenance: skills decay — schedule weekly use for each stack member or they quietly expire."
+        ]
+      },
+      "activity": "Design the12-month stack plan: which skill, by when, measured how. Three rows, done.",
+      "quiz": [
+        {
+          "q": "Skills in a stack require",
+          "options": ["Regular practice to stay alive", "One-time learning only", "No maintenance"],
+          "answer": 0,
+          "why": "Decay is real — scheduled use is part of ownership."
+        }
+      ],
+      "closing": "Stack-builder! Tomorrow: financial literacy for young earners."
+    },
+    {
+      "day": 331,
+      "stage": 5,
+      "title": "Financial Literacy for Young Earners",
+      "minutes": 14,
+      "welcome": "Day331: the money lesson school skipped — for when the first salary arrives.",
+      "habit": { "text": "Open a savings habit: even ₹50/week into a named goal — 'My First Emergency Fund'. Document it.", "minutes": 6 },
+      "thought": "A salary is a tool; a budget is the instruction manual.",
+      "lesson": {
+        "intro": "First-salary system:",
+        "points": [
+          "The split: needs / wants / savings — start50/30/20 (50 needs,30 wants,20 savings) and adjust to reality.",
+          "Emergency fund first:3–6 months of expenses before any investment — the peace that funds every good decision.",
+          "Beware: loans for wants, schemes you can't explain to a10-year-old, and 'guaranteed returns' — questions before money."
+        ]
+      },
+      "activity": "Write your first-salary budget template now — future-you opens it on day one of the job.",
+      "quiz": [
+        {
+          "q": "Before investing anything, a young earner should first build",
+          "options": ["An emergency fund", "A luxury wishlist", "A loan stack"],
+          "answer": 0,
+          "why": "Emergency funds prevent debt spirals — the foundation under all investing."
+        }
+      ],
+      "closing": "Money-smart! Tomorrow: lifelong health plan."
+    },
+    {
+      "day": 332,
+      "stage": 5,
+      "title": "Lifelong Health Plan",
+      "minutes": 13,
+      "welcome": "Fitness isn't a phase; it's the career's longest asset. Today: the lifelong version.",
+      "habit": { "text": "Design your lifelong minimum: daily movement (30 min), weekly strength (2×), sleep (7–8h) — written as non-negotiables.", "minutes": 8 },
+      "thought": "The body carries the whole career — insure it with habits.",
+      "lesson": {
+        "intro": "The plan:",
+        "points": [
+          "Non-negotiable floor: movement, strength, sleep, water — even on duty days, even minimum versions.",
+          "Age-aware:20s build capacity,30s protect it,40s maintain it — same habits, adjusted intensity.",
+          "Annual check: one health check yearly — prevention economics applied to your own body (Day248 lesson)."
+        ]
+      },
+      "activity": "Write the non-negotiables card. Put it next to the career map on your wall.",
+      "quiz": [
+        {
+          "q": "A lifelong health plan's core is",
+          "options": ["A non-negotiable minimum that survives busy days", "Perfect workouts only on good days", "Nothing written down"],
+          "answer": 0,
+          "why": "Floors endure where peak plans collapse — minimums make consistency possible."
+        }
+      ],
+      "closing": "Life-long fit! Tomorrow: resilience & growth mindset."
+    },
+    {
+      "day": 333,
+      "stage": 5,
+      "title": "Resilience & Growth Mindset",
+      "minutes": 14,
+      "welcome": "The final psychological system: how to bend without breaking for decades.",
+      "habit": { "text": "Write your resilience anchors: three things/people/practices you return to after setbacks.", "minutes": 8 },
+      "thought": "Resilience isn't never falling — it's the practiced art of rising with notes.",
+      "lesson": {
+        "intro": "The systems:",
+        "points": [
+          "Growth framing: 'I can't do this YET' — the word 'yet' is a whole philosophy (Day27 lesson, still alive).",
+          "Setback protocol: feel it → analyse it → extract the lesson → re-plan → move. Skipping the feeling breaks the rest.",
+          "Anchors: people, practices, purpose — resilience is a network, not a trait."
+        ]
+      },
+      "activity": "Run the setback protocol on one old failure — genuine closure through the five steps.",
+      "quiz": [
+        {
+          "q": "The growth mindset's key word is",
+          "options": ["Yet — 'I can't do this YET'", "Never — 'I can't'", "Always — 'I can automatically'"],
+          "answer": 0,
+          "why": "'Yet' converts fixed verdicts into temporary states."
+        }
+      ],
+      "closing": "Resilience-armed! Tomorrow: Week 48 review."
+    },
+    {
+      "day": 334,
+      "stage": 5,
+      "title": "Week 48 Review",
+      "minutes": 13,
+      "welcome": "Future-map week done:10-year map, education, skills, money, health, resilience.",
+      "habit": { "text": "Assemble the Future Portfolio: career map + education path + skill stack + budget template + health card + anchors. One folder.", "minutes": 15 },
+      "thought": "The portfolio makes the future tangible — it lives on paper now.",
+      "lesson": {
+        "intro": "Week 48 in one line:",
+        "points": [
+          "Direction (map), material (education), differentiators (skills), fuel (money), vehicle (health), driver (resilience).",
+          "A complete future system."
+        ]
+      },
+      "activity": "Present your portfolio to a family member — five-minute walkthrough. Their questions reveal blind spots.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 48?",
+          "options": ["Future mapping systems", "Ancient history", "Traffic rules"],
+          "answer": 0,
+          "why": "Week 48 was the future-map block."
+        }
+      ],
+      "closing": "Week 49: final physical push — taper to peak."
+    },
+    {
+      "day": 335,
+      "stage": 5,
+      "title": "Physical Re-Test Day",
+      "minutes": 14,
+      "welcome": "Week 49: final physical block. Today: measuring the gap one more time.",
+      "habit": { "text": "Re-test your key events (run, jump, or throw as applicable) — same conditions as Day285 baseline. Record.", "minutes": 30 },
+      "thought": "Progress measured is progress that can be steered.",
+      "lesson": {
+        "intro": "Re-test protocol:",
+        "points": [
+          "Same conditions: same track, same time of day, same warm-up — otherwise numbers lie.",
+          "Compare: baseline (Day285) → mid (Day289) → now. Calculate pace toward target.",
+          "Decide: on track → maintain; behind → specific event focus in final weeks; ahead → sharpen, don't coast."
+        ]
+      },
+      "activity": "Update the baseline-vs-target table. Set the final3-week event priorities.",
+      "quiz": [
+        {
+          "q": "Progress re-tests are valid only when",
+          "options": ["Conditions match the original test", "You feel ready", "Someone else sets the rules"],
+          "answer": 0,
+          "why": "Consistent conditions make numbers comparable — otherwise trends are fiction."
+        }
+      ],
+      "closing": "Measured! Tomorrow: speed work."
+    },
+    {
+      "day": 336,
+      "stage": 5,
+      "title": "Speed Work",
+      "minutes": 13,
+      "welcome": "Base is built; now the sharp edge. Today: intervals and pace work.",
+      "habit": { "text": "Interval session: warm-up +6×(fast400m / jog200m) + cool-down. Perceived effort8/10 on fast reps.", "minutes": 30 },
+      "thought": "Speed is trained, not wished for.",
+      "lesson": {
+        "intro": "Speed principles:",
+        "points": [
+          "Intervals: hard efforts with partial recovery — they teach the body to clear lactate and keep going.",
+          "Pace practice: run the event's target pace for shorter distances — the pace becomes familiar, not foreign.",
+          "One hard day, then easy — speed days demand recovery (Day170 rule, applied to speed)."
+        ]
+      },
+      "activity": "Complete the interval session. Log splits and how the pace felt at rep4 vs rep6.",
+      "quiz": [
+        {
+          "q": "After a speed session, the next day should be",
+          "options": ["Easy recovery work", "Another hard session", "A time trial"],
+          "answer": 0,
+          "why": "Adaptation happens between hard days — back-to-back speed invites injury."
+        }
+      ],
+      "closing": "Speed-sharpened! Tomorrow: strength & flexibility."
+    },
+    {
+      "day": 337,
+      "stage": 5,
+      "title": "Strength & Flexibility",
+      "minutes": 13,
+      "welcome": "Speed without strength is a sports car on a broken road. Today: the support crew.",
+      "habit": { "text": "Strength circuit: squats, lunges, push-ups, planks —3 rounds. Plus10 min stretching after.", "minutes": 30 },
+      "thought": "Strong muscles protect joints; flexible joints protect careers.",
+      "lesson": {
+        "intro": "The support system:",
+        "points": [
+          "Event-relevant strength: legs for running/jumping, core for everything, shoulders for throws.",
+          "Flexibility: post-workout stretching — mobility keeps technique intact as intensity rises.",
+          "Balance work: single-leg stands, ankle stability — the unglamorous exercises that prevent the common injuries."
+        ]
+      },
+      "activity": "Full circuit + stretching. Note which movements feel weak — extra sets next session.",
+      "quiz": [
+        {
+          "q": "Stretching works best",
+          "options": ["After workouts, on warm muscles", "Cold, before any warm-up, aggressively", "Never"],
+          "answer": 0,
+          "why": "Warm-muscle stretching improves range safely; cold aggressive stretching risks strains."
+        }
+      ],
+      "closing": "Supported! Tomorrow: taper principles."
+    },
+    {
+      "day": 338,
+      "stage": 5,
+      "title": "Taper Principles",
+      "minutes": 13,
+      "welcome": "The counter-intuitive truth: before the test, you do less. Today: tapering properly.",
+      "habit": { "text": "Plan your taper: reduce volume60–70%, keep intensity light-sharp, protect sleep — write the final10 days.", "minutes": 10 },
+      "thought": "You can't cram fitness — you can only arrive fresh at what you've built.",
+      "lesson": {
+        "intro": "Taper rules:",
+        "points": [
+          "Reduce volume, maintain some intensity: legs stay sharp, fatigue drains away.",
+          "No new exercises, no heroic sessions — taper is not the time for experiments.",
+          "Sleep and food climb to peak — recovery becomes the training in the final week."
+        ]
+      },
+      "activity": "Write the exact taper schedule for your test date: sessions, rest days, sleep targets, meals.",
+      "quiz": [
+        {
+          "q": "During a taper, training volume should",
+          "options": ["Decrease significantly while keeping light intensity", "Increase massively", "Stay exactly the same"],
+          "answer": 0,
+          "why": "Volume cuts shed fatigue; light intensity keeps the neuromuscular edge."
+        }
+      ],
+      "closing": "Taper-wise! Tomorrow: full physical mock."
+    },
+    {
+      "day": 339,
+      "stage": 5,
+      "title": "Full Physical Mock",
+      "minutes": 14,
+      "welcome": "Dress rehearsal: your complete physical test, timed, as if it's the real morning.",
+      "habit": { "text": "Run the full mock: exact events, exact order, official timing methods, full warm-up and recovery protocol.", "minutes": 60 },
+      "thought": "The mock strips the surprises so the real day has none.",
+      "lesson": {
+        "intro": "Rehearsal details:",
+        "points": [
+          "Everything real: start time, clothing, footwear, hydration timing, encouragement-free environment.",
+          "The mental script from Day291 runs fully: arrival routine, between-events reset, bad-event recovery.",
+          "Post-mock: compare with target, confirm or adjust the taper — decisions from data, not nerves."
+        ]
+      },
+      "activity": "Execute the full mock. Log every event. Write one adjustment for the final week.",
+      "quiz": [
+        {
+          "q": "The full physical mock's main purpose is",
+          "options": ["Removing surprises and locking the routine", "Exhausting yourself", "Proving you're already perfect"],
+          "answer": 0,
+          "why": "Familiarity is the mock's gift — nothing new on the real day."
+        }
+      ],
+      "closing": "Rehearsed! Tomorrow: Week 49 review."
+    },
+    {
+      "day": 340,
+      "stage": 5,
+      "title": "Recovery & Sleep Peak",
+      "minutes": 13,
+      "welcome": "The final training lesson: recovery IS the training now.",
+      "habit": { "text": "Sleep discipline tonight: screens off30 min early, room dark, fixed wake time — protect the peak.", "minutes": 8 },
+      "thought": "Muscles are built in sleep; marks are earned in the waking hours it powers.",
+      "lesson": {
+        "intro": "Peak recovery:",
+        "points": [
+          "Sleep architecture:7–9 hours, consistent times — irregular sleep taxes reaction time and mood.",
+          "Naps: a20-minute afternoon nap before big days boosts alertness — longer naps risk grogginess.",
+          "Final-week stress: light sessions, familiar food, family time — cortisol is the enemy of taper."
+        ]
+      },
+      "activity": "Start the sleep protocol tonight. Track sleep quality for the final days on paper.",
+      "quiz": [
+        {
+          "q": "In the final week before a test, sleep should",
+          "options": ["Be prioritised and consistent", "Be sacrificed for extra training", "Shift to random hours"],
+          "answer": 0,
+          "why": "Sleep debt directly degrades speed, judgement and mood — recovery wins now."
+        }
+      ],
+      "closing": "Peak-sleep! Tomorrow: Week 49 review — the final physical block closes."
+    },
+    {
+      "day": 341,
+      "stage": 5,
+      "title": "Week 49 Review",
+      "minutes": 13,
+      "welcome": "Final physical block done: re-test, speed, strength, taper, full mock, sleep peak.",
+      "habit": { "text": "Close the physical file: re-test numbers, mock results, taper schedule, sleep plan — one folder, all final.", "minutes": 15 },
+      "thought": "The body is ready; the plan is written — the rest is showing up.",
+      "lesson": {
+        "intro": "Week 49 in one line:",
+        "points": [
+          "Measure → sharpen → support → taper → rehearse → recover.",
+          "Physical preparation complete and documented."
+        ]
+      },
+      "activity": "Final equipment check: shoes, clothing, documents folder — physical readiness turned into logistics.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 49?",
+          "options": ["Final physical preparation", "Ancient history", "Banking"],
+          "answer": 0,
+          "why": "Week 49 was the peak physical block."
+        }
+      ],
+      "closing": "Days342–365: the endgame — mindset, gratitude, final revision, and DAY365. Almost there! 🏁"
     }
   ]
 }

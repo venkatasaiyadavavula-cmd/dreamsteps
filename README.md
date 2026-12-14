@@ -32,7 +32,7 @@ npm run preview    # serve the production build
 | Onboarding (language → age group → goal → daily time) | ✅ |
 | English + Telugu + Hindi UI, language selector in top bar | ✅ |
 | 16 goals in the catalog (every ambition has a path) | ✅ |
-| Police course — School (**Day 1–295 EN — all 5 stages active! Day 1–135 TE**) | ✅ |
+| Police course — School (**Day 1–341 EN (93%!), Day 1–150 TE — half done!**) | ✅ |
 | Police course — Youth (Day 1–6, EN + TE) | ✅ |
 | Police course — Adults (Day 1–6, EN + TE) | ✅ |
 | Doctor course — School (Day 1–3, EN + TE) | ✅ |
@@ -119,9 +119,9 @@ Open `content/courses/<goal>/<age>/<lang>.json` and append to `days`:
 
 1. **Phase 1:** working web app + pilot content ✅
 2. **Phase 2 (current):** expand courses toward 365 days, add more goals ✅ in progress
-   - done: Police School Day 1–295 EN (Stages 1–4 done, Stage 5 running) + Day 1–135 TE,
+   - done: Police School Day 1–341 EN (Stages 1–4 done, Stage 5 endgame) + Day 1–150 TE,
      Army + Nurse courses, games + Sunday skills, Youth/Adults Day 6
-   - next: Police Day 296–365 (finish!), TE Stage 3 continuation, more goals
+   - next: Police Day 342–365 (FINISH!), TE Stage 3 continuation, more goals
 3. **Phase 3:** more languages (Tamil content, Bengali…), more games
 4. **Phase 4:** pilot testing with students, parents and teachers
 5. **Phase 5:** mobile app + growth
