@@ -6591,6 +6591,814 @@
         }
       ],
       "closing": "Week 35: economics of everyday life — money, markets, scams of society."
+    },
+    {
+      "day": 236,
+      "stage": 4,
+      "title": "Week 35: Money & Markets",
+      "minutes": 13,
+      "welcome": "Week 35: economics in daily life. Today: needs, wants and the first budget.",
+      "habit": { "text": "Sort today's spending into needs and wants. Note the ratio honestly.", "minutes": 5 },
+      "thought": "A budget isn't restriction — it's permission with a plan.",
+      "lesson": {
+        "intro": "Money basics:",
+        "points": [
+          "Needs vs wants: needs keep you going; wants make life rich — plan for both, in that order.",
+          "The50/30/20 guide: needs/wants/savings — adjust to your reality, keep the savings line non-negotiable.",
+          "Opportunity cost: every rupee spent is a rupee not saved — ask 'what am I giving up?'"
+        ]
+      },
+      "activity": "Make a one-month pocket budget: income (allowance/earnings), needs, wants, savings — track daily.",
+      "quiz": [
+        {
+          "q": "Opportunity cost means",
+          "options": ["What you give up when you choose", "The price tag only", "Free items"],
+          "answer": 0,
+          "why": "Every choice spends a resource — the road not taken is the cost."
+        }
+      ],
+      "closing": "Budget-beginner! Tomorrow: markets and value."
+    },
+    {
+      "day": 237,
+      "stage": 4,
+      "title": "Markets & Value",
+      "minutes": 13,
+      "welcome": "Why does a mango cost what it costs? Today: supply, demand and price.",
+      "habit": { "text": "At the market today: note one price and ask why it's that price — season? transport? demand?", "minutes": 6 },
+      "thought": "Price is a conversation between need and availability.",
+      "lesson": {
+        "intro": "Market sense:",
+        "points": [
+          "Supply & demand: scarce + wanted = expensive; abundant + optional = cheap.",
+          "Middle costs: transport, storage, commissions — the farmer's rupee and your rupee travel different roads.",
+          "Seasonality: buy in season — cheaper, fresher, better for local farmers."
+        ]
+      },
+      "activity": "Track one item's price across three shops/week — note factors behind differences.",
+      "quiz": [
+        {
+          "q": "A fruit costs more in winter mainly because of",
+          "options": ["Lower supply and higher demand", "Bigger size", "Brand names"],
+          "answer": 0,
+          "why": "Seasonal scarcity with steady demand pushes prices up."
+        }
+      ],
+      "closing": "Market-smart! Tomorrow: banking basics."
+    },
+    {
+      "day": 238,
+      "stage": 4,
+      "title": "Banking Basics",
+      "minutes": 13,
+      "welcome": "Where money sleeps safely. Today: banks, accounts and the rules that protect you.",
+      "habit": { "text": "Ask a family member about your family's bank basics: which bank, what documents, UPI habits.", "minutes": 6 },
+      "thought": "A bank account is your first formal financial identity.",
+      "lesson": {
+        "intro": "Banking essentials:",
+        "points": [
+          "Account types: savings (everyday), fixed deposits (locked, interest) — different jobs for different goals.",
+          "Interest: money earned by lending your savings — and paid by borrowers. The rate is your money's wage.",
+          "Safety: never share OTP/PIN/password (Day158 rules); banks never ask for them on calls."
+        ]
+      },
+      "activity": "Learn to read a savings account statement: deposits, withdrawals, balance — find each in a family statement.",
+      "quiz": [
+        {
+          "q": "Interest on a savings account is",
+          "options": ["Money the bank pays you for keeping funds", "A fee you pay monthly", "A tax"],
+          "answer": 0,
+          "why": "Your money works for you while deposited — that's the wage called interest."
+        }
+      ],
+      "closing": "Bank-aware! Tomorrow: digital payments safely."
+    },
+    {
+      "day": 239,
+      "stage": 4,
+      "title": "Digital Payments Safely",
+      "minutes": 13,
+      "welcome": "Cash became code. Today: paying digitally without falling into traps.",
+      "habit": { "text": "Review your family's UPI safety: app lock, PIN privacy, transaction alerts — fix one gap.", "minutes": 6 },
+      "thought": "Convenience without caution is a trap with good lighting.",
+      "lesson": {
+        "intro": "Payment safety rules:",
+        "points": [
+          "UPI rule: you PAY when you initiate; a 'collect request' you must DECLINE unless expected (Day158 recap).",
+          "Verify payee: name and photo on confirm screen — small mistakes send money to strangers.",
+          "Never pay 'fees' to receive money — refunds and lotteries don't work that way;1930 if defrauded."
+        ]
+      },
+      "activity": "Do a payment drill with family: identify which of three screenshots is a collect request to decline.",
+      "quiz": [
+        {
+          "q": "A call asks you to 'verify' by sharing your OTP. You",
+          "options": ["Refuse — no bank or government asks for OTP", "Share it", "Share half"],
+          "answer": 0,
+          "why": "OTP sharing = account takeover. No legitimate entity requests it."
+        }
+      ],
+      "closing": "Payment-safe! Tomorrow: consumer wisdom deeper."
+    },
+    {
+      "day": 240,
+      "stage": 4,
+      "title": "Consumer Wisdom",
+      "minutes": 12,
+      "welcome": "Day205 covered rights. Today: the habits of a smart buyer.",
+      "habit": { "text": "Next purchase: compare two options on price per unit, reviews from verified sources, then decide.", "minutes": 6 },
+      "thought": "The best deal isn't the cheapest — it's the rightest.",
+      "lesson": {
+        "intro": "Smart buying:",
+        "points": [
+          "Unit pricing: bigger pack ≠ cheaper — compare price per kg/litre, not per box.",
+          "Reviews: multiple verified sources; suspiciously identical praise = fake.",
+          "Warranty & bills: keep them; a claim without proof is a wish (Day205 rule)."
+        ]
+      },
+      "activity": "Post-purchase reflection: one recent buy — right choice? What would you check next time?",
+      "quiz": [
+        {
+          "q": "The best way to compare two product sizes is",
+          "options": ["Price per unit (kg/litre)", "Total shelf appeal", "Ad frequency"],
+          "answer": 0,
+          "why": "Unit price is the honest comparison — packaging is designed to confuse it."
+        }
+      ],
+      "closing": "Wise consumer! Tomorrow: taxes in simple words."
+    },
+    {
+      "day": 241,
+      "stage": 4,
+      "title": "Taxes in Simple Words",
+      "minutes": 13,
+      "welcome": "Where does the government's money come from? Today: taxes without jargon.",
+      "habit": { "text": "Find one tax your family pays: GST on a receipt, vehicle tax, or income tax mention. Note it.", "minutes": 5 },
+      "thought": "Tax is membership dues for civilisation.",
+      "lesson": {
+        "intro": "Tax basics:",
+        "points": [
+          "Direct vs indirect: income tax (direct) vs GST included in prices (indirect — you pay at purchase).",
+          "What it funds: roads, schools, defence, courts — the shared services you use daily.",
+          "Evasion is theft: hiding taxes starves public services; compliance is civic integrity."
+        ]
+      },
+      "activity": "On your next bill: find the GST component. Calculate what % of the total it was.",
+      "quiz": [
+        {
+          "q": "GST is an example of",
+          "options": ["An indirect tax included in prices", "Income tax", "A fine"],
+          "answer": 0,
+          "why": "GST is collected at point of sale — embedded in what you pay."
+        }
+      ],
+      "closing": "Tax-literate! Tomorrow: savings and compound growth."
+    },
+    {
+      "day": 242,
+      "stage": 4,
+      "title": "Savings & Compound Growth",
+      "minutes": 13,
+      "welcome": "Week 35 finale: the most powerful maths in personal finance.",
+      "habit": { "text": "Start (or continue) a savings habit: fixed amount, fixed day — even ₹10 counts as the habit.", "minutes": 3 },
+      "thought": "Compound interest is the eighth wonder — for patient people.",
+      "lesson": {
+        "intro": "Growth maths:",
+        "points": [
+          "Compound: you earn interest on your interest — time multiplies everything.",
+          "Rule of72:72 ÷ rate ≈ years to double — at8%≈9 years. Time is the real asset.",
+          "Savings first: pay yourself before spending — 'save what's left after spending' fails; invert it."
+        ]
+      },
+      "activity": "Calculate: ₹1000/month at a simple assumed10% annual return for10 years — see how time beats amount.",
+      "quiz": [
+        {
+          "q": "Compound interest means",
+          "options": ["Interest earned on interest too", "Interest only on principal", "A banking fee"],
+          "answer": 0,
+          "why": "Growth builds on previous growth — the snowball effect of money."
+        }
+      ],
+      "closing": "Compound-aware! Week 35 done. Week 36: community health."
+    },
+    {
+      "day": 243,
+      "stage": 4,
+      "title": "Public Health Systems",
+      "minutes": 13,
+      "welcome": "Week 36: community health. Today: the system that keeps millions alive.",
+      "habit": { "text": "Map your area's health network: nearest hospital, ambulance point, blood bank — distances noted.", "minutes": 8 },
+      "thought": "Health is a system, not just a doctor.",
+      "lesson": {
+        "intro": "How public health works:",
+        "points": [
+          "Levels: sub-centre → PHC → district hospital → medical college — care escalates step by step.",
+          "Prevention first: immunisation drives, vector control, health workers (ASHA) visiting homes.",
+          "Your role: vaccinations on time, clean surroundings, reporting outbreaks — community is the first line."
+        ]
+      },
+      "activity": "Draw your district's health ladder with real names of institutions you know.",
+      "quiz": [
+        {
+          "q": "ASHA workers mainly",
+          "options": ["Provide community health visits and basic care", "Perform surgeries", "Teach in schools only"],
+          "answer": 0,
+          "why": "ASHAs are the frontline of rural health — homes, mothers, immunisation."
+        }
+      ],
+      "closing": "System-aware! Tomorrow: sanitation & clean surroundings."
+    },
+    {
+      "day": 244,
+      "stage": 4,
+      "title": "Sanitation & Clean Surroundings",
+      "minutes": 12,
+      "welcome": "Disease often starts in drains, not hospitals. Today: sanitation science.",
+      "habit": { "text": "Check your surroundings: standing water, garbage, blocked drains — note one you can report or fix.", "minutes": 6 },
+      "thought": "Sanitation is the first vaccine.",
+      "lesson": {
+        "intro": "Sanitation essentials:",
+        "points": [
+          "Standing water breeds mosquitoes (dengue, malaria) — empty, cover, treat it.",
+          "Waste segregation at source: wet/dry/biohazard — dumping mixed waste poisons ground and water.",
+          "Toilet use & safe water: open defecation and contaminated water spread disease — infrastructure matters."
+        ]
+      },
+      "activity": "A one-week standing-water audit around your home: find and eliminate three breeding spots.",
+      "quiz": [
+        {
+          "q": "To prevent dengue you should first",
+          "options": ["Remove standing water where mosquitoes breed", "Burn incense", "Eat garlic daily"],
+          "answer": 0,
+          "why": "Source elimination beats mosquito bites — breeding sites are the target."
+        }
+      ],
+      "closing": "Sanitation-smart! Tomorrow: nutrition in community."
+    },
+    {
+      "day": 245,
+      "stage": 4,
+      "title": "Community Nutrition",
+      "minutes": 13,
+      "welcome": "Day168 covered personal nutrition. Today: nutrition at community scale.",
+      "habit": { "text": "Learn about mid-day meals or ICDS: what they provide, who they reach — one paragraph.", "minutes": 6 },
+      "thought": "A nourished child learns better; a nourished community builds better.",
+      "lesson": {
+        "intro": "Public nutrition:",
+        "points": [
+          "Programs: mid-day meals, ICDS (angadiwaadi nutrition), PDS ration — nutrition as policy.",
+          "Common gaps: iron (anaemia), vitamin D, protein — recognised by screening, corrected by diet+supplements.",
+          "Your part: don't waste shared resources; support school meal programs; learn to read a nutrition label."
+        ]
+      },
+      "activity": "Read one packaged food's nutrition label: identify sugar, salt, fat per serving. Teach a friend.",
+      "quiz": [
+        {
+          "q": "Mid-day meal programs primarily aim to",
+          "options": ["Improve nutrition AND school attendance", "Replace dinner", "Test cooking skills"],
+          "answer": 0,
+          "why": "Food at school fights hunger and draws children into classrooms."
+        }
+      ],
+      "closing": "Nutrition-citizen! Tomorrow: mental health in community."
+    },
+    {
+      "day": 246,
+      "stage": 4,
+      "title": "Mental Health in Community",
+      "minutes": 13,
+      "welcome": "Day171 covered personal stress. Today: the community's mind — stigma, support, systems.",
+      "habit": { "text": "Talk about mental health openly today with one person — normalise the conversation.", "minutes": 5 },
+      "thought": "Silence doesn't protect mental health — it protects stigma.",
+      "lesson": {
+        "intro": "Community mental health:",
+        "points": [
+          "Stigma is the biggest barrier — 'mad' jokes and shame keep people from care they need.",
+          "Support layers: family listening, school counsellors, helplines (tele-MANAS14416), professionals.",
+          "Inclusion: people with mental health conditions deserve work, friendship, respect — conditions are illnesses, not flaws."
+        ]
+      },
+      "activity": "Learn the basics of supportive listening: no interruption, no fixing, just presence — practise it once.",
+      "quiz": [
+        {
+          "q": "The biggest barrier to mental health care in communities is",
+          "options": ["Stigma and shame", "Lack of buildings", "Too many doctors"],
+          "answer": 0,
+          "why": "People hide suffering when society judges — ending stigma unlocks care."
+        }
+      ],
+      "closing": "Mind-ally! Tomorrow: health myths vs facts."
+    },
+    {
+      "day": 247,
+      "stage": 4,
+      "title": "Health Myths vs Facts",
+      "minutes": 13,
+      "welcome": "The cure for a myth is a verified fact. Today: clearing the popular ones.",
+      "habit": { "text": "Find one health claim in your family circle. Verify it with an official health source today.", "minutes": 6 },
+      "thought": "A health myth spreads faster than a correction — be the correction.",
+      "lesson": {
+        "intro": "Myth-busting method:",
+        "points": [
+          "The claim: 'X cures Y instantly' — red flag if it promises everything, sells something, or cites no source.",
+          "The check: government health portals, WHO, verified doctors — not forwarded messages.",
+          "Examples: antibiotics don't treat viral colds; vaccines don't cause the diseases they prevent; dehydration ≠ all headaches."
+        ]
+      },
+      "activity": "Debunk one myth in writing: the claim, why it's wrong, the verified fact with source.",
+      "quiz": [
+        {
+          "q": "Antibiotics are effective against",
+          "options": ["Bacterial infections only", "All viral colds", "Every disease"],
+          "answer": 0,
+          "why": "Viruses aren't bacteria — misuse breeds resistance; prescriptions matter."
+        }
+      ],
+      "closing": "Myth-buster! Tomorrow: first response to community health events."
+    },
+    {
+      "day": 248,
+      "stage": 4,
+      "title": "Responding to Health Events",
+      "minutes": 13,
+      "welcome": "When illness clusters in a community, response speed matters. Today: the protocol.",
+      "habit": { "text": "Locate the health complaint channel: your municipal health officer or block PHC number.", "minutes": 6 },
+      "thought": "An outbreak reported early is an outbreak contained.",
+      "lesson": {
+        "intro": "Health event response:",
+        "points": [
+          "Notice: several similar illnesses in one area/time = signal — report to PHC/health department immediately.",
+          "While waiting: safe water, isolate the very sick gently, hygiene reminders — don't panic, don't hide.",
+          "Communication: share ONLY official updates — rumours about disease cause more harm than the disease."
+        ]
+      },
+      "activity": "Write your community health emergency card: who to call, what to say, what NOT to spread.",
+      "quiz": [
+        {
+          "q": "Several people fall ill with similar symptoms in one locality. You should",
+          "options": ["Report to the local health authority", "Post scary warnings", "Ignore it"],
+          "answer": 0,
+          "why": "Cluster detection is how epidemics are stopped early."
+        }
+      ],
+      "closing": "Response-ready! Week 36 done. Week 37: environment."
+    },
+    {
+      "day": 249,
+      "stage": 4,
+      "title": "Week 36 Review",
+      "minutes": 13,
+      "welcome": "Community health week done: systems, sanitation, nutrition, mental health, myths, response.",
+      "habit": { "text": "Create a one-page 'community health guide' for your family from this week.", "minutes": 8 },
+      "thought": "Prevention systems are invisible until they fail — maintain them anyway.",
+      "lesson": {
+        "intro": "Week 36 in one line:",
+        "points": [
+          "Health systems escalate through levels; sanitation and nutrition prevent at source.",
+          "Mental health needs openness; myths need facts; outbreaks need fast, calm reporting."
+        ]
+      },
+      "activity": "Teach a family member one health fact from each day of this week — seven facts, five minutes.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 36?",
+          "options": ["Community health", "Markets and prices", "Direction sense"],
+          "answer": 0,
+          "why": "Week 36 was the community-health block."
+        }
+      ],
+      "closing": "Week 37: environment — the shared home."
+    },
+    {
+      "day": 250,
+      "stage": 4,
+      "title": "Pollution Types & Sources",
+      "minutes": 13,
+      "welcome": "Week 37: environment. Today: naming the enemies — air, water, noise, soil.",
+      "habit": { "text": "Check today's AQI (air quality index) for your city. Note what it means for outdoor plans.", "minutes": 4 },
+      "thought": "You can't manage what you haven't named.",
+      "lesson": {
+        "intro": "The pollution map:",
+        "points": [
+          "Air: vehicles, industry, stubble burning, construction dust — AQI numbers make it visible.",
+          "Water: industrial waste, sewage, agricultural runoff — treatment before discharge is the rule.",
+          "Noise: festivals, construction, loudspeakers — decibel limits exist; health impact is real (sleep, stress)."
+        ]
+      },
+      "activity": "Pollution source audit: identify three sources near your home — and one control measure for each.",
+      "quiz": [
+        {
+          "q": "AQI measures",
+          "options": ["Air quality / pollution level", "Water purity", "Noise volume only"],
+          "answer": 0,
+          "why": "The Air Quality Index translates pollutant levels into a readable number."
+        }
+      ],
+      "closing": "Pollution-aware! Tomorrow: water conservation."
+    },
+    {
+      "day": 251,
+      "stage": 4,
+      "title": "Water Conservation",
+      "minutes": 13,
+      "welcome": "India's water crisis isn't future-tense. Today: saving every drop.",
+      "habit": { "text": "Find one household leak or waste today: a dripping tap, an overrunning bucket — fix or note it.", "minutes": 6 },
+      "thought": "Water wasted today is a river's tomorrow.",
+      "lesson": {
+        "intro": "Conservation methods:",
+        "points": [
+          "Reduce: taps off while brushing/soaping, shorter showers, full loads in washers.",
+          "Reuse: RO reject water for mopping/plants, kitchen water for garden — second lives for water.",
+          "Harvest: rainwater harvesting recharges groundwater — buildings can drink the sky again."
+        ]
+      },
+      "activity": "A week-long water audit: meter readings before/after, or bucket-method estimates — find the biggest use.",
+      "quiz": [
+        {
+          "q": "Rainwater harvesting primarily helps by",
+          "options": ["Recharging groundwater", "Making water salty", "Increasing bills"],
+          "answer": 0,
+          "why": "Collected rain percolates down — replenishing the aquifers cities over-pump."
+        }
+      ],
+      "closing": "Water-saver! Tomorrow: waste management."
+    },
+    {
+      "day": 252,
+      "stage": 4,
+      "title": "Waste Management",
+      "minutes": 13,
+      "welcome": "There is no 'away' where throwing things goes. Today: the waste hierarchy.",
+      "habit": { "text": "Segregate today's household waste properly: wet, dry, and hazardous (batteries, medicines).", "minutes": 5 },
+      "thought": "Waste is a resource in the wrong place.",
+      "lesson": {
+        "intro": "The hierarchy: refuse → reduce → reuse → recycle → dispose last.",
+        "points": [
+          "Refuse: say no to what you don't need — plastic bags, single-use items.",
+          "Recycle properly: clean, dry, segregated — mixed waste contaminates recycling.",
+          "Hazardous: batteries, electronics, medicines — never in regular bins; authorised collection only."
+        ]
+      },
+      "activity": "Find what your city recycles. Label your home bins accordingly — one week trial.",
+      "quiz": [
+        {
+          "q": "The waste hierarchy puts disposal at",
+          "options": ["Last resort", "First step", "Middle"],
+          "answer": 0,
+          "why": "Everything before disposal — refuse, reduce, reuse, recycle — keeps materials in use."
+        }
+      ],
+      "closing": "Waste-wise! Tomorrow: energy conservation."
+    },
+    {
+      "day": 253,
+      "stage": 4,
+      "title": "Energy Conservation",
+      "minutes": 12,
+      "welcome": "Every switched-off appliance is a small climate act. Today: household energy.",
+      "habit": { "text": "Unplug or switch off one standby appliance today. Count standby loads at home.", "minutes": 5 },
+      "thought": "The cleanest energy is the unit you never used.",
+      "lesson": {
+        "intro": "Energy habits:",
+        "points": [
+          "Standby drains: chargers, TVs, set-top boxes — phantom loads add up; use switched sockets.",
+          "Efficiency: LED bulbs use ~80% less; star-rated appliances cost less to run.",
+          "Behaviour: fans over AC when possible, full loads, natural light — comfort with moderation."
+        ]
+      },
+      "activity": "Household energy audit: list appliances, hours used, star ratings — one change for next month.",
+      "quiz": [
+        {
+          "q": "The simplest energy saving at home is",
+          "options": ["Switching off standby loads", "Leaving lights on for safety", "Longer AC use"],
+          "answer": 0,
+          "why": "Phantom loads can be10% of a bill — switches fix them instantly."
+        }
+      ],
+      "closing": "Energy-wise! Tomorrow: climate & weather basics."
+    },
+    {
+      "day": 254,
+      "stage": 4,
+      "title": "Climate & Weather Basics",
+      "minutes": 13,
+      "welcome": "Weather is today's sky; climate is the long story. Today: telling them apart — and what's changing.",
+      "habit": { "text": "Track today's weather: temperature, clouds, wind — compare with a week-ago note if you have one.", "minutes": 4 },
+      "thought": "Climate is what you expect; weather is what you get.",
+      "lesson": {
+        "intro": "Climate literacy:",
+        "points": [
+          "Weather (days) vs climate (decades) — confusing them weakens every climate conversation.",
+          "What's changing: rising temperatures, erratic monsoons, extreme events — India is climate-vulnerable.",
+          "Your levers: energy, transport, waste, trees — personal action plus systemic support both matter."
+        ]
+      },
+      "activity": "Write your 'climate diary' intro: three changes you've noticed in local weather over years.",
+      "quiz": [
+        {
+          "q": "Weather differs from climate in that weather is",
+          "options": ["Short-term conditions (days)", "Long-term patterns (decades)", "Always the same"],
+          "answer": 0,
+          "why": "Weather is the mood; climate is the personality."
+        }
+      ],
+      "closing": "Climate-literate! Tomorrow: green habits & trees."
+    },
+    {
+      "day": 255,
+      "stage": 4,
+      "title": "Green Habits & Trees",
+      "minutes": 12,
+      "welcome": "Day199 planted trees; today: the habit system around green living.",
+      "habit": { "text": "Do three green acts today: refill bottle, cloth bag, switch off when leaving — track all three.", "minutes": 3 },
+      "thought": "Green isn't an event — it's a default setting.",
+      "lesson": {
+        "intro": "Green defaults:",
+        "points": [
+          "Daily: carry refillable bottle and cloth bag, walk short distances, switch off lights/fans.",
+          "Weekly: plant/water care, waste segregation check, one plastic-free day.",
+          "Advocacy: encourage one person — school clubs and society groups change faster than individuals."
+        ]
+      },
+      "activity": "Start a30-day green challenge list: daily/weekly actions with a tick sheet.",
+      "quiz": [
+        {
+          "q": "The most effective green habits are",
+          "options": ["Small actions made daily defaults", "One big act yearly", "Only slogans"],
+          "answer": 0,
+          "why": "Compounded daily defaults outweigh annual gestures."
+        }
+      ],
+      "closing": "Green-default! Tomorrow: Week 37 review."
+    },
+    {
+      "day": 256,
+      "stage": 4,
+      "title": "Week 37 Review",
+      "minutes": 13,
+      "welcome": "Environment week done: pollution, water, waste, energy, climate, green habits.",
+      "habit": { "text": "Write your environmental action plan: three ongoing habits + one community act this month.", "minutes": 8 },
+      "thought": "The environment is not a subject — it's the syllabus of survival.",
+      "lesson": {
+        "intro": "Week 37 in one line:",
+        "points": [
+          "Name pollution, save water, manage waste, cut energy — the household front of climate action.",
+          "Climate literacy turns anxiety into informed, proportionate action."
+        ]
+      },
+      "activity": "Calculate your family's weekly plastic usage — find three replacements.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 37?",
+          "options": ["Environment and conservation", "Banking", "Interview skills"],
+          "answer": 0,
+          "why": "Week 37 was the environment block."
+        }
+      ],
+      "closing": "Week 38: service project finale — presenting your impact."
+    },
+    {
+      "day": 257,
+      "stage": 4,
+      "title": "Project Finale: Presenting Impact",
+      "minutes": 14,
+      "welcome": "Week 38: your Stage-4 capstone reaches its finale. Today: telling the story in numbers and faces.",
+      "habit": { "text": "Prepare your project presentation: goal → actions → numbers → feedback → photos (consented) —5 minutes.", "minutes": 15 },
+      "thought": "Impact unmeasured is impact unnoticed.",
+      "lesson": {
+        "intro": "Presentation structure:",
+        "points": [
+          "Numbers first: people helped, items collected, hours volunteered — concrete beats descriptive.",
+          "Faces second: one story of change (with consent) — a person makes statistics human.",
+          "Credit everyone: name each helper — presentations are team receipts, not personal trophies."
+        ]
+      },
+      "activity": "Deliver your presentation to family or class. Time it:5–7 minutes, Q&A after.",
+      "quiz": [
+        {
+          "q": "A strong project presentation leads with",
+          "options": ["Concrete numbers and outcomes", "Personal praise", "Long introductions"],
+          "answer": 0,
+          "why": "Measured impact is what audiences remember and trust."
+        }
+      ],
+      "closing": "Presenter! Tomorrow: recognition & gratitude."
+    },
+    {
+      "day": 258,
+      "stage": 4,
+      "title": "Recognition & Gratitude",
+      "minutes": 12,
+      "welcome": "Success shared grows; success hoarded shrinks. Today: thanking properly.",
+      "habit": { "text": "Thank three project contributors personally — specific about what each did. Send/call today.", "minutes": 6 },
+      "thought": "Gratitude is the cheapest, most valuable currency in teamwork.",
+      "lesson": {
+        "intro": "Recognition habits:",
+        "points": [
+          "Be specific: 'your3-day help with posters' beats 'thanks for everything'.",
+          "Public credit, private improvement: praise openly in front of others; fix issues one-on-one.",
+          "Institutions too: thank the school/panchayat/shop that supported — future permissions come from relationships."
+        ]
+      },
+      "activity": "Write thank-you notes to two institutions that enabled your project. Deliver them.",
+      "quiz": [
+        {
+          "q": "The best form of thanks is",
+          "options": ["Specific acknowledgment of real contributions", "A generic 'thanks all'", "Silence"],
+          "answer": 0,
+          "why": "Specificity proves you actually noticed — generic praise is forgettable."
+        }
+      ],
+      "closing": "Grateful! Tomorrow: making it sustainable."
+    },
+    {
+      "day": 259,
+      "stage": 4,
+      "title": "Making It Sustainable",
+      "minutes": 13,
+      "welcome": "Projects die when founders leave. Today: building one that outlives you.",
+      "habit": { "text": "Identify your project's successor: who continues it after you? Have the conversation today.", "minutes": 8 },
+      "thought": "The most successful project is the one that doesn't need you anymore.",
+      "lesson": {
+        "intro": "Sustainability design:",
+        "points": [
+          "Handover: document process, introduce successors, do one cycle together — shadowing beats memos.",
+          "Institutional anchor: link to school club, society group, or local office — structure outlasts enthusiasm.",
+          "Simple rituals: weekly10-minute check, monthly cleanup — small recurring beats grand one-offs."
+        ]
+      },
+      "activity": "Write the handover document: what, how, who, when — and schedule the joint first cycle.",
+      "quiz": [
+        {
+          "q": "Sustainability of a community project mainly needs",
+          "options": ["Successors and an institutional anchor", "More funding only", "A bigger launch"],
+          "answer": 0,
+          "why": "People plus structure keep projects alive after founders move on."
+        }
+      ],
+      "closing": "Sustainable! Tomorrow: the final impact report."
+    },
+    {
+      "day": 260,
+      "stage": 4,
+      "title": "The Final Impact Report",
+      "minutes": 14,
+      "welcome": "Day260! Your capstone closes with the definitive record. Today: the final document.",
+      "habit": { "text": "Assemble the final report: all weeks of data, feedback, photos, handover plan — the complete story.", "minutes": 20 },
+      "thought": "A project's afterlife lives in its report.",
+      "lesson": {
+        "intro": "The definitive report:",
+        "points": [
+          "Structure: executive summary (half page) → full data → lessons → handover → appendix of photos/documents.",
+          "Honesty section: what failed and why — the most-read part by future project leaders.",
+          "Archive: one copy to the institution, one to your portfolio — both for your future interview stories."
+        ]
+      },
+      "activity": "Finalize and distribute the report. Archive your copy — this is portfolio material forever.",
+      "quiz": [
+        {
+          "q": "Why archive a completed project report?",
+          "options": ["It becomes evidence and learning for future work", "To fill drawers", "It doesn't matter"],
+          "answer": 0,
+          "why": "Completed projects with proof are your strongest credibility artifacts."
+        }
+      ],
+      "closing": "Archivist! Tomorrow: Week 38 review."
+    },
+    {
+      "day": 261,
+      "stage": 4,
+      "title": "Week 38 Review",
+      "minutes": 13,
+      "welcome": "Finale week done: presentation, gratitude, sustainability, final report.",
+      "habit": { "text": "Self-assess your capstone A–F: impact, teamwork, documentation, sustainability — grade honestly.", "minutes": 8 },
+      "thought": "Honest self-grading is a leader's private exam.",
+      "lesson": {
+        "intro": "Week 38 in one line:",
+        "points": [
+          "Present with numbers, thank with specifics, hand over with documents, archive with honesty.",
+          "A finished capstone + grateful team + clear handover = complete work."
+        ]
+      },
+      "activity": "Write the one-paragraph 'what I'd tell someone starting their first project'.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 38?",
+          "options": ["Capstone finale and handover", "Traffic rules", "Number series"],
+          "answer": 0,
+          "why": "Week 38 closed the Stage-4 project arc."
+        }
+      ],
+      "closing": "Week 39: Stage 4 consolidation — economics, health, environment in one lens."
+    },
+    {
+      "day": 262,
+      "stage": 4,
+      "title": "The Three-Lens View",
+      "minutes": 13,
+      "welcome": "Week 39: consolidation. Today: seeing every community issue through three lenses together.",
+      "habit": { "text": "Take one local issue and analyse it economically, hygienically (health), environmentally — one page.", "minutes": 10 },
+      "thought": "Real problems wear three hats at once.",
+      "lesson": {
+        "intro": "Integrated analysis:",
+        "points": [
+          "Economic lens: who pays, who benefits, what's the cost of inaction.",
+          "Health lens: who gets sick or stressed, what's the prevention.",
+          "Environmental lens: what does it do to water, air, soil long-term.",
+          "Example: a garbage pile = cost of collection (economic) + disease risk (health) + soil/water poisoning (environment)."
+        ]
+      },
+      "activity": "Run the three-lens analysis on your top local issue. Note where all three agree on a solution.",
+      "quiz": [
+        {
+          "q": "Analysing a garbage pile through three lenses reveals",
+          "options": ["Economic, health and environmental dimensions together", "Only bad smell", "Only cost"],
+          "answer": 0,
+          "why": "Integrated analysis finds solutions that fix multiple problems at once."
+        }
+      ],
+      "closing": "Three-lens thinker! Tomorrow: prevention economics."
+    },
+    {
+      "day": 263,
+      "stage": 4,
+      "title": "Prevention Economics",
+      "minutes": 13,
+      "welcome": "The cheapest treatment is the one never needed. Today: the maths of prevention.",
+      "habit": { "text": "List three 'prevention wins' your family already does: vaccination, filters, helmets — calculate one's avoided cost.", "minutes": 8 },
+      "thought": "Every rupee in prevention saves ten in cure — and a life in pain avoided.",
+      "lesson": {
+        "intro": "Why prevention pays:",
+        "points": [
+          "Health: vaccines and sanitation cost less than hospital stays — by orders of magnitude.",
+          "Safety: helmets, seatbelts, fire drills cost almost nothing; accidents cost everything.",
+          "Community: maintained parks, lit streets, working drains — cheap upkeep vs expensive rebuilding."
+        ]
+      },
+      "activity": "Cost comparison table: prevention item vs the problem it prevents (estimates fine — direction matters).",
+      "quiz": [
+        {
+          "q": "Prevention economics argues that",
+          "options": ["Small preventive spending avoids large future costs", "Prevention is a waste", "Only cures matter"],
+          "answer": 0,
+          "why": "The asymmetry — cheap prevention, expensive cure — is the whole argument."
+        }
+      ],
+      "closing": "Prevention-pro! Tomorrow: your Stage-4 consolidation plan."
+    },
+    {
+      "day": 264,
+      "stage": 4,
+      "title": "Stage 4 Consolidation Plan",
+      "minutes": 13,
+      "welcome": "Six days to Stage 4's end. Today: organizing everything you've built.",
+      "habit": { "text": "List all Stage-4 skills in one page: mapping, safety, service, digital, diversity, conflict, economics, health, environment.", "minutes": 8 },
+      "thought": "Consolidation turns scattered skills into an operating system.",
+      "lesson": {
+        "intro": "Organizing the harvest:",
+        "points": [
+          "Group by function: see (mapping, observation), protect (safety, health), serve (projects, care), think (economics, three-lens).",
+          "Self-test: pick one skill from each group and explain it to family — gaps show what needs review.",
+          "Stage-5 preview: Day271+ is 'Apply & Reflect' — mini projects, revision, your future map."
+        ]
+      },
+      "activity": "Build your Stage-4 skill matrix: four groups, two skills each, self-scored1–5.",
+      "quiz": [
+        {
+          "q": "Consolidation means",
+          "options": ["Organizing scattered learning into usable structure", "Forgetting old material", "Starting over"],
+          "answer": 0,
+          "why": "Structure is what makes knowledge retrievable under pressure."
+        }
+      ],
+      "closing": "Consolidator! Tomorrow: mock community scenario test."
+    },
+    {
+      "day": 265,
+      "stage": 4,
+      "title": "Mock Community Scenario Test",
+      "minutes": 14,
+      "welcome": "The Stage-4 practical: three scenarios, your judgement, time limits.",
+      "habit": { "text": "Attempt all three scenarios in45 minutes, written answers, no notes. Then self-mark.", "minutes": 45 },
+      "thought": "Under time pressure, preparation reveals itself.",
+      "lesson": {
+        "intro": "Three scenarios:",
+        "points": [
+          "Scenario1 (safety): a crowded festival night, a child separated, a phone at2% — your step-by-step response.",
+          "Scenario2 (service): a garbage problem with an unresponsive office — your escalation plan with representations.",
+          "Scenario3 (ethics): a local rumour targeting a community, spreading fast — your verification and correction plan."
+        ]
+      },
+      "activity": "Write all three responses, then grade against: speed, safety, correct channel, honesty. Note gaps.",
+      "quiz": [
+        {
+          "q": "In the festival scenario your FIRST action is",
+          "options": ["Ensure safety and use the pre-fixed meeting point protocol", "Panic search randomly", "Post on social media"],
+          "answer": 0,
+          "why": "Safety and agreed protocols before anything — that's the trained response."
+        }
+      ],
+      "closing": "Scenario-tested! Days266–270 close Stage 4 with the grand completion, then Stage 5: your future map begins."
     }
   ]
 }
