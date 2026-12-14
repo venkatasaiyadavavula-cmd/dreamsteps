@@ -5113,6 +5113,812 @@
         }
       ],
       "closing": "STAGE 3 COMPLETE! 🏛️🎉 Half the journey — every step real. Tomorrow: Stage 4 opens — the exam arena. Let's finish the other half! 💪"
+    },
+    {
+      "day": 181,
+      "stage": 4,
+      "title": "Stage 4: Explore Society",
+      "minutes": 13,
+      "welcome": "Stage 4 begins:90 days exploring the community you'll one day serve — its safety, its needs, your role in it.",
+      "habit": { "text": "Draw a rough map of your neighbourhood: homes, shop, temple/church/mosque, park, road.", "minutes": 8 },
+      "thought": "You cannot serve a society you have never looked at closely.",
+      "lesson": {
+        "intro": "What Stage 4 explores:",
+        "points": [
+          "Community mapping: who lives, works and gathers around you — the human terrain.",
+          "Public safety: traffic, festivals, home — the everyday risks and their rules.",
+          "Service & responsibility: small acts, proper channels, and leading local change."
+        ]
+      },
+      "activity": "Write three Stage-4 questions you want answered about your community by Day270.",
+      "quiz": [
+        {
+          "q": "Stage 4 focuses on",
+          "options": ["Community, safety and responsibility", "Only sports training", "Only computer skills"],
+          "answer": 0,
+          "why": "The society you'll protect must first be understood from inside."
+        }
+      ],
+      "closing": "Society boots on! Tomorrow: mapping your community."
+    },
+    {
+      "day": 182,
+      "stage": 4,
+      "title": "Your Community Map",
+      "minutes": 13,
+      "welcome": "Every community has an anatomy. Today: finding its organs.",
+      "habit": { "text": "Visit (or locate online) your nearest: police station, health centre, fire station, municipal office. Note distances.", "minutes": 10 },
+      "thought": "A map of people and places is the first intelligence file.",
+      "lesson": {
+        "intro": "Community institutions:",
+        "points": [
+          "Safety net: police station, fire station, PHC/hospital, ambulance point — know locations BEFORE emergency.",
+          "Governance: panchayat/municipality office, ration shop, electricity office — where problems go.",
+          "Social: school, library, park, places of worship, market — where community life happens."
+        ]
+      },
+      "activity": "Complete your neighbourhood map with all institutions marked. Measure walking distances.",
+      "quiz": [
+        {
+          "q": "Knowing your nearest fire station matters because",
+          "options": ["Emergencies need location knowledge before they happen", "It's a hobby", "Only firefighters need it"],
+          "answer": 0,
+          "why": "In emergencies, seconds count — pre-knowledge saves them."
+        }
+      ],
+      "closing": "Mapper! Tomorrow: the people network."
+    },
+    {
+      "day": 183,
+      "stage": 4,
+      "title": "The People Network",
+      "minutes": 12,
+      "welcome": "Places are half the map; people are the other half. Today: who's around you.",
+      "habit": { "text": "Talk to one neighbour today: their name, work, how long they've lived here — genuine curiosity.", "minutes": 6 },
+      "thought": "Communities protect those who know each other.",
+      "lesson": {
+        "intro": "Understanding your network:",
+        "points": [
+          "Key people: neighbours on your street, shopkeepers, school staff, elder volunteers — informal safety net.",
+          "Vulnerable members: elderly living alone, small children, differently-abled — who checks on them?",
+          "Trust building: consistency and kindness create the web that catches trouble early."
+        ]
+      },
+      "activity": "Make a simple people map:10 people around you with one line about each.",
+      "quiz": [
+        {
+          "q": "A strong neighbourhood is built on",
+          "options": ["People knowing and trusting each other", "Everyone staying silent", "Only walls and locks"],
+          "answer": 0,
+          "why": "Connected neighbours notice problems earlier and respond faster."
+        }
+      ],
+      "closing": "Network-aware! Tomorrow: local issues audit."
+    },
+    {
+      "day": 184,
+      "stage": 4,
+      "title": "Local Issues Audit",
+      "minutes": 13,
+      "welcome": "Communities aren't perfect. Today: seeing problems clearly — the officer's first analytical act.",
+      "habit": { "text": "Note three problems you see around you this week: garbage, lighting, traffic, water — specifics, not complaints.", "minutes": 5 },
+      "thought": "A problem well-defined is a problem half-solved.",
+      "lesson": {
+        "intro": "The audit method:",
+        "points": [
+          "Observe precisely: 'garbage pile at X corner for3 days' beats 'area is dirty'.",
+          "Categorise: civic (garbage, roads), safety (lighting, traffic), social (noise, conflicts).",
+          "Severity check: is it annoying or dangerous? Danger escalates the channel used."
+        ]
+      },
+      "activity": "Pick your top local issue. Write: what, where, when, who's affected, who's responsible.",
+      "quiz": [
+        {
+          "q": "A useful local issue statement is",
+          "options": ["Specific: what, where, when", "'Everything is bad'", "A vague feeling"],
+          "answer": 0,
+          "why": "Specificity is what makes an issue actionable."
+        }
+      ],
+      "closing": "Auditor! Tomorrow: community assets."
+    },
+    {
+      "day": 185,
+      "stage": 4,
+      "title": "Community Assets, Not Just Problems",
+      "minutes": 12,
+      "welcome": "Yesterday: problems. Today: strengths. Both belong in a real map.",
+      "habit": { "text": "List five assets in your community: a tree, a helper, a shop, a space, a tradition.", "minutes": 5 },
+      "thought": "Communities are rebuilt from what's already strong.",
+      "lesson": {
+        "intro": "Asset-based thinking:",
+        "points": [
+          "Assets: skilled people (carpenter, teacher, nurse), green spaces, functional institutions, festivals.",
+          "Solutions often use assets: a clean park exists → make it the evening study spot.",
+          "This is how real community policing works: leverage strengths, then fix gaps."
+        ]
+      },
+      "activity": "Connect one asset to one issue from yesterday: how could the asset help solve it?",
+      "quiz": [
+        {
+          "q": "Asset-based community thinking means",
+          "options": ["Using existing strengths to solve problems", "Only listing problems", "Ignoring weaknesses"],
+          "answer": 0,
+          "why": "Sustainable solutions build on what already works."
+        }
+      ],
+      "closing": "Asset-eye! Tomorrow: listening to your community."
+    },
+    {
+      "day": 186,
+      "stage": 4,
+      "title": "Listening to Your Community",
+      "minutes": 13,
+      "welcome": "The best intelligence gathering starts with listening. Today: community interviews.",
+      "habit": { "text": "Interview one elder or shopkeeper: 'What has changed in this area in10 years?' Listen fully.", "minutes": 8 },
+      "thought": "Every elder is a library; every shopkeeper a newspaper.",
+      "lesson": {
+        "intro": "Listening for understanding:",
+        "points": [
+          "Open questions: 'What do you like about this area? What worries you?' — not yes/no.",
+          "Don't interrupt, don't argue — take mental or written notes, thank them.",
+          "Patterns emerge: three people mentioning the same issue = signal, not coincidence."
+        ]
+      },
+      "activity": "Write a mini-report: 'What I heard' — five points from your interview, facts vs opinions separated.",
+      "quiz": [
+        {
+          "q": "In a community interview you should",
+          "options": ["Listen fully, take notes, thank them", "Interrupt with your views", "Debate every point"],
+          "answer": 0,
+          "why": "Understanding is the goal; listening is the tool."
+        }
+      ],
+      "closing": "Listener! Tomorrow: Week 26 review."
+    },
+    {
+      "day": 187,
+      "stage": 4,
+      "title": "Week 26 Review",
+      "minutes": 13,
+      "welcome": "Community-mapping week done: places, people, issues, assets, voices.",
+      "habit": { "text": "Finalize your community map: institutions + people + top issue + key asset. One page.", "minutes": 10 },
+      "thought": "A finished map is a beginning, not an end.",
+      "lesson": {
+        "intro": "Week 26 in one line:",
+        "points": [
+          "Know the places, the people, the problems and the strengths of where you live.",
+          "Listening turns neighbours into knowledge — the foundation of service."
+        ]
+      },
+      "activity": "Share your map with family: five-minute tour of your community's story.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 26?",
+          "options": ["Community mapping", "Fire triangle", "Number series"],
+          "answer": 0,
+          "why": "Week 26 was the know-your-community block."
+        }
+      ],
+      "closing": "Week 27: public safety — roads, crowds, homes."
+    },
+    {
+      "day": 188,
+      "stage": 4,
+      "title": "Traffic Safety Fundamentals",
+      "minutes": 13,
+      "welcome": "Week 27: public safety. First: the road — India's busiest shared space.",
+      "habit": { "text": "Watch the signal at a junction for10 minutes: count violations you observe. Note patterns.", "minutes": 12 },
+      "thought": "Road rules are written in blood — follow them before learning why.",
+      "lesson": {
+        "intro": "Road fundamentals:",
+        "points": [
+          "Signals: red stop, amber prepare, green go — and pedestrians get dedicated crossing time; use it.",
+          "Left-side driving: stay left, overtake from right, no zig-zag — especially on two-wheelers.",
+          "Walking rules: footpath or right edge facing traffic when no footpath; never jaywalk mid-block."
+        ]
+      },
+      "activity": "Draw a safe route from home to school: crossings, signals, safe points marked.",
+      "quiz": [
+        {
+          "q": "When overtaking on a road you should",
+          "options": ["Overtake from the right side", "From the left randomly", "Anywhere quickly"],
+          "answer": 0,
+          "why": "Right-side overtaking is the legal convention in left-driving India."
+        }
+      ],
+      "closing": "Road-wise! Tomorrow: young rider/cyclist rules."
+    },
+    {
+      "day": 189,
+      "stage": 4,
+      "title": "Cycles, Skateboards & Road Sense",
+      "minutes": 12,
+      "welcome": "Before the license: road sense for young riders. Today: the rules that keep you alive.",
+      "habit": { "text": "Check your bicycle/skate gear: brakes, bell, reflectors — fix or note what's missing.", "minutes": 8 },
+      "thought": "The road doesn't grade on effort — it grades on rules.",
+      "lesson": {
+        "intro": "Young rider rules:",
+        "points": [
+          "Ride on the left, single file in traffic; no phones, no earphones at full volume.",
+          "Helmets for cycles above certain speeds and all motorbikes — non-negotiable after license.",
+          "Night: reflectors and lights; being seen is being safe. Park where others expect vehicles."
+        ]
+      },
+      "activity": "Teach a younger sibling/friend your top3 road rules for cycling — demonstrate each.",
+      "quiz": [
+        {
+          "q": "Riding with loud earphones is risky because",
+          "options": ["You can't hear horns and traffic", "It drains battery", "Music is bad"],
+          "answer": 0,
+          "why": "Hearing is half your road awareness — keep one ear free at minimum."
+        }
+      ],
+      "closing": "Road-safe rider! Tomorrow: festival and crowd safety."
+    },
+    {
+      "day": 190,
+      "stage": 4,
+      "title": "Festival & Crowd Safety",
+      "minutes": 13,
+      "welcome": "Week 15 covered festivals culturally. Today: safely enjoying them.",
+      "habit": { "text": "Before the next outing: fix a family meeting point and time in advance. Write it down.", "minutes": 4 },
+      "thought": "Festivals celebrate life — safety keeps it celebrating.",
+      "lesson": {
+        "intro": "Crowd rules:",
+        "points": [
+          "Meeting points: fixed spot and time — phones die, crowds separate; paper beats battery.",
+          "Fireworks: legal timing only, adult supervision, water bucket nearby, never hold in hand.",
+          "Processions/crowds: avoid crush points, know two exit routes, keep hands free, help elders."
+        ]
+      },
+      "activity": "Family festival-safety briefing: meeting point, fireworks rules, exit routes — three minutes.",
+      "quiz": [
+        {
+          "q": "If separated in a crowd you should",
+          "options": ["Go to the pre-fixed meeting point", "Run around randomly", "Cry in place"],
+          "answer": 0,
+          "why": "Pre-arranged meeting points work because everyone knows where to converge."
+        }
+      ],
+      "closing": "Crowd-smart! Tomorrow: home safety audit."
+    },
+    {
+      "day": 191,
+      "stage": 4,
+      "title": "Home Safety Audit",
+      "minutes": 13,
+      "welcome": "The safest place should be safe. Today: auditing your home like an inspector.",
+      "habit": { "text": "Walk through your home with this checklist: gas, electrical, stairs, first-aid, emergency numbers.", "minutes": 10 },
+      "thought": "Most home accidents were preventable — a week earlier.",
+      "lesson": {
+        "intro": "The audit checklist:",
+        "points": [
+          "Gas: regulator off when not in use, cylinder check date, kitchen ventilation.",
+          "Electrical: no overloaded sockets, no frayed wires (Day154 rule), MCB know-how for adults.",
+          "Structural: stair railings, balcony grilles, heavy items on low shelves, locked medicine box."
+        ]
+      },
+      "activity": "Conduct the audit with family. Write:5 checks passed,3 fixes needed, who will fix each.",
+      "quiz": [
+        {
+          "q": "A cylinder check date matters because",
+          "options": ["Expired cylinders risk leaks and blasts", "It's decorative", "Only shops care"],
+          "answer": 0,
+          "why": "LPG cylinders have test dates — expired ones must be replaced, not refilled."
+        }
+      ],
+      "closing": "Inspector of home! Tomorrow: water & fire at home."
+    },
+    {
+      "day": 192,
+      "stage": 4,
+      "title": "Water & Fire Safety at Home",
+      "minutes": 12,
+      "welcome": "Weeks17 &21 taught the science. Today: the home drill — twice a year, with family.",
+      "habit": { "text": "Locate: main water valve, gas valve, fire extinguisher/blanket, and the way out — show a family member.", "minutes": 6 },
+      "thought": "Drills convert knowledge into reflexes — reflexes save seconds.",
+      "lesson": {
+        "intro": "The home drill:",
+        "points": [
+          "Valve locations: every adult AND older teen knows where water and gas mains are and how to shut them.",
+          "Fire response: extinguisher/blanket for small fires, gas off first, evacuate and call112 for big ones.",
+          "Practice twice yearly: simulate (no real fire), time the evacuation, debrief what was slow."
+        ]
+      },
+      "activity": "Run a family drill: 'smoke in kitchen' scenario — gas off, call112 script, evacuation. Time it.",
+      "quiz": [
+        {
+          "q": "For a small kitchen fire you should first",
+          "options": ["Cut the gas/power, then extinguish", "Pour water on oil fire", "Open all windows wide"],
+          "answer": 0,
+          "why": "Removing fuel (gas) stops the fire; water on oil spreads it."
+        }
+      ],
+      "closing": "Drill-ready! Tomorrow: personal & stranger safety."
+    },
+    {
+      "day": 193,
+      "stage": 4,
+      "title": "Personal & Stranger Safety",
+      "minutes": 13,
+      "welcome": "A difficult but essential topic: staying safe around people you don't know.",
+      "habit": { "text": "Practise the safety script: if someone unknown follows you — go to a public place, shout, call112.", "minutes": 5 },
+      "thought": "Safety rules aren't fear — they're respect for your own boundaries.",
+      "lesson": {
+        "intro": "Personal safety rules:",
+        "points": [
+          "Body autonomy: no one touches you in ways that feel wrong — 'no' is complete, tell a trusted adult immediately.",
+          "Stranger protocols: don't share names/schools with unknown online contacts; never meet online contacts alone.",
+          "If followed: walk into a shop/public place, shout 'FIRE' (draws more attention), call112, identify the person if possible."
+        ]
+      },
+      "activity": "Role-play two scenarios with a family member: persistent stranger, suspicious call. Practise responses.",
+      "quiz": [
+        {
+          "q": "If a stranger follows you, the best move is",
+          "options": ["Go to a crowded public place and call for help", "Run home alone immediately", "Ignore completely"],
+          "answer": 0,
+          "why": "Public places have witnesses; running home can lead them to your address."
+        }
+      ],
+      "closing": "Boundary-guarded! Tomorrow: Week 27 review."
+    },
+    {
+      "day": 194,
+      "stage": 4,
+      "title": "Week 27 Review",
+      "minutes": 13,
+      "welcome": "Public safety week done: traffic, riders, crowds, home, fire, personal safety.",
+      "habit": { "text": "Run a family safety review: what's covered, what's pending, one action each.", "minutes": 8 },
+      "thought": "Safety is a shared responsibility with personal habits at its core.",
+      "lesson": {
+        "intro": "Week 27 in one line:",
+        "points": [
+          "Roads, crowds, homes, strangers — every space has rules; learn them before you need them.",
+          "Drills turn knowledge into reflex; family briefings make safety collective."
+        ]
+      },
+      "activity": "Make a one-page family safety card: emergency numbers, valves, meeting point, doctor. Fridge it.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 27?",
+          "options": ["Public and home safety", "Elections", "Percentages"],
+          "answer": 0,
+          "why": "Week 27 was the public-safety block."
+        }
+      ],
+      "closing": "Week 28: community service — giving back."
+    },
+    {
+      "day": 195,
+      "stage": 4,
+      "title": "Why Service Matters",
+      "minutes": 13,
+      "welcome": "Week 28: service. Not charity — participation in your community's wellbeing.",
+      "habit": { "text": "Do one unasked, unnoticed service today: clean a shared space, help carry, assist someone.", "minutes": 10 },
+      "thought": "Service is rent you pay for living in a community.",
+      "lesson": {
+        "intro": "The service mindset:",
+        "points": [
+          "Service builds the muscles you'll use as an officer: noticing needs, acting without being told.",
+          "It's reciprocal: today you help, tomorrow the community helps you — that's the social contract.",
+          "Scale doesn't matter: one cleaned step, one helped elder — thousands of these make a city."
+        ]
+      },
+      "activity": "Start a7-day service streak: one small act daily, logged with one line about how it felt.",
+      "quiz": [
+        {
+          "q": "Community service primarily builds",
+          "options": ["The habit of noticing and meeting needs", "Only your resume", "Nothing"],
+          "answer": 0,
+          "why": "Service trains the exact instincts good officers run on."
+        }
+      ],
+      "closing": "Server! Tomorrow: planning a service act."
+    },
+    {
+      "day": 196,
+      "stage": 4,
+      "title": "Planning a Service Act",
+      "minutes": 13,
+      "welcome": "Good intentions need plans. Today: turning 'I want to help' into 'it happened'.",
+      "habit": { "text": "Pick one service idea and plan it: what, who, when, what you need — one page.", "minutes": 8 },
+      "thought": "A plan is a promise to your future self.",
+      "lesson": {
+        "intro": "The service plan:",
+        "points": [
+          "Define: one specific outcome ('10 bags of trash cleared from the park corner').",
+          "Resources: people, time, gloves/bin bags, permission if needed (municipal park → inform them).",
+          "Safety & scale: no hazardous waste handling for kids, no going alone to isolated spots."
+        ]
+      },
+      "activity": "Draft your plan and recruit one helper. Schedule it within the next week.",
+      "quiz": [
+        {
+          "q": "A good service plan includes",
+          "options": ["Specific outcome, resources, safety limits", "Only good feelings", "Nothing written"],
+          "answer": 0,
+          "why": "Specifics convert intention into completed action."
+        }
+      ],
+      "closing": "Planner! Tomorrow: cleanliness drives."
+    },
+    {
+      "day": 197,
+      "stage": 4,
+      "title": "Cleanliness Drives",
+      "minutes": 12,
+      "welcome": "Clean surroundings are the most visible form of community care. Today: the drive method.",
+      "habit": { "text": "Join or start a small cleanup: one spot near your home,30 minutes, with gloves and a bag.", "minutes": 30 },
+      "thought": "Cleanliness isn't an event — it's a habit with many hands.",
+      "lesson": {
+        "intro": "Running a drive:",
+        "points": [
+          "Pick a spot, time and5–10 people; gloves and bags mandatory; segregate wet/dry afterwards.",
+          "Follow-up matters: one cleanup without maintenance fades in weeks — plan a weekly check.",
+          "Recognise helpers publicly — encouragement doubles participation next time."
+        ]
+      },
+      "activity": "Execute your cleanup. Photograph before/after (with helpers' permission). Write lessons learned.",
+      "quiz": [
+        {
+          "q": "After a cleanup drive the most important step is",
+          "options": ["A maintenance follow-up plan", "Nothing — it's done", "Posting only"],
+          "answer": 0,
+          "why": "Without follow-up, the spot returns to its old state within weeks."
+        }
+      ],
+      "closing": "Clean-hero! Tomorrow: helping elders and differently-abled."
+    },
+    {
+      "day": 198,
+      "stage": 4,
+      "title": "Helping Elders & Differently-Abled",
+      "minutes": 13,
+      "welcome": "A community's character shows in how it treats those who need support.",
+      "habit": { "text": "Help an elderly neighbour today: carry something, cross a road, or just sit and talk.", "minutes": 10 },
+      "thought": "Respect shown in small acts becomes the culture of a place.",
+      "lesson": {
+        "intro": "Thoughtful help:",
+        "points": [
+          "Ask before helping: 'Would you like a hand?' — dignity first; many prefer independence.",
+          "Differently-abled awareness: ramps, blind paths, sign language basics — design includes everyone.",
+          "Elder companionship: loneliness is a real health risk — conversation IS medicine."
+        ]
+      },
+      "activity": "Map accessibility in your area: one ramp present, one missing. Write where a ramp would help most.",
+      "quiz": [
+        {
+          "q": "Before helping someone with a disability you should",
+          "options": ["Ask what help they actually want", "Assume and grab", "Do nothing"],
+          "answer": 0,
+          "why": "Autonomy and dignity come first — needs differ person to person."
+        }
+      ],
+      "closing": "Thoughtful helper! Tomorrow: trees and green care."
+    },
+    {
+      "day": 199,
+      "stage": 4,
+      "title": "Trees & Green Care",
+      "minutes": 12,
+      "welcome": "Planting is easy; keeping alive is the real test. Today: green stewardship.",
+      "habit": { "text": "Water a tree near you (or plant one with family). Note its species if you can identify it.", "minutes": 8 },
+      "thought": "A tree planted is a promise to people you'll never meet.",
+      "lesson": {
+        "intro": "Green responsibility:",
+        "points": [
+          "Plant native species — they survive local climate with less water and support local birds.",
+          "Adopt, don't just plant: mark a date for watering in summer; survival rates jump with follow-up.",
+          "Protection: young saplings need guards — community watch prevents damage."
+        ]
+      },
+      "activity": "Adopt one tree: name it, water schedule, growth note monthly. One-year commitment written down.",
+      "quiz": [
+        {
+          "q": "Native tree species are preferred because",
+          "options": ["They suit local climate and support local wildlife", "They're rare", "They grow instantly"],
+          "answer": 0,
+          "why": "Adapted species survive better and sustain the local ecosystem."
+        }
+      ],
+      "closing": "Green keeper! Tomorrow: structured volunteering."
+    },
+    {
+      "day": 200,
+      "stage": 4,
+      "title": "Structured Volunteering",
+      "minutes": 13,
+      "welcome": "Day200! Today: joining organised service — NGOs, NCC, NSS and youth groups.",
+      "habit": { "text": "Research one volunteering organisation in your city: what they do, how to join, age rules.", "minutes": 10 },
+      "thought": "Structured service turns one good day into a habit with accountability.",
+      "lesson": {
+        "intro": "Where structured service lives:",
+        "points": [
+          "School/college: NSS units, NCC cadets, eco-clubs — supervised, certified, safe.",
+          "Community: NGOs (education, health, environment), blood donation drives, disaster response volunteers.",
+          "Rules of the road: parental consent for minors, never pay to volunteer, choose verified organisations."
+        ]
+      },
+      "activity": "List three organisations you could join this year. Compare: timing, work, verification.",
+      "quiz": [
+        {
+          "q": "A minor considering volunteering should first",
+          "options": ["Get parental consent and verify the organisation", "Pay the joining fee", "Go alone"],
+          "answer": 0,
+          "why": "Consent and verification protect both safety and the quality of service."
+        }
+      ],
+      "closing": "Volunteer-ready! Day200 — a century past Stage3's end. Tomorrow: Week 28 review."
+    },
+    {
+      "day": 201,
+      "stage": 4,
+      "title": "Week 28 Review",
+      "minutes": 13,
+      "welcome": "Service week done: mindset, planning, cleanups, elder care, trees, volunteering.",
+      "habit": { "text": "Review your7-day service streak: which act mattered most and why?", "minutes": 6 },
+      "thought": "Service reviewed becomes service repeated.",
+      "lesson": {
+        "intro": "Week 28 in one line:",
+        "points": [
+          "Plan specific acts, execute with safety, follow up — that's service that lasts.",
+          "Dignity-first help, native trees, verified organisations: care done right."
+        ]
+      },
+      "activity": "Set one ongoing service commitment for the next month: what, how often, with whom.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 28?",
+          "options": ["Community service", "Traffic signals", "Constitution"],
+          "answer": 0,
+          "why": "Week 28 was the service block."
+        }
+      ],
+      "closing": "Week 29: responsibility in action — channels and change."
+    },
+    {
+      "day": 202,
+      "stage": 4,
+      "title": "Civic Responsibility Basics",
+      "minutes": 13,
+      "welcome": "Week 29: responsibility. Rights came in Stage3; today's the other side of that coin.",
+      "habit": { "text": "Note one civic duty you can do this week: voting awareness, cleanliness, following rules.", "minutes": 3 },
+      "thought": "Rights without responsibilities are borrowed things.",
+      "lesson": {
+        "intro": "Responsibilities in practice:",
+        "points": [
+          "Follow rules you want others to follow: traffic, queues, noise limits — you ARE the community's standard.",
+          "Pay attention to public property: seats, taps, park benches — maintenance starts with users.",
+          "Stay informed and participate: local meetings, school SMCs, feedback when invited."
+        ]
+      },
+      "activity": "Do a 'responsibility audit' of your week: where did you uphold the standard, where did you slip?",
+      "quiz": [
+        {
+          "q": "Civic responsibility means",
+          "options": ["Upholding the standards you expect from others", "Only paying taxes", "Only voting"],
+          "answer": 0,
+          "why": "Responsibility is daily conduct — rules, care, participation."
+        }
+      ],
+      "closing": "Responsible citizen! Tomorrow: the right office for the right problem."
+    },
+    {
+      "day": 203,
+      "stage": 4,
+      "title": "The Right Office for the Right Problem",
+      "minutes": 13,
+      "welcome": "Complaints go nowhere when they go to the wrong desk. Today: the channel map.",
+      "habit": { "text": "Find one real local problem and identify the exact office responsible — write the address/helpline.", "minutes": 8 },
+      "thought": "Complaining is noise; routing is method.",
+      "lesson": {
+        "intro": "Who handles what:",
+        "points": [
+          "Municipality/panchayat: garbage, roads, streetlights, water supply, drainage.",
+          "Police (100/112): crime, traffic violations, lost persons, emergencies. Electricity board: outages, meter issues.",
+          "Consumer helpline (1915): goods/services complaints; Cyber crime (1930): online fraud."
+        ]
+      },
+      "activity": "Make a 'who to call' card for your area with three real numbers/addresses — verify each.",
+      "quiz": [
+        {
+          "q": "A broken streetlight near your home should be reported to",
+          "options": ["The municipality", "The school", "A news channel"],
+          "answer": 0,
+          "why": "Streetlights are civic infrastructure — municipal domain (with electricity board where applicable)."
+        }
+      ],
+      "closing": "Channel-smart! Tomorrow: writing effective representations."
+    },
+    {
+      "day": 204,
+      "stage": 4,
+      "title": "Writing an Effective Representation",
+      "minutes": 14,
+      "welcome": "A written request to an official — the civic skill that gets things done.",
+      "habit": { "text": "Draft a one-paragraph request: the issue, location, impact, and what you ask for.", "minutes": 10 },
+      "thought": "Pen, properly aimed, outlasts shouting.",
+      "lesson": {
+        "intro": "Representation structure:",
+        "points": [
+          "To (office/person), from (your details), date — then subject line: clear and specific.",
+          "Body: facts first (what, where, when, impact), then the specific request, politely.",
+          "Keep a copy; follow up after a reasonable period; escalate in writing if no response."
+        ]
+      },
+      "activity": "Write a real representation (with family): a genuine local issue to the right office. Send or deliver it.",
+      "quiz": [
+        {
+          "q": "An effective representation opens with",
+          "options": ["A clear subject and the facts", "An emotional complaint", "A threat"],
+          "answer": 0,
+          "why": "Officials act on specifics; emotion without facts slows everything."
+        }
+      ],
+      "closing": "Representative! Tomorrow: your rights as a consumer."
+    },
+    {
+      "day": 205,
+      "stage": 4,
+      "title": "Your Rights as a Consumer",
+      "minutes": 13,
+      "welcome": "Every purchase is a right. Today: Consumer Protection basics for daily life.",
+      "habit": { "text": "Check one receipt today: price, date, item — notice what a valid proof of purchase contains.", "minutes": 3 },
+      "thought": "An informed consumer is an honest market's best customer.",
+      "lesson": {
+        "intro": "Consumer rights essentials:",
+        "points": [
+          "Key rights: safety, information (correct price/quality), choice, redressal — from Consumer Protection Act.",
+          "Keep proof: bills, prescriptions, warranties — without paper, complaints get weak.",
+          "Redressal path: seller first → consumer forum (e-complaints possible) → helpline1915."
+        ]
+      },
+      "activity": "Audit one recent purchase: did you get a bill? Was the MRP visible? What would you check next time?",
+      "quiz": [
+        {
+          "q": "The first step in a consumer complaint is",
+          "options": ["Approach the seller with proof of purchase", "Post online angrily", "Ignore it"],
+          "answer": 0,
+          "why": "Direct redressal with bills is fastest; escalation follows if unresolved."
+        }
+      ],
+      "closing": "Smart consumer! Tomorrow: digital citizenship in your community."
+    },
+    {
+      "day": 206,
+      "stage": 4,
+      "title": "Digital Citizenship Locally",
+      "minutes": 13,
+      "welcome": "Week22 covered digital safety for YOU. Today: your town's WhatsApp groups and rumors.",
+      "habit": { "text": "In one local group: verify one forwarded claim before believing or sharing it today.", "minutes": 6 },
+      "thought": "A rumor in a town group spreads faster than a correction ever will — be the correction.",
+      "lesson": {
+        "intro": "Local digital citizenship:",
+        "points": [
+          "Community groups amplify both news and panic — your verification habit protects everyone.",
+          "Before sharing local claims: check source, date, and whether an official account confirmed it.",
+          "Positive use: use groups to spread verified information (event dates, helplines, lost-and-found)."
+        ]
+      },
+      "activity": "Find one rumor in local circulation. Fact-check it and draft a polite correction with sources.",
+      "quiz": [
+        {
+          "q": "A local WhatsApp forward claims 'road closed tomorrow'. First you",
+          "options": ["Verify via official/municipal source before sharing", "Forward to all groups", "Assume it's true"],
+          "answer": 0,
+          "why": "Local rumors have real consequences — verification is civic duty online."
+        }
+      ],
+      "closing": "Digital citizen! Tomorrow: leading small community change."
+    },
+    {
+      "day": 207,
+      "stage": 4,
+      "title": "Leading Small Community Change",
+      "minutes": 14,
+      "welcome": "Today: the case study method — how ordinary people actually fix things around them.",
+      "habit": { "text": "Research one local success story: a park saved, a road fixed, a group formed. Note the steps.", "minutes": 10 },
+      "thought": "Change is rarely lightning — it's method with persistence.",
+      "lesson": {
+        "intro": "The change formula:",
+        "points": [
+          "Step1: precise problem statement. Step2: allies — find3–5 people who agree it matters.",
+          "Step3: proper channel (Day203) with written representation (Day204). Step4: follow-up schedule.",
+          "Step5: public acknowledgment of help received — gratitude keeps officials and allies engaged."
+        ]
+      },
+      "activity": "Write a one-page change plan for your top local issue using the five steps.",
+      "quiz": [
+        {
+          "q": "The first step in community change is",
+          "options": ["A precise problem statement", "A social media post war", "Blaming officials"],
+          "answer": 0,
+          "why": "Precision determines whether allies join and channels respond."
+        }
+      ],
+      "closing": "Change-lead! Tomorrow: Week 29 review."
+    },
+    {
+      "day": 208,
+      "stage": 4,
+      "title": "Week 29 Review",
+      "minutes": 13,
+      "welcome": "Responsibility week done: duties, channels, representations, consumer rights, digital citizenship, change plans.",
+      "habit": { "text": "Pick your change plan from Day207 and take its step1 this week: write the precise problem.", "minutes": 8 },
+      "thought": "Responsibility without method is frustration; method without responsibility is manipulation.",
+      "lesson": {
+        "intro": "Week 29 in one line:",
+        "points": [
+          "Know the offices, write properly, keep proof, verify online — then persistence completes the chain.",
+          "Consumer and citizen rights work when exercised with documents and patience."
+        ]
+      },
+      "activity": "Teach someone the channel map: which office handles which problem — two minutes, from memory.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 29?",
+          "options": ["Civic channels and representations", "Fire triangle", "Series puzzles"],
+          "answer": 0,
+          "why": "Week 29 was the responsibility-in-action block."
+        }
+      ],
+      "closing": "Week 30: your community project — putting it all together."
+    },
+    {
+      "day": 209,
+      "stage": 4,
+      "title": "Community Project: Choose & Plan",
+      "minutes": 14,
+      "welcome": "Week 30 begins your capstone: one real project for your community, planned by you.",
+      "habit": { "text": "Choose your project: one problem, one measurable goal, one month timeline. Write the brief.", "minutes": 10 },
+      "thought": "A small finished project beats a grand unfinished one.",
+      "lesson": {
+        "intro": "Project brief essentials:",
+        "points": [
+          "Problem: precise (Day207 style). Goal: measurable ('the corner stays clean for4 weeks').",
+          "Scope: small enough to finish with2–5 helpers in a month — resist inflation.",
+          "Roles: who does what; timeline: weekly milestones; success measure: defined before starting."
+        ]
+      },
+      "activity": "Draft the one-page project brief and get one ally's commitment. Both sign it.",
+      "quiz": [
+        {
+          "q": "A good project goal is",
+          "options": ["Small, measurable, time-bound", "Vague and huge", "Undefined"],
+          "answer": 0,
+          "why": "Finishability builds credibility for the next, bigger project."
+        }
+      ],
+      "closing": "Project on! Tomorrow: building the project team and timeline."
+    },
+    {
+      "day": 210,
+      "stage": 4,
+      "title": "Community Project: Team & Timeline",
+      "minutes": 14,
+      "welcome": "The plan needs hands and dates. Today: assembling both.",
+      "habit": { "text": "Assign roles to your team members and fix the weekly milestone dates on a shared chart.", "minutes": 8 },
+      "thought": "Deadlines are promises made visible.",
+      "lesson": {
+        "intro": "Execution structure:",
+        "points": [
+          "Roles from Week20: coordinator, note-taker, timekeeper, challenger — adapted to the project.",
+          "Milestones: week1 = prep, week2 = main action, week3 = follow-up, week4 = review & report.",
+          "Contingency: rain, absence, permission delays — one backup plan per risk, written down."
+        ]
+      },
+      "activity": "Publish the team chart and milestone calendar to everyone involved. First milestone this week.",
+      "quiz": [
+        {
+          "q": "Project milestones should be",
+          "options": ["Weekly, visible, checkable", "Yearly only", "Kept secret"],
+          "answer": 0,
+          "why": "Frequent visible checkpoints keep momentum and catch slippage early."
+        }
+      ],
+      "closing": "Team assembled! Days211+ run the project, review results, then Stage 4 continues into deeper society study."
     }
   ]
 }
