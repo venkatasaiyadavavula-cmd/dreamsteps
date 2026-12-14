@@ -3600,6 +3600,1101 @@
         }
       ],
       "closing": "Half of Stage 3's first phase done! Days126–180 continue with teamwork, communication law and history awareness."
+    },
+    {
+      "day": 126,
+      "stage": 3,
+      "title": "History: Why Officers Study It",
+      "minutes": 13,
+      "welcome": "Week 18: freedom movement history — the story of how India became India.",
+      "habit": { "text": "Ask an elder about a freedom story from your region. Note the place and leader involved.", "minutes": 6 },
+      "thought": "A nation that forgets its past repeats its blind spots.",
+      "lesson": {
+        "intro": "Why history matters to you:",
+        "points": [
+          "History explains why laws, borders and communities are the way they are today.",
+          "National integration questions in exams come straight from this week.",
+          "Inspiration: the same courage you admire is the standard officers carry."
+        ]
+      },
+      "activity": "Make a personal 'history I already know' list — where the gaps are is your reading plan.",
+      "quiz": [
+        {
+          "q": "Studying history mainly helps an officer understand",
+          "options": ["Why society is structured as it is", "How to cook", "Where to travel"],
+          "answer": 0,
+          "why": "Present institutions and conflicts have historical roots."
+        }
+      ],
+      "closing": "History boots on! Tomorrow: ancient roots."
+    },
+    {
+      "day": 127,
+      "stage": 3,
+      "title": "Ancient Roots",
+      "minutes": 13,
+      "welcome": "Today: the civilization timeline in one page — Indus to the great empires.",
+      "habit": { "text": "Draw a timeline with5 milestones: Indus Valley, Mauryas, Guptas, Delhi Sultanate, Mughals.", "minutes": 6 },
+      "thought": "Civilizations are remembered by what they built and valued.",
+      "lesson": {
+        "intro": "The quick timeline:",
+        "points": [
+          "Indus Valley (Harappa, Mohenjo-daro): town planning, drainage —3300 BCE onwards.",
+          "Mauryas: Ashoka's empire and his rock edicts spread dhamma; Gupta age: science, maths, literature.",
+          "Trade, universities (Nalanda) and maritime links show India's old global connections."
+        ]
+      },
+      "activity": "Write one achievement from each era on cards. Shuffle and put them in correct order.",
+      "quiz": [
+        {
+          "q": "Ashoka's teachings were spread through",
+          "options": ["Rock and pillar edicts", "TV interviews", "Newspapers"],
+          "answer": 0,
+          "why": "The famous edicts were carved on rocks and pillars across the empire."
+        }
+      ],
+      "closing": "Timeline set! Tomorrow: medieval resilience."
+    },
+    {
+      "day": 128,
+      "stage": 3,
+      "title": "Medieval Resilience",
+      "minutes": 12,
+      "welcome": "Today: kingdoms, culture and movements that kept India's diversity alive.",
+      "habit": { "text": "Learn one fact about the Vijayanagara empire or the Marathas from a reliable source.", "minutes": 5 },
+      "thought": "Culture survives because people choose to carry it.",
+      "lesson": {
+        "intro": "Highlights:",
+        "points": [
+          "Vijayanagara (Hampi): southern power with brilliant architecture and trade.",
+          "Marathas: guerrilla leadership under Shivaji — strategy and administration combined.",
+          "Bhakti and Sufi movements: saints crossing language and religion — the roots of unity in diversity."
+        ]
+      },
+      "activity": "List three saints/movements and one message each that still matters today.",
+      "quiz": [
+        {
+          "q": "Hampi was the capital of the",
+          "options": ["Vijayanagara empire", "Maurya empire", "Mughal empire"],
+          "answer": 0,
+          "why": "Hampi in Karnataka was the Vijayanagara capital — now a UNESCO site."
+        }
+      ],
+      "closing": "Resilience learned! Tomorrow: colonial chapter."
+    },
+    {
+      "day": 129,
+      "stage": 3,
+      "title": "The Colonial Chapter",
+      "minutes": 13,
+      "welcome": "A hard part of history: how a trading company became a ruling power — and why people rose up.",
+      "habit": { "text": "Read about one economic impact of colonial rule (drain of wealth, de-industrialisation) in two lines.", "minutes": 5 },
+      "thought": "Studying injustice honestly is how a nation vaccinates against its return.",
+      "lesson": {
+        "intro": "The arc:",
+        "points": [
+          "East India Company: trade → battles (Plassey1757) → rule through subedars and taxes.",
+          "Exploitation: heavy taxation, destroyed artisan industries, repeated famines.",
+          "1857 revolt forced the Crown to take over — and awakened organized resistance."
+        ]
+      },
+      "activity": "Write a short note: 'Three ways colonial rule weakened India' with examples.",
+      "quiz": [
+        {
+          "q": "The Battle of Plassey (1757) led to",
+          "options": ["Company rule gaining political power in Bengal", "India's independence", "The Mughals expanding west"],
+          "answer": 0,
+          "why": "Plassey gave the Company revenue and political control over Bengal."
+        }
+      ],
+      "closing": "Chapter understood! Tomorrow: the great leaders."
+    },
+    {
+      "day": 130,
+      "stage": 3,
+      "title": "The Great Leaders",
+      "minutes": 14,
+      "welcome": "Today: the gallery of leaders — facts only, verified ones.",
+      "habit": { "text": "Pick one leader from this list and write their one greatest contribution in your own words.", "minutes": 5 },
+      "thought": "Leaders are ordinary people who refused to accept the unacceptable.",
+      "lesson": {
+        "intro": "Leaders and their core contribution:",
+        "points": [
+          "Gandhi: non-violent mass mobilisation — Quit India, Dandi March; Ambedkar: architect of the Constitution and champion of equality.",
+          "Nehru: nation-building and institutions; Patel: integration of princely states; Bose: armed resistance with INA.",
+          "Regional heroes too: Rani Laxmibai, Tipu Sultan, Alluri Sitarama Raju — every region has its own freedom story."
+        ]
+      },
+      "activity": "Create a leader card set: photo/sketch, years, one contribution, one quote you verified.",
+      "quiz": [
+        {
+          "q": "The architect of India's Constitution was",
+          "options": ["Dr. B.R. Ambedkar", "Jawaharlal Nehru", "Sardar Patel"],
+          "answer": 0,
+          "why": "Dr. Ambedkar chaired the Drafting Committee of the Constituent Assembly."
+        },
+        {
+          "q": "The Dandi March was against",
+          "options": ["The salt tax", "Land tax only", "Railway fares"],
+          "answer": 0,
+          "why": "1930: Gandhi marched to make salt, breaking the colonial salt law."
+        }
+      ],
+      "closing": "Leaders remembered! Tomorrow: the movements."
+    },
+    {
+      "day": 131,
+      "stage": 3,
+      "title": "The Movements",
+      "minutes": 13,
+      "welcome": "Leaders inspire; movements multiply them. Today: the great mass movements.",
+      "habit": { "text": "Read the sequence of one movement: date, method, outcome — in three lines.", "minutes": 5 },
+      "thought": "A movement is thousands of ordinary days of courage added up.",
+      "lesson": {
+        "intro": "The movement map:",
+        "points": [
+          "Non-Cooperation (1920–22): boycott of titles and institutions — withdrawn after Chauri Chaura.",
+          "Civil Disobedience (1930): salt law broken, widespread participation of women and farmers.",
+          "Quit India (1942): 'Do or die' — mass arrests pushed the final phase toward1947."
+        ]
+      },
+      "activity": "Draw a movement timeline: year → movement → method → outcome.",
+      "quiz": [
+        {
+          "q": "Quit India was launched in",
+          "options": ["1942", "1930", "1920"],
+          "answer": 0,
+          "why": "August1942: the Quit India movement demanding an end to British rule."
+        }
+      ],
+      "closing": "Movements mapped! Tomorrow: Week 18 review."
+    },
+    {
+      "day": 132,
+      "stage": 3,
+      "title": "Week 18 Review",
+      "minutes": 13,
+      "welcome": "History week done: ancient to independence in seven days.",
+      "habit": { "text": "Without notes, write the1857→1947 movement timeline. Check and correct.", "minutes": 7 },
+      "thought": "Dates are the skeleton; stories are the muscle — know both.",
+      "lesson": {
+        "intro": "Week 18 in one line:",
+        "points": [
+          "Ancient achievements, medieval resilience, colonial exploitation, leader-led movements.",
+          "History is not nostalgia — it's context for the officer's understanding of society."
+        ]
+      },
+      "activity": "Record a2-minute voice note: 'My region's freedom story' — facts you learned this week.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 18?",
+          "options": ["Freedom movements and leaders", "Percentages", "Phishing"],
+          "answer": 0,
+          "why": "Week 18 was the history block."
+        }
+      ],
+      "closing": "Week 19: elections — democracy's machinery."
+    },
+    {
+      "day": 133,
+      "stage": 3,
+      "title": "How Elections Work",
+      "minutes": 14,
+      "welcome": "Week 19: elections — the world's largest democratic exercise.",
+      "habit": { "text": "Find out the next election date in your state (verify via ECI site) and note it.", "minutes": 4 },
+      "thought": "A vote is a voice with a machine attached.",
+      "lesson": {
+        "intro": "The election machinery:",
+        "points": [
+          "Election Commission of India (ECI) conducts polls — independent constitutional body.",
+          "Process: notification → nominations → campaigning → voting (EVM + VVPAT slip check) → counting.",
+          "Model Code of Conduct: rules parties must follow during campaigning — fairness built in."
+        ]
+      },
+      "activity": "Walk through a mock polling: ID check → ink → vote → VVPAT glance. Explain each step aloud.",
+      "quiz": [
+        {
+          "q": "Who conducts elections in India?",
+          "options": ["Election Commission of India", "The Supreme Court", "The Army"],
+          "answer": 0,
+          "why": "ECI is the constitutional authority for polls at all levels."
+        }
+      ],
+      "closing": "Polling pro! Tomorrow: voters and rolls."
+    },
+    {
+      "day": 134,
+      "stage": 3,
+      "title": "Voters & Electoral Rolls",
+      "minutes": 12,
+      "welcome": "Who votes, how they're listed, and why the list matters.",
+      "habit": { "text": "Check if your family members are on the voter list (ECI's Voter Helpline app — with family help).", "minutes": 6 },
+      "thought": "The right to vote is given at18; the duty to verify starts now.",
+      "lesson": {
+        "intro": "Voter fundamentals:",
+        "points": [
+          "Every citizen aged18+ has the right to vote (Article326) — registration is the first step.",
+          "Electoral rolls are updated continuously: additions, deletions, corrections.",
+          "Voter ID (EPIC) is proof of registration — but registration, not the card, is the right."
+        ]
+      },
+      "activity": "Make a family voter checklist: names, EPIC numbers stored safely (not photographed publicly).",
+      "quiz": [
+        {
+          "q": "Voting age in India is",
+          "options": ["18 years", "21 years", "25 years"],
+          "answer": 0,
+          "why": "The61st Amendment lowered it from21 to18 in1989."
+        }
+      ],
+      "closing": "Roll-aware! Tomorrow: the three pillars, deeper."
+    },
+    {
+      "day": 135,
+      "stage": 3,
+      "title": "Three Pillars, Deeper",
+      "minutes": 13,
+      "welcome": "Day99 touched courts. Today: the full architecture of the state.",
+      "habit": { "text": "Take any news about a new law: identify who proposed it, who passed it, who enforces it.", "minutes": 4 },
+      "thought": "Separation of powers is a system of brakes that keeps speed safe.",
+      "lesson": {
+        "intro": "The architecture:",
+        "points": [
+          "Legislature (Parliament: Lok Sabha + Rajya Sabha): makes laws.",
+          "Executive (President, PM, Council, ministries, civil services including police): implements laws.",
+          "Judiciary (Supreme → High → District): interprets laws — and can strike down unconstitutional ones."
+        ]
+      },
+      "activity": "Pick a law you know (Right to Education, RTI) and trace its path through the three pillars.",
+      "quiz": [
+        {
+          "q": "Which pillar makes laws?",
+          "options": ["Legislature", "Executive", "Judiciary"],
+          "answer": 0,
+          "why": "Parliament is the law-making body."
+        },
+        {
+          "q": "Police belong to which pillar?",
+          "options": ["Executive", "Legislature", "Judiciary"],
+          "answer": 0,
+          "why": "Police implement and enforce laws — part of the executive."
+        }
+      ],
+      "closing": "Architecture clear! Tomorrow: local bodies elections."
+    },
+    {
+      "day": 136,
+      "stage": 3,
+      "title": "Local Bodies: Democracy at Doorstep",
+      "minutes": 13,
+      "welcome": "Week 14 visited panchayats as governance. Today: their democratic elections.",
+      "habit": { "text": "Find out if your area's panchayat/municipality elections happened recently. Note the year.", "minutes": 4 },
+      "thought": "Nations are only as strong as their villages' decisions.",
+      "lesson": {
+        "intro": "Local democracy:",
+        "points": [
+          "73rd Amendment (1992): three-tier panchayats — village, block, district — with reserved seats.",
+          "Municipalities (74th Amendment): towns and cities — mayors and ward members.",
+          "Direct elections, fixed terms, reservation for SC/ST/Women — democracy's deepest layer."
+        ]
+      },
+      "activity": "Draw the three-tier panchayat structure with one function at each level.",
+      "quiz": [
+        {
+          "q": "Panchayati Raj was strengthened by which amendment?",
+          "options": ["73rd Amendment", "1st Amendment", "44th Amendment"],
+          "answer": 0,
+          "why": "The73rd (1992) gave constitutional status to panchayats."
+        }
+      ],
+      "closing": "Doorstep democracy learned! Tomorrow: reading parties and manifestos."
+    },
+    {
+      "day": 137,
+      "stage": 3,
+      "title": "Parties & Manifestos: Reading Critically",
+      "minutes": 13,
+      "welcome": "Elections offer choices. Today: how to evaluate them without losing friendships.",
+      "habit": { "text": "Read one party's manifesto headline promises. Write two promises you can verify were kept.", "minutes": 7 },
+      "thought": "A citizen's job is to check promises — a voter's power is in the check.",
+      "lesson": {
+        "intro": "Critical reading:",
+        "points": [
+          "Manifesto = promised destination; policies and budgets are the actual road.",
+          "Ask: is it specific? Funded? Timed? — vague promises can't be measured.",
+          "As aspirants: stay politically neutral IN SERVICE — opinions belong to citizens, duty belongs to the uniform."
+        ]
+      },
+      "activity": "Fact-check one past promise using official sources. Note: delivered, partially, not.",
+      "quiz": [
+        {
+          "q": "A good manifesto promise is",
+          "options": ["Specific, funded and time-bound", "Emotionally catchy only", "Impossible to verify"],
+          "answer": 0,
+          "why": "Measurable promises can be held accountable."
+        }
+      ],
+      "closing": "Critical voter! Tomorrow: India in the world."
+    },
+    {
+      "day": 138,
+      "stage": 3,
+      "title": "India in the World",
+      "minutes": 13,
+      "welcome": "Today: India's neighbourhood and global position — the foreign affairs basics.",
+      "habit": { "text": "Name all India's neighbours on a blank map. Check against an atlas afterwards.", "minutes": 6 },
+      "thought": "Good fences make good neighbours; good diplomacy makes better ones.",
+      "lesson": {
+        "intro": "World position essentials:",
+        "points": [
+          "7 neighbours: Pakistan, China, Nepal, Bhutan, Bangladesh, Myanmar, Sri Lanka (+ Maldives nearby).",
+          "India in the UN, G20, BRICS, Quad, SAARC — multiple circles of engagement.",
+          "Non-alignment heritage: friendship with all, alignment with peace — verify current positions from MEA sources."
+        ]
+      },
+      "activity": "Draw the neighbour ring around India with capitals. Quiz a family member.",
+      "quiz": [
+        {
+          "q": "Which of these is NOT a land neighbour of India?",
+          "options": ["Maldives", "Nepal", "Myanmar"],
+          "answer": 0,
+          "why": "Maldives is an island nation to the south — no land border."
+        }
+      ],
+      "closing": "World-aware! Tomorrow: Week 19 review."
+    },
+    {
+      "day": 139,
+      "stage": 3,
+      "title": "Week 19 Review",
+      "minutes": 13,
+      "welcome": "Democracy machinery week done: elections, voters, pillars, local bodies, manifestos, world position.",
+      "habit": { "text": "Explain the election process end-to-end to family in2 minutes — every stage.", "minutes": 6 },
+      "thought": "Understanding the machine is how you prepare to guard it.",
+      "lesson": {
+        "intro": "Week 19 in one line:",
+        "points": [
+          "ECI runs polls;18+ votes; three pillars separate power; panchayats bring democracy home.",
+          "Manifestos need checking; neighbours and global groups shape foreign policy."
+        ]
+      },
+      "activity": "Draw one diagram: citizen → vote → representative → law → implementation → review.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 19?",
+          "options": ["Elections and three pillars", "Fire triangle", "Ancient history"],
+          "answer": 0,
+          "why": "Week 19 covered democracy's mechanics."
+        }
+      ],
+      "closing": "Week 20: teamwork — the aspirant's squad."
+    },
+    {
+      "day": 140,
+      "stage": 3,
+      "title": "Study Squads: Forming Groups",
+      "minutes": 12,
+      "welcome": "Week 20: teamwork. Police work is never solo — and neither is great preparation.",
+      "habit": { "text": "Identify2–3 serious aspirants around you. Propose a weekly study squad meet.", "minutes": 4 },
+      "thought": "Iron sharpens iron — but only when the iron is willing.",
+      "lesson": {
+        "intro": "How to build a squad that works:",
+        "points": [
+          "Small (3–5 people), similar commitment level, clear purpose — not a social club.",
+          "Written agreement: meeting time, phone rules, what each person brings.",
+          "Rotate leadership so everyone learns to organize."
+        ]
+      },
+      "activity": "Draft a one-page squad charter: time, place, roles, exit clause for non-attendance.",
+      "quiz": [
+        {
+          "q": "The ideal study squad size is",
+          "options": ["3–5 committed people", "30 people", "1 person always"],
+          "answer": 0,
+          "why": "Small enough to speak, big enough to debate."
+        }
+      ],
+      "closing": "Squad forming! Tomorrow: peer teaching."
+    },
+    {
+      "day": 141,
+      "stage": 3,
+      "title": "Peer Teaching",
+      "minutes": 12,
+      "welcome": "The fastest way to master a topic: teach it. Today: making that systematic.",
+      "habit": { "text": "Teach one topic you learned this week to a squad member or family member —10 minutes.", "minutes": 10 },
+      "thought": "If you can't explain it simply, you don't know it yet.",
+      "lesson": {
+        "intro": "Peer teaching method:",
+        "points": [
+          "Prepare: structure the topic in3 points before teaching.",
+          "Invite questions — their confusion reveals your gaps.",
+          "Debrief: what did teaching reveal about YOUR understanding? Fill it."
+        ]
+      },
+      "activity": "Swap teaching slots in the squad: each member teaches one topic weekly.",
+      "quiz": [
+        {
+          "q": "Teaching others primarily helps",
+          "options": ["The teacher's own understanding", "Only the listener", "Nobody"],
+          "answer": 0,
+          "why": "Explaining forces retrieval and structure — the deepest form of study."
+        }
+      ],
+      "closing": "Teacher mode! Tomorrow: handling disagreements."
+    },
+    {
+      "day": 142,
+      "stage": 3,
+      "title": "Disagreement Without Drama",
+      "minutes": 13,
+      "welcome": "Squads argue. Today: the police way — calm, factual, respectful.",
+      "habit": { "text": "Next disagreement today: state the other side's view fairly BEFORE your own counter.", "minutes": 3 },
+      "thought": "You can lose an argument and win respect — that's officer material.",
+      "lesson": {
+        "intro": "Structured disagreement:",
+        "points": [
+          "Person ≠ idea: attack the argument, never the person.",
+          "Steel-man first: 'You're saying X because Y — correct?' then respond.",
+          "If heated: pause and table it. Time cools more than arguments do."
+        ]
+      },
+      "activity": "In your squad, take a topic you disagree on and run a5-minute structured debate with these rules.",
+      "quiz": [
+        {
+          "q": "In healthy disagreement you should",
+          "options": ["Attack ideas, not people", "Attack the person", "Never disagree"],
+          "answer": 0,
+          "why": "Ideas are debatable; dignity is not."
+        }
+      ],
+      "closing": "Diplomat! Tomorrow: team roles."
+    },
+    {
+      "day": 143,
+      "stage": 3,
+      "title": "Team Roles That Work",
+      "minutes": 12,
+      "welcome": "Every successful squad has unspoken structure. Today: making it explicit.",
+      "habit": { "text": "In your squad, assign roles for this week: coordinator, note-taker, timekeeper, challenger. Rotate.", "minutes": 4 },
+      "thought": "Roles don't limit talent — they focus it.",
+      "lesson": {
+        "intro": "The four roles:",
+        "points": [
+          "Coordinator: keeps agenda and flow; note-taker: captures decisions and action items.",
+          "Timekeeper: guards the clock; challenger: plays devil's advocate against weak logic.",
+          "Rotate weekly — each role builds a different officer skill."
+        ]
+      },
+      "activity": "Run one squad session with explicit roles. Debrief: which role was hardest? Why?",
+      "quiz": [
+        {
+          "q": "The 'challenger' role in a team is to",
+          "options": ["Test ideas with tough questions", "Argue with people", "Stay silent"],
+          "answer": 0,
+          "why": "A designated challenger strengthens every conclusion."
+        }
+      ],
+      "closing": "Role-aware! Tomorrow: mentoring juniors."
+    },
+    {
+      "day": 144,
+      "stage": 3,
+      "title": "Mentoring Juniors",
+      "minutes": 13,
+      "welcome": "Today: giving back — mentoring a younger student in your goal.",
+      "habit": { "text": "Offer help to one junior student this week: a topic, a resource, or a study plan.", "minutes": 5 },
+      "thought": "The leader's real trophy is someone else's success.",
+      "lesson": {
+        "intro": "Mentoring basics:",
+        "points": [
+          "Listen first: their problem is not always your problem — diagnose before prescribing.",
+          "Small commitments: one topic, one week — consistency beats grand advice.",
+          "Model, don't preach: your own discipline is the strongest lesson you teach."
+        ]
+      },
+      "activity": "Write a one-page guide you'd give a beginner in your goal: 'First7 days on the path'.",
+      "quiz": [
+        {
+          "q": "Good mentoring starts with",
+          "options": ["Listening and diagnosing the real need", "Long speeches", "Comparing marks"],
+          "answer": 0,
+          "why": "Prescription without diagnosis is noise."
+        }
+      ],
+      "closing": "Mentor born! Tomorrow: healthy competition."
+    },
+    {
+      "day": 145,
+      "stage": 3,
+      "title": "Healthy Competition",
+      "minutes": 12,
+      "welcome": "Marks, mocks, ranks — competition is everywhere. Today: keeping it healthy.",
+      "habit": { "text": "Compare your mock score to YOUR last mock — not to anyone else's. Note the delta.", "minutes": 3 },
+      "thought": "The only sustainable race is the one against yesterday's you.",
+      "lesson": {
+        "intro": "Competition done right:",
+        "points": [
+          "Benchmark: your previous performance — improvement is the only honest scoreboard.",
+          "Squad success is shared: a friend's selection opens the door for your network too.",
+          "Red flags: cheating, sabotage, constant comparison — address them early and honestly."
+        ]
+      },
+      "activity": "Create your personal leaderboard: last5 mock scores as a line. Aim to raise the next point.",
+      "quiz": [
+        {
+          "q": "The healthiest benchmark for progress is",
+          "options": ["Your own past scores", "A topper's score", "Nobody's score"],
+          "answer": 0,
+          "why": "Self-comparison measures real growth; others measure only different circumstances."
+        }
+      ],
+      "closing": "Fair competitor! Tomorrow: Week 20 review."
+    },
+    {
+      "day": 146,
+      "stage": 3,
+      "title": "Week 20 Review",
+      "minutes": 13,
+      "welcome": "Teamwork week done: squads, teaching, disagreement, roles, mentoring, competition.",
+      "habit": { "text": "Hold a squad retro: what worked this week, what to change, one action each.", "minutes": 8 },
+      "thought": "Teams improve the way people do — deliberately.",
+      "lesson": {
+        "intro": "Week 20 in one line:",
+        "points": [
+          "Build small committed squads; teach to learn; disagree with respect.",
+          "Rotate roles, mentor juniors, compete with your past self."
+        ]
+      },
+      "activity": "Write your personal team philosophy in3 sentences — how you'll lead and follow.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 20?",
+          "options": ["Squads and healthy competition", "Percentages", "Constitution history"],
+          "answer": 0,
+          "why": "Week 20 was the teamwork block."
+        }
+      ],
+      "closing": "Week 21: first aid — an officer's life-saving toolkit."
+    },
+    {
+      "day": 147,
+      "stage": 3,
+      "title": "First-Aid Mindset: Scene Safety",
+      "minutes": 13,
+      "welcome": "Week 21: emergency response. Lesson zero: don't become the second victim.",
+      "habit": { "text": "Identify the safest approach to a hazard at home or school — explain why to someone.", "minutes": 4 },
+      "thought": "A responder who becomes a patient helps nobody.",
+      "lesson": {
+        "intro": "The responder's rulebook:",
+        "points": [
+          "Scene first: check traffic, fire, electricity, crowd — safety before assistance.",
+          "Call early: activate112 while starting help — parallel, not sequential.",
+          "No heroics: beyond your training, stabilise and wait — courage includes knowing limits."
+        ]
+      },
+      "activity": "Practise the scan: look left-right-up-down at any busy spot and name three hazards aloud.",
+      "quiz": [
+        {
+          "q": "Before helping at an accident scene you must first",
+          "options": ["Check the scene is safe for you", "Move everyone immediately", "Take a photo"],
+          "answer": 0,
+          "why": "Scene safety prevents secondary casualties — including you."
+        }
+      ],
+      "closing": "Safety-first responder! Tomorrow: the response sequence."
+    },
+    {
+      "day": 148,
+      "stage": 3,
+      "title": "The Response Sequence",
+      "minutes": 13,
+      "welcome": "Today: the order of checks when someone is unconscious or hurt.",
+      "habit": { "text": "Memorise the sequence and recite it thrice: Danger → Response → Airway → Breathing → Circulation.", "minutes": 3 },
+      "thought": "In emergencies, memory fails — only rehearsal survives.",
+      "lesson": {
+        "intro": "The check order (simplified):",
+        "points": [
+          "Danger (scene) → Response (talk, gentle tap — are they awake?) → Airway (tilt head gently, clear mouth).",
+          "Breathing: look, listen, feel for up to10 seconds → Circulation: press hard on heavy bleeding immediately.",
+          "If not breathing normally: shout for help, start CPR if trained, wait for112 team."
+        ]
+      },
+      "activity": "Walk the sequence on a teddy bear or pillow: narrate each step as you do it. Three times.",
+      "quiz": [
+        {
+          "q": "After ensuring scene safety and finding the person unresponsive, the next step is",
+          "options": ["Check response (talk/shout)", "Give water", "Move them outside"],
+          "answer": 0,
+          "why": "Checking responsiveness determines everything that follows."
+        }
+      ],
+      "closing": "Sequence memorised! Tomorrow: bleeding control."
+    },
+    {
+      "day": 149,
+      "stage": 3,
+      "title": "Bleeding Control",
+      "minutes": 13,
+      "welcome": "Today: the most immediately life-saving skill — stopping heavy bleeding.",
+      "habit": { "text": "Practise a firm pressure technique on your own arm (no wound) — find the pressure point feel.", "minutes": 3 },
+      "thought": "Time is blood — every second of delay costs.",
+      "lesson": {
+        "intro": "Control steps (major bleeding):",
+        "points": [
+          "Direct pressure: clean cloth or dressing, push HARD over the wound for at least10 minutes.",
+          "Elevate the limb above heart level while pressing; add more layers if soaked — don't remove the first.",
+          "Deep or uncontrolled bleeding: apply firm pressure, keep person still, wait for112 — tourniquets only if trained."
+        ]
+      },
+      "activity": "Time a real practice: hold firm pressure on a folded cloth for10 minutes — record hand fatigue and technique.",
+      "quiz": [
+        {
+          "q": "When a dressing soaks through with blood you should",
+          "options": ["Add another layer on top", "Remove and check the wound", "Stop pressing"],
+          "answer": 0,
+          "why": "Removing breaks the clot forming underneath — keep pressure constant."
+        }
+      ],
+      "closing": "Life-saver skill! Tomorrow: fractures and immobilisation."
+    },
+    {
+      "day": 150,
+      "stage": 3,
+      "title": "Fractures: Don't Move, Immobilise",
+      "minutes": 12,
+      "welcome": "Today: broken bones — the golden rule is doing less, not more.",
+      "habit": { "text": "Learn the signs: deformity, swelling, pain on movement, inability to use — recite from memory.", "minutes": 3 },
+      "thought": "The best fracture device is your refusal to move it.",
+      "lesson": {
+        "intro": "Fracture first aid:",
+        "points": [
+          "Suspected fracture: don't straighten, don't test — immobilise in the position found with a splint or sling.",
+          "Support the limb, elevate slightly if possible, apply cold pack wrapped in cloth for swelling.",
+          "Open fracture (bone visible): cover with clean cloth, do NOT press the bone — call112 immediately."
+        ]
+      },
+      "activity": "Practise a sling with a scarf: support an arm at90°, tie comfortably, check fingers for colour.",
+      "quiz": [
+        {
+          "q": "For a suspected fracture you should",
+          "options": ["Immobilise as-is and call help", "Straighten it to check", "Massage the area"],
+          "answer": 0,
+          "why": "Movement risks nerve and vessel damage — immobilise and escalate."
+        }
+      ],
+      "closing": "Bone-guardian! Tomorrow: heat emergencies."
+    },
+    {
+      "day": 151,
+      "stage": 3,
+      "title": "Heat Emergencies",
+      "minutes": 13,
+      "welcome": "In India's summers and during outdoor duty, heat is a real threat. Today: recognition and response.",
+      "habit": { "text": "Check today's heat conditions and plan your water intake for tomorrow accordingly.", "minutes": 3 },
+      "thought": "Hydration is the uniform's most worn-out component — replace it daily.",
+      "lesson": {
+        "intro": "From cramps to heatstroke:",
+        "points": [
+          "Heat exhaustion signs: heavy sweating, weakness, dizziness, nausea → shade, water, cool cloth.",
+          "Heatstroke danger signs: hot dry skin, confusion, fainting → EMERGENCY: call112, cool aggressively.",
+          "Prevention: water before you're thirsty, avoid midday sun, electrolytes during heavy sweating."
+        ]
+      },
+      "activity": "Make a personal heat plan: water every hour in hot weather, shade breaks, warning signs on a card.",
+      "quiz": [
+        {
+          "q": "A person with confusion and hot dry skin in heat may have",
+          "options": ["Heatstroke — an emergency", "Just thirst", "A common cold"],
+          "answer": 0,
+          "why": "Heatstroke needs immediate cooling and112 — it's life-threatening."
+        }
+      ],
+      "closing": "Heat-wise! Tomorrow: making the emergency call."
+    },
+    {
+      "day": 152,
+      "stage": 3,
+      "title": "Making the Emergency Call",
+      "minutes": 12,
+      "welcome": "The call that saves lives has a structure. Today: mastering it.",
+      "habit": { "text": "Practise the call script aloud with family: no dialling, full structure, two rounds.", "minutes": 4 },
+      "thought": "Panicked calls waste minutes; practised calls save them.",
+      "lesson": {
+        "intro": "The112 call structure:",
+        "points": [
+          "First: WHAT happened (accident, fire, medical) → then WHERE: landmarks, house number, road names.",
+          "HOW MANY people and their condition; any dangers (fire, traffic, electrocution).",
+          "Stay on the line until the operator ends it; send someone to guide the ambulance if possible."
+        ]
+      },
+      "activity": "Run two mock calls with a family member as operator. Time them: under60 seconds each.",
+      "quiz": [
+        {
+          "q": "The first information an emergency operator needs is",
+          "options": ["What happened and where", "Your full biography", "Your opinion on the cause"],
+          "answer": 0,
+          "why": "Type and location determine the response dispatched."
+        }
+      ],
+      "closing": "Operator-ready! Tomorrow: Week 21 review."
+    },
+    {
+      "day": 153,
+      "stage": 3,
+      "title": "Week 21 Review",
+      "minutes": 13,
+      "welcome": "First-aid week done: scene safety, response sequence, bleeding, fractures, heat, calling112.",
+      "habit": { "text": "Run a family drill: walk the full sequence from scene check to call script in5 minutes.", "minutes": 7 },
+      "thought": "Skills you rehearsed once are facts; skills you rehearsed monthly are reflexes.",
+      "lesson": {
+        "intro": "Week 21 in one line:",
+        "points": [
+          "Safety first, then sequence: danger → response → airway → breathing → circulation.",
+          "Press hard on bleeding, immobilise fractures, cool heat casualties, call with structure."
+        ]
+      },
+      "activity": "Check your home first-aid kit against this week's needs. Add what's missing.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 21?",
+          "options": ["First aid and emergency calls", "Elections", "Number series"],
+          "answer": 0,
+          "why": "Week 21 was the emergency-response block."
+        },
+        {
+          "q": "For heavy bleeding the priority is",
+          "options": ["Firm direct pressure", "Giving a drink", "Massaging"],
+          "answer": 0,
+          "why": "Constant pressure stops blood loss — the first priority."
+        }
+      ],
+      "closing": "First responder certified (practice)! Week 22: digital literacy & cyber safety."
+    },
+    {
+      "day": 154,
+      "stage": 3,
+      "title": "Strong Passwords & PINs",
+      "minutes": 13,
+      "welcome": "Week 22: digital literacy. First: the lock on your digital door.",
+      "habit": { "text": "Create one strong passphrase today:3+ unrelated words + a number. Update your weakest account.", "minutes": 6 },
+      "thought": "Your password is the only key that opens thousands of rooms at once.",
+      "lesson": {
+        "intro": "Password science:",
+        "points": [
+          "Passphrases beat passwords: 'Mumbai-Tiger-47-Tea!' is long AND memorable.",
+          "Never reuse across accounts — one breach shouldn't open everything.",
+          "Enable two-factor wherever possible; never share OTPs (Day117 rule)."
+        ]
+      },
+      "activity": "Audit your accounts: list your5 most important, check which reuse passwords, upgrade two today.",
+      "quiz": [
+        {
+          "q": "The strongest password habit is",
+          "options": ["Unique passphrases + two-factor", "One password everywhere", "Password123"],
+          "answer": 0,
+          "why": "Length, uniqueness and a second factor together block most attacks."
+        }
+      ],
+      "closing": "Locked down! Tomorrow: spotting phishing."
+    },
+    {
+      "day": 155,
+      "stage": 3,
+      "title": "Spotting Phishing",
+      "minutes": 13,
+      "welcome": "Fake messages want your click, your data, or your money. Today: the spotting kit.",
+      "habit": { "text": "Examine the last promotional SMS/email you got: sender, links, urgency — verdict?", "minutes": 5 },
+      "thought": "Phishing works on hurry; your defence is a pause.",
+      "lesson": {
+        "intro": "The red flags:",
+        "points": [
+          "Urgency and fear: 'Account suspended in24 hours!' — real institutions don't panic you.",
+          "Wrong sender domain, misspellings, generic greetings ('Dear Customer').",
+          "Hover before you click: check the real link; when in doubt, open the official app/site yourself — never via the message."
+        ]
+      },
+      "activity": "Find3 phishing examples online (search 'phishing examples') and list their tells in your words.",
+      "quiz": [
+        {
+          "q": "An SMS says 'Your bank account will be blocked today — click this link now!' First you",
+          "options": ["Ignore and open your bank's official app to check", "Click fast to save the account", "Forward it to everyone"],
+          "answer": 0,
+          "why": "Urgency + link = classic phishing. Verify through official channels only."
+        }
+      ],
+      "closing": "Phish-spotter! Tomorrow: aspirant social media discipline."
+    },
+    {
+      "day": 156,
+      "stage": 3,
+      "title": "Social Media Discipline",
+      "minutes": 12,
+      "welcome": "Your posts today become your interview background check tomorrow. Today: posting with purpose.",
+      "habit": { "text": "Review your recent posts: would each survive a recruiter reading it? Archive one that wouldn't.", "minutes": 6 },
+      "thought": "Post as if the selection board is watching — because one day they might.",
+      "lesson": {
+        "intro": "Aspirant's social media rules:",
+        "points": [
+          "Debate with facts and respect — outrage screenshots age badly.",
+          "No fake news shares (Day103 rule) — your share is your endorsement.",
+          "Protect privacy: no ID cards, mark sheets or location-tagged home photos."
+        ]
+      },
+      "activity": "Do a30-minute profile cleanup: rename, archive, tighten privacy settings.",
+      "quiz": [
+        {
+          "q": "Sharing an unverified dramatic news post is risky because",
+          "options": ["It can be false and reflects on your judgment", "It uses data", "It's boring"],
+          "answer": 0,
+          "why": "Your feed is a public record of your decision-making."
+        }
+      ],
+      "closing": "Profile polished! Tomorrow: cyberbullying — both sides."
+    },
+    {
+      "day": 157,
+      "stage": 3,
+      "title": "Cyberbullying: Both Sides",
+      "minutes": 13,
+      "welcome": "Today: a difficult topic — hurting online, and being hurt online.",
+      "habit": { "text": "Think of someone who might feel excluded in an online group. Include them kindly today.", "minutes": 3 },
+      "thought": "The screen hides faces, not consequences.",
+      "lesson": {
+        "intro": "Both directions:",
+        "points": [
+          "Never do: pile-ons, morphed images, anonymous taunts — these cause real harm and have legal consequences under IT law.",
+          "If targeted: don't retaliate — screenshot evidence, block, report to platform, tell a trusted adult.",
+          "If you witness it: supporting the target (even a kind message) changes the whole group's climate."
+        ]
+      },
+      "activity": "Write your personal online conduct pledge in3 lines. Keep it where you scroll.",
+      "quiz": [
+        {
+          "q": "If you're being cyberbullied, the best first steps are",
+          "options": ["Screenshot, block, report, tell an adult", "Retaliate publicly", "Keep it secret forever"],
+          "answer": 0,
+          "why": "Evidence + escalation beats both silence and revenge."
+        }
+      ],
+      "closing": "Kind online! Tomorrow: online frauds deeper."
+    },
+    {
+      "day": 158,
+      "stage": 3,
+      "title": "Online Frauds: The Full Picture",
+      "minutes": 14,
+      "welcome": "Day117 covered money basics. Today: the digital fraud zoo — job offers, lottery, KYC, UPI.",
+      "habit": { "text": "Share today's lesson with a family member who uses UPI — together, check their safety settings.", "minutes": 8 },
+      "thought": "Fraud evolves; your awareness must evolve faster.",
+      "lesson": {
+        "intro": "The common species:",
+        "points": [
+          "Fake job offers: 'Pay registration fee' = scam. Real jobs never charge candidates.",
+          "KYC/SBI 'update' calls: banks never ask PIN/OTP on call — hang up and call the number on your card.",
+          "UPI collect requests: a request is NOT a payment — read the screen; approve only what YOU initiated.",
+          "If defrauded: report immediately on1930 (cybercrime) — speed matters for fund recovery."
+        ]
+      },
+      "activity": "Family UPI safety check: enable app lock, set limits, learn to distinguish collect vs pay requests.",
+      "quiz": [
+        {
+          "q": "A 'job offer' asks you to pay a registration fee first. You",
+          "options": ["Recognise it as a scam and report it", "Pay to secure the job", "Negotiate the fee down"],
+          "answer": 0,
+          "why": "Charging candidates upfront is the classic fake-job scam."
+        }
+      ],
+      "closing": "Fraud-proof! Tomorrow: your digital footprint."
+    },
+    {
+      "day": 159,
+      "stage": 3,
+      "title": "Your Digital Footprint",
+      "minutes": 13,
+      "welcome": "Everything online leaves a trail. Today: understanding yours and managing it.",
+      "habit": { "text": "Google your own name (and variations). Note what a stranger learns in30 seconds.", "minutes": 5 },
+      "thought": "You don't have one reputation — you have a search results page.",
+      "lesson": {
+        "intro": "Footprint management:",
+        "points": [
+          "Posts, comments, likes and tags form a timeline — old posts resurface in background checks.",
+          "Positive footprint: achievements, certificates, thoughtful content — build it deliberately.",
+          "Reduce risk: privacy settings, avoid oversharing locations, think before tagging others too."
+        ]
+      },
+      "activity": "Create a footprint action plan:3 things to keep,3 to remove,3 to start posting.",
+      "quiz": [
+        {
+          "q": "A digital footprint is",
+          "options": ["The trail of your online activity over time", "Your shoe size online", "A type of software"],
+          "answer": 0,
+          "why": "It accumulates from every post, click and search — and persists."
+        }
+      ],
+      "closing": "Footprint aware! Tomorrow: Week 22 review."
+    },
+    {
+      "day": 160,
+      "stage": 3,
+      "title": "Week 22 Review",
+      "minutes": 13,
+      "welcome": "Digital week done: passwords, phishing, discipline, bullying, frauds, footprint.",
+      "habit": { "text": "Complete one pending digital hygiene task from this week: settings, cleanup or family check.", "minutes": 10 },
+      "thought": "Digital safety is a habit, not a product you buy once.",
+      "lesson": {
+        "intro": "Week 22 in one line:",
+        "points": [
+          "Unique passphrases +2FA; pause before clicking; verify before sharing.",
+          "Conduct matters online; frauds share one anatomy — urgency; your footprint is permanent."
+        ]
+      },
+      "activity": "Run a mini 'cyber drill' with family: show one phishing sample and test their response.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 22?",
+          "options": ["Passwords and phishing", "Fractures", "Elections"],
+          "answer": 0,
+          "why": "Week 22 was the digital-literacy block."
+        }
+      ],
+      "closing": "Week 23: communication skills for exams and interviews."
+    },
+    {
+      "day": 161,
+      "stage": 3,
+      "title": "Descriptive Writing Structure",
+      "minutes": 13,
+      "welcome": "Week 23: communication. First: the backbone of every written answer — structure.",
+      "habit": { "text": "Take yesterday's topic and outline it: intro (2 lines), body (3 points), conclusion (2 lines).", "minutes": 6 },
+      "thought": "Structure is what makes a reader trust your words before finishing them.",
+      "lesson": {
+        "intro": "The reliable frame:",
+        "points": [
+          "Introduction: define the topic or state the issue in2 sentences — no throat-clearing.",
+          "Body:2–3 points, each with a one-line example or fact — one idea per paragraph.",
+          "Conclusion: a summary line plus a forward-looking or actionable close — never a new argument."
+        ]
+      },
+      "activity": "Write a150-word answer: 'Why is physical fitness important for a police officer?' using the frame.",
+      "quiz": [
+        {
+          "q": "The conclusion of a descriptive answer should",
+          "options": ["Summarise and close, not introduce new points", "Be two pages long", "Repeat the body word for word"],
+          "answer": 0,
+          "why": "New arguments in conclusions signal missing structure."
+        }
+      ],
+      "closing": "Backbone built! Tomorrow: letters and applications."
+    },
+    {
+      "day": 162,
+      "stage": 3,
+      "title": "Letters & Applications",
+      "minutes": 13,
+      "welcome": "Today: formal writing — the formats that still carry real weight.",
+      "habit": { "text": "Write a formal application: leave request to your principal/manager — full format, one page.", "minutes": 10 },
+      "thought": "Format is respect made visible.",
+      "lesson": {
+        "intro": "Formal letter essentials:",
+        "points": [
+          "Layout: sender's address → date → receiver's designation/address → subject line → salutation → body → complimentary close → signature.",
+          "Subject: one clear line. Body: purpose in the first paragraph, details in the second, request in the third.",
+          "Tone: polite, factual, no emotion dumps — and always proofread once."
+        ]
+      },
+      "activity": "Write two letters: (1) leave application, (2) complaint about a civic issue to the municipality.",
+      "quiz": [
+        {
+          "q": "A formal letter's subject line should be",
+          "options": ["One clear line stating the purpose", "A poem", "Your full life story"],
+          "answer": 0,
+          "why": "The subject lets the reader route and prioritise instantly."
+        }
+      ],
+      "closing": "Letter-ready! Tomorrow: essay flow."
+    },
+    {
+      "day": 163,
+      "stage": 3,
+      "title": "Essay Flow & Examples",
+      "minutes": 13,
+      "welcome": "Essays test thinking depth. Today: making yours flow.",
+      "habit": { "text": "Write a300-word essay: 'Discipline: the bridge between goals and achievement.' Use3 sections.", "minutes": 15 },
+      "thought": "An essay is a walk you take the reader on — never a jump.",
+      "lesson": {
+        "intro": "Essay craft:",
+        "points": [
+          "Opening hook: a question, fact or short anecdote — then your thesis in one line.",
+          "Sections with sub-headings: argument → example → link back to thesis.",
+          "Language: simple and precise beats fancy and vague. One strong example > three weak ones.",
+          "Ending: return to the opening image or idea — the loop closes, reader feels complete."
+        ]
+      },
+      "activity": "Rewrite your essay's opening three times — keep the sharpest. Read all aloud.",
+      "quiz": [
+        {
+          "q": "The best essay examples are",
+          "options": ["Specific and relevant to the thesis", "Random famous quotes only", "Personal anecdotes unrelated to topic"],
+          "answer": 0,
+          "why": "Examples earn their place by proving your point."
+        }
+      ],
+      "closing": "Flowing writer! Tomorrow: oral answers."
+    },
+    {
+      "day": 164,
+      "stage": 3,
+      "title": "Oral Answers: Clarity & Brevity",
+      "minutes": 13,
+      "welcome": "Interviews reward the speaker who respects time. Today: speaking in shapes.",
+      "habit": { "text": "Answer three common interview questions aloud in under60 seconds each: intro, strength, goal.", "minutes": 6 },
+      "thought": "Brevity is the soul of an interview answer.",
+      "lesson": {
+        "intro": "The answer shape:",
+        "points": [
+          "Structure: direct answer first (1 line) → two supporting points → one example → stop.",
+          "Signpost words: 'First… Second… Therefore…' — helps the listener and your own brain.",
+          "Pace: pause instead of 'um'; eye contact with all panel members; calm ending — silence after your point is strength."
+        ]
+      },
+      "activity": "Record3 answers. Playback: count filler words. Redo until under2 per answer.",
+      "quiz": [
+        {
+          "q": "An interview answer should start with",
+          "options": ["The direct answer to the question", "A long unrelated story", "An apology"],
+          "answer": 0,
+          "why": "Directness signals clarity; panels hear hundreds of answers — respect their time."
+        }
+      ],
+      "closing": "Speaker sharp! Tomorrow: Week 23 checkpoint."
+    },
+    {
+      "day": 165,
+      "stage": 3,
+      "title": "Week 23 Checkpoint",
+      "minutes": 14,
+      "welcome": "Communication mini-block done — and a checkpoint on Stage 3's final stretch.",
+      "habit": { "text": "Take a30-minute mixed revision: Week 18–23 topics. Score yourself out of15.", "minutes": 30 },
+      "thought": "Checkpoints are mirrors, not verdicts.",
+      "lesson": {
+        "intro": "Where you stand:",
+        "points": [
+          "Days126–165 covered: history, democracy mechanics, teamwork, first aid, digital literacy, communication.",
+          "Days166–180 close Stage 3: health & fitness science, ethics, final consolidation — then Stage 4.",
+          "Your score today sets the baseline for the Stage-3 finish line."
+        ]
+      },
+      "activity": "Write your checkpoint score and the three weakest topics — Days166+ will target exactly these.",
+      "quiz": [
+        {
+          "q": "A checkpoint's purpose is",
+          "options": ["To find weak spots for the next push", "To label you permanently", "To replace all study"],
+          "answer": 0,
+          "why": "Diagnostic, not final — data for your next15 days."
+        }
+      ],
+      "closing": "Checkpoint recorded! Days166–180 finish Stage 3, then Stage 4: exam-oriented skills begin."
     }
   ]
 }
