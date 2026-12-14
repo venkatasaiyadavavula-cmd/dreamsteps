@@ -7399,6 +7399,827 @@
         }
       ],
       "closing": "Scenario-tested! Days266–270 close Stage 4 with the grand completion, then Stage 5: your future map begins."
+    },
+    {
+      "day": 266,
+      "stage": 4,
+      "title": "Stage 4 Final Self-Assessment",
+      "minutes": 14,
+      "welcome": "Five days to Stage 4's end. Today: the honest mirror.",
+      "habit": { "text": "Score yourself1–10 on each Stage-4 theme: mapping, safety, service, digital, diversity, conflict, economics, health, environment.", "minutes": 15 },
+      "thought": "An honest score is a gift you give your future self.",
+      "lesson": {
+        "intro": "The assessment frame:",
+        "points": [
+          "Nine themes, one score each — no rounding up for pride, no rounding down for modesty.",
+          "Evidence check: for each low score, note ONE moment that proves it — feelings lie, moments don't.",
+          "Action lines: three lowest scores get three specific fixes in the final five days."
+        ]
+      },
+      "activity": "Complete the nine-theme scorecard. Write three fixes and schedule them across days267–270.",
+      "quiz": [
+        {
+          "q": "A useful self-assessment score needs",
+          "options": ["Honesty plus one evidence moment per score", "Only feelings", "Someone else's opinion"],
+          "answer": 0,
+          "why": "Evidence anchors the score — feelings inflate or deflate it."
+        }
+      ],
+      "closing": "Mirror held! Tomorrow: community wisdom integration."
+    },
+    {
+      "day": 267,
+      "stage": 4,
+      "title": "Community Wisdom Integration",
+      "minutes": 13,
+      "welcome": "Ninety days of society study condenses today into one operating philosophy.",
+      "habit": { "text": "Write your 'community wisdom' in five sentences: what you now understand about serving a society.", "minutes": 8 },
+      "thought": "Wisdom is experience with the rough edges filed down.",
+      "lesson": {
+        "intro": "What90 days taught:",
+        "points": [
+          "See first: map people, problems and assets before judging — understanding precedes service.",
+          "Channels over outrage: right office, written words, patient follow-up — method beats volume.",
+          "The human core: dignity in every interaction — safety, inclusion, empathy are non-negotiable."
+        ]
+      },
+      "activity": "Distil Stage 4 into a one-page 'Community Service Operating Manual' for yourself.",
+      "quiz": [
+        {
+          "q": "The core sequence Stage 4 teaches is",
+          "options": ["Understand → plan → act → review", "Act → regret → repeat", "Complain → wait"],
+          "answer": 0,
+          "why": "Understanding first prevents wasted action; review completes the loop."
+        }
+      ],
+      "closing": "Wisdom-distilled! Tomorrow: teaching Stage 4 forward."
+    },
+    {
+      "day": 268,
+      "stage": 4,
+      "title": "Teaching Stage 4 Forward",
+      "minutes": 13,
+      "welcome": "The final proof of learning: teaching it. Today: passing Stage 4 on.",
+      "habit": { "text": "Teach someone one Stage-4 skill today: safety audit, representation writing, or three-lens analysis.", "minutes": 12 },
+      "thought": "Knowledge that isn't passed on ends with you.",
+      "lesson": {
+        "intro": "Teaching the essentials:",
+        "points": [
+          "Pick one high-value skill: safety, channel-smart complaint, or verification — most useful to most people.",
+          "Method: why it matters → how → they practise → your feedback. Ten minutes, done properly.",
+          "Leave the guide: a one-pager they keep — teaching scales when paper carries it."
+        ]
+      },
+      "activity": "Deliver one teaching session. Write the one-pager companion for it.",
+      "quiz": [
+        {
+          "q": "Teaching a skill to someone else primarily",
+          "options": ["Deepens your own mastery of it", "Wastes your time", "Is optional"],
+          "answer": 0,
+          "why": "Explanation forces complete understanding — gaps surface during teaching."
+        }
+      ],
+      "closing": "Forward-teacher! Tomorrow: letter to a future community leader."
+    },
+    {
+      "day": 269,
+      "stage": 4,
+      "title": "Letter to a Future Community Leader",
+      "minutes": 13,
+      "welcome": "Today: writing across time — advice to whoever leads your community next.",
+      "habit": { "text": "Write a one-page letter: 'What I'd tell someone working to improve this neighbourhood.'", "minutes": 12 },
+      "thought": "Letters outlive their writers — ideas don't have to.",
+      "lesson": {
+        "intro": "Letter structure:",
+        "points": [
+          "Open with the community's strengths you noticed — start from what works.",
+          "Middle: three hard-won lessons with specific examples from your Stage-4 work.",
+          "Close with one hope and one warning — future leaders need both fuel and guardrails."
+        ]
+      },
+      "activity": "Finish the letter. Share it with one person who might actually use it someday.",
+      "quiz": [
+        {
+          "q": "The most valuable content in advice for future leaders is",
+          "options": ["Lessons with specific examples", "Generic inspiration only", "Long history lectures"],
+          "answer": 0,
+          "why": "Specifics transfer wisdom; generalities just sound good."
+        }
+      ],
+      "closing": "Letter-writer! Tomorrow: Stage 4 preparation for completion."
+    },
+    {
+      "day": 270,
+      "stage": 4,
+      "title": "DAY270: STAGE 4 COMPLETE! 🌐",
+      "minutes": 15,
+      "welcome": "THREE QUARTERS OF THE JOURNEY. Ninety days exploring society — its safety, health, economy, diversity and your role in it. Today you celebrate and certify.",
+      "habit": { "text": "Complete your final scorecard fixes review. Then write your Stage-4 completion note: three proudest community moments.", "minutes": 20 },
+      "thought": "270 days of steps behind you — the finish line learned to look near.",
+      "lesson": {
+        "intro": "What Day270 means:",
+        "points": [
+          "Stages1–3: self (habits, health, knowledge). Stage 4: society (safety, service, systems).",
+          "You can now: map a community, route a problem properly, run a project, analyse through three lenses.",
+          "Tomorrow: Stage 5 — 'Apply & Reflect': mini projects, deep revision, and your future map to Day365."
+        ]
+      },
+      "activity": "Write your270-day letter: who you were on Day1, who you are now, what Stage 5 must build. Seal it for Day365.",
+      "quiz": [
+        {
+          "q": "Stage 4 covered",
+          "options": ["Community, safety, service, economics, health, environment", "Only physical training", "Only games"],
+          "answer": 0,
+          "why": "90 days of society — from mapping to projects to analysis."
+        },
+        {
+          "q": "Stage 5 (Day271+) focuses on",
+          "options": ["Apply & Reflect: projects, revision, future map", "Restarting", "Nothing new"],
+          "answer": 0,
+          "why": "The final stage turns learning into application and direction."
+        },
+        {
+          "q": "Three quarters completed feels best when you",
+          "options": ["Reflect and aim the final quarter with intent", "Stop", "Change goals randomly"],
+          "answer": 0,
+          "why": "270 days is proof — the last95 need direction, not drift."
+        }
+      ],
+      "closing": "STAGE 4 COMPLETE! 🌐🎉 Three quarters done — society mapped, service learned. Tomorrow: Stage 5 — Apply & Reflect. The final stretch! 💪"
+    },
+    {
+      "day": 271,
+      "stage": 5,
+      "title": "Stage 5: Apply & Reflect",
+      "minutes": 13,
+      "welcome": "The final stage begins:95 days of applying everything, reflecting deeply, and drawing your future map to Day365.",
+      "habit": { "text": "List all Stage1–4 themes in one page — the raw material Stage 5 will sharpen.", "minutes": 8 },
+      "thought": "The final stage isn't more input — it's better output.",
+      "lesson": {
+        "intro": "Stage 5 design:",
+        "points": [
+          "Apply: mini projects and scenario drills that use MULTIPLE stages at once.",
+          "Reflect: journals, reviews, feedback loops — turning experience into judgement.",
+          "Map: your future — physical test plans, exam preparation, interview basics, and the Day365 plan."
+        ]
+      },
+      "activity": "Write three Stage-5 goals: what you'll apply, what you'll reflect on, what you'll map.",
+      "quiz": [
+        {
+          "q": "Stage 5's focus is",
+          "options": ["Apply, reflect and map the future", "New theory only", "Rest only"],
+          "answer": 0,
+          "why": "The capstone stage converts180+ days of learning into capability."
+        }
+      ],
+      "closing": "Final stage boots on! Tomorrow: reflection practices."
+    },
+    {
+      "day": 272,
+      "stage": 5,
+      "title": "Reflection Practices",
+      "minutes": 13,
+      "welcome": "Experience isn't automatically learning. Today: the reflection engine that converts it.",
+      "habit": { "text": "Tonight's journal: what happened today → what I felt → what I'd do differently → what I learned. Four lines.", "minutes": 6 },
+      "thought": "Reflection is where experience goes to school.",
+      "lesson": {
+        "intro": "Reflection methods:",
+        "points": [
+          "The four-line daily: event → reaction → alternative → lesson. Consistency beats length.",
+          "Weekly deep dive: one pattern from the week's entries — 'I keep... what does that mean?'",
+          "Prompted review: monthly questions — biggest win, biggest miss, biggest surprise, next focus."
+        ]
+      },
+      "activity": "Start the four-line journal tonight. Schedule a weekly30-minute deep dive on your calendar.",
+      "quiz": [
+        {
+          "q": "Daily reflection works best as",
+          "options": ["Short, consistent four-line entries", "One long monthly essay", "Never writing anything"],
+          "answer": 0,
+          "why": "Daily micro-reflection compounds — missed days break the pattern, not the length."
+        }
+      ],
+      "closing": "Reflector! Tomorrow: feedback from others."
+    },
+    {
+      "day": 273,
+      "stage": 5,
+      "title": "Seeking Feedback from Others",
+      "minutes": 13,
+      "welcome": "Self-view has blind spots. Today: other people as mirrors.",
+      "habit": { "text": "Ask two people one specific question: 'What's one thing I do well and one I should improve?' Listen fully.", "minutes": 8 },
+      "thought": "The feedback you resist is usually the feedback you need.",
+      "lesson": {
+        "intro": "Feedback discipline:",
+        "points": [
+          "Ask specific: 'How's my planning?' beats 'How am I?' — vague questions get vague answers.",
+          "Receive without defence: say 'thank you', write it down, decide later — reaction in the moment is data-loss.",
+          "Triangulate: one comment is an opinion; three people saying the same thing is a pattern."
+        ]
+      },
+      "activity": "Collect feedback from three people on one skill. Find the pattern. Act on it this week.",
+      "quiz": [
+        {
+          "q": "When receiving hard feedback you should first",
+          "options": ["Thank them and note it — decide later", "Defend immediately", "Ignore it"],
+          "answer": 0,
+          "why": "Defence kills future honesty; processing later keeps the data usable."
+        }
+      ],
+      "closing": "Feedback-brave! Tomorrow: the revision system for everything."
+    },
+    {
+      "day": 274,
+      "stage": 5,
+      "title": "The Grand Revision System",
+      "minutes": 14,
+      "welcome": "270 days of content exist in your notes. Today: the system to own it all.",
+      "habit": { "text": "Build your revision map: five stages, one page each — keywords only, no full sentences.", "minutes": 15 },
+      "thought": "Revision isn't re-reading — it's re-earning the knowledge.",
+      "lesson": {
+        "intro": "The system:",
+        "points": [
+          "Layer1: one-page stage maps (keywords) — the skeleton you rebuild from.",
+          "Layer2: active recall sessions — cover and reconstruct each page from memory weekly.",
+          "Layer3: mixed quizzes across stages monthly — exam-style retrieval under time."
+        ]
+      },
+      "activity": "Create the five stage-map pages today. First recall session: pick one page, reconstruct, check, correct.",
+      "quiz": [
+        {
+          "q": "The grand revision system's first layer is",
+          "options": ["One-page keyword maps per stage", "Re-reading every full note", "Nothing written"],
+          "answer": 0,
+          "why": "Skeletons are recallable; full pages are readable — recall is the goal."
+        }
+      ],
+      "closing": "Revision-architect! Tomorrow: knowledge mapping across stages."
+    },
+    {
+      "day": 275,
+      "stage": 5,
+      "title": "Knowledge Mapping Across Stages",
+      "minutes": 13,
+      "welcome": "The stages weren't separate subjects — today you find the threads between them.",
+      "habit": { "text": "Connect three topics from different stages in one sentence each. Find at least five connections.", "minutes": 8 },
+      "thought": "Connections between topics are where understanding becomes wisdom.",
+      "lesson": {
+        "intro": "Cross-stage threads:",
+        "points": [
+          "Safety (S4) ↔ first aid (S3) ↔ health (S4): one continuous protective chain.",
+          "Ethics (S3) ↔ digital life (S4) ↔ consumer rights (S4): integrity across every domain.",
+          "Reasoning (S3) ↔ evidence (S2) ↔ verification (S3): the fact-handling spine of policing."
+        ]
+      },
+      "activity": "Draw a threads diagram: at least ten connections across the five stages, labelled.",
+      "quiz": [
+        {
+          "q": "Cross-stage connections primarily",
+          "options": ["Turn isolated facts into usable understanding", "Complicate things", "Are optional extras"],
+          "answer": 0,
+          "why": "Retrieval works through association — connections multiply recall paths."
+        }
+      ],
+      "closing": "Thread-finder! Tomorrow: mock exam-day simulation."
+    },
+    {
+      "day": 276,
+      "stage": 5,
+      "title": "Full Mock Day Simulation",
+      "minutes": 14,
+      "welcome": "Today: rehearsal day — the whole sequence under test conditions.",
+      "habit": { "text": "Run a mini mock day: timed quiz across all stages, followed by error log and review — no phone during test.", "minutes": 60 },
+      "thought": "Rehearsal strips the fear from the real performance.",
+      "lesson": {
+        "intro": "Simulation rules:",
+        "points": [
+          "Real conditions: time limits, no phone, rough sheet only — the body learns what the day will feel like.",
+          "The full loop: test → score → error log → relearn → schedule re-test — all in one day, never skip review.",
+          "Emotion note: how did anxiety behave? Note patterns — Day176 tools apply here."
+        ]
+      },
+      "activity": "Execute the mock. Complete the full loop. Write three improvements for the next one.",
+      "quiz": [
+        {
+          "q": "After a full mock the same day you must",
+          "options": ["Complete the review loop: log, relearn, schedule", "Only note the score", "Celebrate and stop"],
+          "answer": 0,
+          "why": "Same-day review exploits the freshest memory of why each error happened."
+        }
+      ],
+      "closing": "Mock-day veteran! Tomorrow: scenario drills across stages."
+    },
+    {
+      "day": 277,
+      "stage": 5,
+      "title": "Week 40 Review",
+      "minutes": 13,
+      "welcome": "Stage-5 opening week done: reflection, feedback, revision systems, mapping, simulation.",
+      "habit": { "text": "Review your reflection tools: which ones will you keep as daily/weekly/monthly habits? Commit in writing.", "minutes": 8 },
+      "thought": "Tools chosen deliberately become systems; systems survive motivation.",
+      "lesson": {
+        "intro": "Week 40 in one line:",
+        "points": [
+          "Reflection + feedback = self-knowledge. Revision maps + connections + simulations = exam readiness.",
+          "The systems are built — now it's consistent operation."
+        ]
+      },
+      "activity": "Put your three reflection habits on a30-day tracker. Start tonight.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 40?",
+          "options": ["Reflection and revision systems", "Traffic rules", "Ancient history"],
+          "answer": 0,
+          "why": "Week 40 built Stage 5's operating systems."
+        }
+      ],
+      "closing": "Week 41: applied mini-projects — using everything at once."
+    },
+    {
+      "day": 278,
+      "stage": 5,
+      "title": "Mini-Project Design",
+      "minutes": 14,
+      "welcome": "Week 41: applied work. Today: designing projects small enough to finish, big enough to matter.",
+      "habit": { "text": "Design one mini-project using at least three stages' skills. One-page brief: goal, skills, steps, success.", "minutes": 12 },
+      "thought": "Small completed projects build the muscle for large started ones.",
+      "lesson": {
+        "intro": "Mini-project rules:",
+        "points": [
+          "Scope:1–2 weeks,2–5 helpers or solo, one measurable outcome — no heroic ambitions.",
+          "Multi-skill: deliberately combine stages — e.g., safety audit (S4) + data recording (S2) + report (S4).",
+          "Definition of done: written BEFORE starting — otherwise 'done' keeps moving."
+        ]
+      },
+      "activity": "Write your mini-project brief. Get it reviewed by one person. Schedule start and end dates.",
+      "quiz": [
+        {
+          "q": "A mini-project's definition of done should be",
+          "options": ["Written before starting", "Decided at the end", "Never written"],
+          "answer": 0,
+          "why": "Pre-defined completion prevents scope creep and endless polishing."
+        }
+      ],
+      "closing": "Designer! Tomorrow: executing with discipline."
+    },
+    {
+      "day": 279,
+      "stage": 5,
+      "title": "Executing with Discipline",
+      "minutes": 13,
+      "welcome": "Design was the easy part. Today: the daily grind of finishing.",
+      "habit": { "text": "Work your mini-project today: one concrete step logged with time spent.", "minutes": 20 },
+      "thought": "Discipline is showing up for the plan you made when you were motivated.",
+      "lesson": {
+        "intro": "Execution habits:",
+        "points": [
+          "Same time daily: attach the work to an existing habit (after breakfast, before news).",
+          "Minimum viable day: on bad days, do the10-minute version — never zero, rarely everything.",
+          "Public progress: tell one person your daily status — mild accountability beats willpower."
+        ]
+      },
+      "activity": "Three consecutive project days: log step, time, and tomorrow's first action each night.",
+      "quiz": [
+        {
+          "q": "On a day when motivation is at zero you should",
+          "options": ["Do the minimum viable version of the task", "Skip entirely", "Redesign the project"],
+          "answer": 0,
+          "why": "Minimum versions protect continuity — the habit matters more than the day's output."
+        }
+      ],
+      "closing": "Disciplined! Tomorrow: obstacles in applied work."
+    },
+    {
+      "day": 280,
+      "stage": 5,
+      "title": "Obstacles in Applied Work",
+      "minutes": 13,
+      "welcome": "Day280! Your mini-project hits reality. Today: the applied obstacle playbook.",
+      "habit": { "text": "When your project stalls today: write problem → three options → chosen path → why. Then act.", "minutes": 10 },
+      "thought": "Obstacles in application are where theory proves itself or fails.",
+      "lesson": {
+        "intro": "The playbook:",
+        "points": [
+          "Identify the type: knowledge gap (learn fast), resource gap (improvise or reduce scope), people gap (communicate or re-role).",
+          "From Stage4: keep the goal, flex the method — the constant stars, adjustable roads.",
+          "Escalation: if blocked beyond your control — ask for help early. Asking is a skill, not a failure."
+        ]
+      },
+      "activity": "Solve one real project obstacle using the playbook. Note which gap type it was.",
+      "quiz": [
+        {
+          "q": "When a project stalls, the first diagnosis is",
+          "options": ["Which gap: knowledge, resource or people?", "Who to blame", "Quit immediately"],
+          "answer": 0,
+          "why": "Different gaps need different fixes — diagnose before treating."
+        }
+      ],
+      "closing": "Obstacle-solver! Tomorrow: mid-project quality check."
+    },
+    {
+      "day": 281,
+      "stage": 5,
+      "title": "Mid-Project Quality Check",
+      "minutes": 13,
+      "welcome": "Speed without quality is motion without progress. Today: the quality lens.",
+      "habit": { "text": "Audit your project output so far: does it meet the 'definition of done' you wrote? Gap list.", "minutes": 10 },
+      "thought": "Quality is what remains when excuses leave.",
+      "lesson": {
+        "intro": "Quality standards:",
+        "points": [
+          "The done-definition is the contract — compare against it, not against mood.",
+          "Peer check: one other person reviews one piece — fresh eyes catch what familiarity misses.",
+          "The80% rule: if it meets the definition at80% polish, ship it — the last20% often isn't the audience's need."
+        ]
+      },
+      "activity": "Run the quality audit. Fix the top gap. Send one piece for peer review.",
+      "quiz": [
+        {
+          "q": "The '80% rule' suggests you should",
+          "options": ["Ship when the definition is met, not when perfect", "Never finish anything", "Skip all review"],
+          "answer": 0,
+          "why": "Audience value plateaus — perfectionism beyond80% is usually self-serving."
+        }
+      ],
+      "closing": "Quality-guard! Tomorrow: documenting applied work."
+    },
+    {
+      "day": 282,
+      "stage": 5,
+      "title": "Documenting Applied Work",
+      "minutes": 13,
+      "welcome": "Today: making your applied work portable — for reports, portfolios and interviews.",
+      "habit": { "text": "Document your mini-project as you go: one page — what, how, numbers, photos (consented), lessons.", "minutes": 8 },
+      "thought": "Undocumented work is invisible work.",
+      "lesson": {
+        "intro": "Portable documentation:",
+        "points": [
+          "STAR format for interviews: Situation, Task, Action, Result — the story structure employers and boards love.",
+          "Numbers make it real: 'helped clean a park' → 'led5 volunteers, cleared37 bags,4 hours'.",
+          "Lessons section: what you'd improve — humility plus insight, interviewers' favourite."
+        ]
+      },
+      "activity": "Write your mini-project STAR story — under300 words, one page. Practise saying it aloud once.",
+      "quiz": [
+        {
+          "q": "STAR stands for",
+          "options": ["Situation, Task, Action, Result", "Start, Talk, Ask, Repeat", "Study, Test, Applaud, Rest"],
+          "answer": 0,
+          "why": "The structured story format makes any experience interview-ready."
+        }
+      ],
+      "closing": "Documenter! Tomorrow: presenting applied results."
+    },
+    {
+      "day": 283,
+      "stage": 5,
+      "title": "Presenting Applied Results",
+      "minutes": 13,
+      "welcome": "Results unspoken remain unknown. Today: the3-minute applied-work presentation.",
+      "habit": { "text": "Record a3-minute presentation of your mini-project: problem → actions → numbers → lessons. Watch once.", "minutes": 8 },
+      "thought": "Presentation is packaging that lets the value travel.",
+      "lesson": {
+        "intro": "Presentation polish:",
+        "points": [
+          "Structure: hook (the problem) → what you did → proof (numbers) → what you learned → thanks.",
+          "Time discipline:3 minutes means3 — practise with a timer, cut adjectives first.",
+          "Q&A readiness: anticipate two questions: 'biggest challenge?' and 'what would you change?' — rehearse both."
+        ]
+      },
+      "activity": "Deliver to family or friends. Collect one feedback point on clarity, one on confidence.",
+      "quiz": [
+        {
+          "q": "A3-minute presentation should lead with",
+          "options": ["The problem that mattered", "Your biography", "Equipment list"],
+          "answer": 0,
+          "why": "Problems create stakes — audiences lean in when they feel why it mattered."
+        }
+      ],
+      "closing": "Presenter! Tomorrow: Week 41 review."
+    },
+    {
+      "day": 284,
+      "stage": 5,
+      "title": "Week 41 Review",
+      "minutes": 13,
+      "welcome": "Applied week done: design, execution, obstacles, quality, documentation, presentation.",
+      "habit": { "text": "Complete your mini-project loop: final output, STAR story, presentation — all three closed.", "minutes": 20 },
+      "thought": "A closed loop is worth three open intentions.",
+      "lesson": {
+        "intro": "Week 41 in one line:",
+        "points": [
+          "Design small, execute daily, diagnose obstacles, check quality, document always, present clearly.",
+          "The full applied cycle — from brief to presentation — is now a repeatable skill."
+        ]
+      },
+      "activity": "Grade your mini-project A–F on five axes: scope, discipline, quality, documentation, presentation.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 41?",
+          "options": ["Applied mini-projects", "Elections", "Fire triangle"],
+          "answer": 0,
+          "why": "Week 41 was the applied-project block."
+        }
+      ],
+      "closing": "Week 42: physical test preparation — the body's final push."
+    },
+    {
+      "day": 285,
+      "stage": 5,
+      "title": "Physical Test Standards",
+      "minutes": 13,
+      "welcome": "Week 42: the physical test. Today: knowing exactly what you're training for.",
+      "habit": { "text": "Find the official physical standards for your target post (notification PDF). Write the events and timings.", "minutes": 10 },
+      "thought": "Train for the test that exists, not the one you imagine.",
+      "lesson": {
+        "intro": "Standards first:",
+        "points": [
+          "Events vary by state and post: running (800m/1600m), long jump, shot put, sometimes rope climbing — VERIFY official.",
+          "Marks structure: timing marks, qualifying standards — know where full marks and pass marks sit.",
+          "Baseline test: measure yourself honestly today on each event — the gap is your training plan."
+        ]
+      },
+      "activity": "Write your baseline vs target table for each event. Calculate the gap and weeks available.",
+      "quiz": [
+        {
+          "q": "Your physical training plan should be based on",
+          "options": ["The official standards for your target post", "What a friend did", "Generic internet lists"],
+          "answer": 0,
+          "why": "Standards differ by state and post — the notification is the only truth."
+        }
+      ],
+      "closing": "Standards-known! Tomorrow: building the training plan."
+    },
+    {
+      "day": 286,
+      "stage": 5,
+      "title": "Building the Training Plan",
+      "minutes": 14,
+      "welcome": "Baseline known, target known — today: the bridge between them.",
+      "habit": { "text": "Draft your6-week training plan: days, events, intensities, rest days — one page.", "minutes": 12 },
+      "thought": "A plan on paper is a promise your body will be asked to keep.",
+      "lesson": {
+        "intro": "Plan structure:",
+        "points": [
+          "Weeks1–2: base — technique, moderate volume, build the engine.",
+          "Weeks3–4: build — intensity up, event-specific work, intervals.",
+          "Week5: peak — hardest workouts early in week, taper by end. Week6 (if race week): easy sharpening only.",
+          "Rest is training: one full rest day weekly; sleep8+ hours — growth happens there (Day170 rule)."
+        ]
+      },
+      "activity": "Finalize the6-week plan with specific sessions. Put it on your wall calendar.",
+      "quiz": [
+        {
+          "q": "In a training plan, muscles grow primarily",
+          "options": ["During rest between sessions", "Only on workout days", "Without sleep"],
+          "answer": 0,
+          "why": "The stimulus is training; the adaptation is recovery — both are in the plan."
+        }
+      ],
+      "closing": "Planner! Tomorrow: running technique."
+    },
+    {
+      "day": 287,
+      "stage": 5,
+      "title": "Running Technique",
+      "minutes": 13,
+      "welcome": "Speed is technique before it's effort. Today: how to run better, not just harder.",
+      "habit": { "text": "Film30 seconds of your run from the side. Compare with the four technique points. Note one fix.", "minutes": 10 },
+      "thought": "Effort without technique is energy wasted on inefficiency.",
+      "lesson": {
+        "intro": "Four technique points:",
+        "points": [
+          "Posture: tall spine, slight forward lean from ankles — not waist-bending.",
+          "Cadence: quick light steps (~170/min) over long heavy strides — less braking, fewer injuries.",
+          "Arms: relaxed90°, driving forward not across — shoulders down, hands loose.",
+          "Breathing: rhythmic inhale-inhale-exhale-exhale matching strides — belly not chest."
+        ]
+      },
+      "activity": "Technique drill:10 minutes easy run focusing on ONE point. Rotate the focus daily.",
+      "quiz": [
+        {
+          "q": "Good running posture means",
+          "options": ["Tall spine with lean from ankles", "Bending at the waist", "Looking at feet"],
+          "answer": 0,
+          "why": "Ankle lean uses gravity; waist bending brakes and strains the back."
+        }
+      ],
+      "closing": "Form-smart! Tomorrow: injury prevention for training."
+    },
+    {
+      "day": 288,
+      "stage": 5,
+      "title": "Training Injury Prevention",
+      "minutes": 13,
+      "welcome": "The fastest way to fail a physical test is training into an injury. Today: prevention.",
+      "habit": { "text": "10-minute mobility +10-minute strengthening: ankles, hips, glutes, core — the runner's armor.", "minutes": 20 },
+      "thought": "The injury you prevent never costs you the test.",
+      "lesson": {
+        "intro": "Prevention system:",
+        "points": [
+          "Load discipline: increase weekly volume ≤10% (Day170 rule) — most injuries are ambition injuries.",
+          "Strength armor: glute and ankle strength prevent the common runner's complaints (knee, shin).",
+          "Warning signs: sharp or persistent pain = stop and assess; dull fatigue = normal. Ice, rest, report if swelling."
+        ]
+      },
+      "activity": "Write your prevention checklist: warm-up, load rule, strength days, red-flag responses.",
+      "quiz": [
+        {
+          "q": "The most common cause of training injuries is",
+          "options": ["Increasing load too quickly", "Too much sleep", "Proper warm-ups"],
+          "answer": 0,
+          "why": "Ambition outpacing adaptation is the classic injury story."
+        }
+      ],
+      "closing": "Armor-on! Tomorrow: event-specific practice."
+    },
+    {
+      "day": 289,
+      "stage": 5,
+      "title": "Event-Specific Practice",
+      "minutes": 14,
+      "welcome": "General fitness is the base; events are the target. Today: event-by-event work.",
+      "habit": { "text": "Practice your weakest event today with proper technique: two quality attempts with rest between.", "minutes": 25 },
+      "thought": "The test measures specific things — practise the specific things.",
+      "lesson": {
+        "intro": "Event practice:",
+        "points": [
+          "Running events: intervals (400m fast/jog recover ×6) build speed-endurance faster than long slow miles.",
+          "Jumps: approach rhythm + technique drills — power follows form; measure every attempt.",
+          "Throws: stance, grip, follow-through — technique adds metres before strength does."
+        ]
+      },
+      "activity": "Two attempts at your weakest event. Record numbers. Compare with Day285 baseline.",
+      "quiz": [
+        {
+          "q": "For timed running events, interval training",
+          "options": ["Builds speed-endurance efficiently", "Is only for sprinters", "Replaces all other training"],
+          "answer": 0,
+          "why": "Intervals mimic the event's demand — hard work with partial recovery."
+        }
+      ],
+      "closing": "Event-focused! Tomorrow: nutrition and hydration for peak days."
+    },
+    {
+      "day": 290,
+      "stage": 5,
+      "title": "Fueling Peak Performance",
+      "minutes": 13,
+      "welcome": "Training is half the work; fueling is the other half. Today: performance nutrition.",
+      "habit": { "text": "Plan tomorrow's pre-session meal: familiar, carb-centred,2–3 hours before — nothing experimental on test days.", "minutes": 6 },
+      "thought": "Never try anything new on test day — food included.",
+      "lesson": {
+        "intro": "Performance fueling:",
+        "points": [
+          "Pre-session (2–3h before): familiar carbs + moderate protein — oats, roti, banana; nothing heavy or new.",
+          "During (if long): small sips of water; for events <1h — water suffices, electrolytes for heavy sweaters.",
+          "Post: protein + carbs within2 hours — recovery window; hydration continues all evening."
+        ]
+      },
+      "activity": "Write your test-day fueling timeline: night before, morning, pre-event, post-event — with exact foods.",
+      "quiz": [
+        {
+          "q": "On test day you should eat",
+          "options": ["Familiar foods you've trained with", "Something new for extra energy", "Nothing at all"],
+          "answer": 0,
+          "why": "New foods risk stomach trouble — familiarity is performance strategy."
+        }
+      ],
+      "closing": "Fueled! Tomorrow: test-day mental routine."
+    },
+    {
+      "day": 291,
+      "stage": 5,
+      "title": "Test-Day Mental Routine",
+      "minutes": 13,
+      "welcome": "Week 42 finale: the mind's protocol for the big day.",
+      "habit": { "text": "Write your test-day mental script: wake routine, warm-up thoughts, between-events routine, recovery between attempts.", "minutes": 10 },
+      "thought": "Nerves are energy — the script decides where they go.",
+      "lesson": {
+        "intro": "The mental script:",
+        "points": [
+          "Arrival: early, familiar warm-up sequence — routine calms the nervous system.",
+          "Between events: controlled breathing (4-4-4), cue words ('light and fast'), no comparing with others' results.",
+          "If it goes badly: 'next event, fresh start' — compartmentalize; one bad event isn't the day."
+        ]
+      },
+      "activity": "Rehearse the script twice today: once in writing, once in visualization — eyes closed, full sequence.",
+      "quiz": [
+        {
+          "q": "After one bad event during a test you should",
+          "options": ["Reset for the next event — compartmentalize", "Spiral and quit", "Blame the judges"],
+          "answer": 0,
+          "why": "Compartmentalisation protects the rest of the day from one failure."
+        }
+      ],
+      "closing": "Mind-scripted! Week 42 done. Week 43: exam preparation systems."
+    },
+    {
+      "day": 292,
+      "stage": 5,
+      "title": "Week 42 Review",
+      "minutes": 13,
+      "welcome": "Physical test week done: standards, plans, technique, prevention, events, fueling, mindset.",
+      "habit": { "text": "Finalize your complete physical preparation package: plan, technique notes, fueling timeline, mental script — one folder.", "minutes": 15 },
+      "thought": "A complete package walked into the venue beats a hopeful athlete.",
+      "lesson": {
+        "intro": "Week 42 in one line:",
+        "points": [
+          "Official standards →6-week plan → technique → injury armor → event practice → fueling → mental script.",
+          "The complete preparation stack — every layer documented and rehearsed."
+        ]
+      },
+      "activity": "Run one full dress rehearsal: warm-up → events → fueling → mental script, exactly as test day.",
+      "quiz": [
+        {
+          "q": "Which belongs to Week 42?",
+          "options": ["Physical test preparation", "Ancient history", "Banking"],
+          "answer": 0,
+          "why": "Week 42 was the physical-test block."
+        }
+      ],
+      "closing": "Week 43: exam preparation — papers, plans and patterns."
+    },
+    {
+      "day": 293,
+      "stage": 5,
+      "title": "Previous Papers: Deep Analysis",
+      "minutes": 14,
+      "welcome": "Week 43: exam systems. Today: squeezing every drop of intelligence from past papers.",
+      "habit": { "text": "Take one previous paper: analyse BEFORE solving — topic weightage, question types, difficulty distribution.", "minutes": 15 },
+      "thought": "The paper has a personality — study it before you meet it.",
+      "lesson": {
+        "intro": "Analysis method:",
+        "points": [
+          "Weightage table: topic × marks — where do most marks actually live? Focus follows.",
+          "Question types: factual recall vs application vs reasoning — know the mix, train the right mix.",
+          "Time budget: average seconds per mark in the paper — your pacing strategy derives from this."
+        ]
+      },
+      "activity": "Build the weightage table from3 previous papers. Identify the top-three mark zones.",
+      "quiz": [
+        {
+          "q": "Analysing previous papers before solving them reveals",
+          "options": ["Topic weightage and question patterns", "Your future marks", "Nothing useful"],
+          "answer": 0,
+          "why": "Pattern intelligence directs study time to where marks actually are."
+        }
+      ],
+      "closing": "Analyst! Tomorrow: building the study timetable."
+    },
+    {
+      "day": 294,
+      "stage": 5,
+      "title": "The Study Timetable",
+      "minutes": 14,
+      "welcome": "Analysis done — today it becomes a calendar. Your study timetable, built right.",
+      "habit": { "text": "Draft your weekly timetable: subjects by weightage, peak hours for hardest topics, buffers for life.", "minutes": 15 },
+      "thought": "A timetable is a promise with hours attached.",
+      "lesson": {
+        "intro": "Timetable principles:",
+        "points": [
+          "Weightage-weighted: more marks = more hours — not more interest = more hours.",
+          "Peak matching: hardest topics in your sharpest hours (usually mornings), reviews in softer slots.",
+          "Built-in buffers: life happens — schedule70% of available time, keep30% as overflow, or it collapses by week two."
+        ]
+      },
+      "activity": "Finalize next week's timetable. Place it where you study. Plan the first three days in detail.",
+      "quiz": [
+        {
+          "q": "A sustainable study timetable schedules",
+          "options": ["About70% of available time with buffers", "100% plus overtime", "Nothing — be free"],
+          "answer": 0,
+          "why": "Overfull timetables collapse; buffers absorb life without guilt."
+        }
+      ],
+      "closing": "Timetabled! Tomorrow: revision through active recall."
+    },
+    {
+      "day": 295,
+      "stage": 5,
+      "title": "Active Recall in Exam Prep",
+      "minutes": 13,
+      "welcome": "The single highest-value study technique: making your brain pull, not push information in.",
+      "habit": { "text": "Tonight: close all books. Write everything you remember about one topic. Then open and correct. Compare methods.", "minutes": 15 },
+      "thought": "Reading feels productive; recall is productive.",
+      "lesson": {
+        "intro": "Active recall in practice:",
+        "points": [
+          "Blank-page method: write all you know, then fill gaps from notes — the gaps ARE the study list.",
+          "Question-first: attempt questions before reviewing content — struggle first, read second, retain third.",
+          "Spaced schedule: recall same topic at1 day,3 days,7 days,21 days — the forgetting curve's antidote."
+        ]
+      },
+      "activity": "Run the blank-page method on two topics tonight. Build your personal gap list from both.",
+      "quiz": [
+        {
+          "q": "The highest-value study method is",
+          "options": ["Active recall — retrieving from memory", "Re-reading notes repeatedly", "Highlighting everything"],
+          "answer": 0,
+          "why": "Retrieval strengthens memory paths; re-reading only creates familiarity illusions."
+        }
+      ],
+      "closing": "Recall-champion! Days296+ continue exam systems, then your future map to Day365."
     }
   ]
 }
